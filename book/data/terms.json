@@ -1,0 +1,457 @@
+[
+ {
+  "id": "divisibility",
+  "ar": "قابلية القسمة",
+  "en": "divisibility",
+  "re_en": "divisib(?:ility|le)",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?قابلية\\s+(?:ال)?قسمة|يقسم)(?![ء-ي])"
+ },
+ {
+  "id": "divisor",
+  "ar": "قاسم",
+  "en": "divisor",
+  "re_en": "\\bdivisors?\\b",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?قواسم|(?:ال)?قاسم(?!\\s+(?:ال)?مشترك))(?![ء-ي])"
+ },
+ {
+  "id": "multiple",
+  "ar": "مضاعف",
+  "en": "multiple",
+  "re_en": "\\bmultiples?\\b",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?مضاعفا?ت?\\b)(?![ء-ي])"
+ },
+ {
+  "id": "quotient",
+  "ar": "خارج القسمة",
+  "en": "quotient",
+  "re_en": "\\bquotient",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:خارج\\s+(?:ال)?قسمة)(?![ء-ي])"
+ },
+ {
+  "id": "remainder",
+  "ar": "باقي القسمة",
+  "en": "remainder",
+  "re_en": "\\bremainders?\\b",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?باقي|(?:ال)?بواقي)(?![ء-ي])"
+ },
+ {
+  "id": "wop",
+  "ar": "مبدأ الترتيب الحسن",
+  "en": "well-ordering principle",
+  "re_en": "well-ordering",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?ترتيب\\s+(?:ال)?حسن|مبدأ\\s+أصغر)(?![ء-ي])"
+ },
+ {
+  "id": "divalg",
+  "ar": "خوارزمية القسمة",
+  "en": "division algorithm",
+  "re_en": "division algorithm",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:خوارزمية\\s+(?:ال)?قسمة)(?![ء-ي])"
+ },
+ {
+  "id": "gcd",
+  "ar": "القاسم المشترك الأكبر",
+  "en": "greatest common divisor (gcd)",
+  "re_en": "greatest common divisor",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?قاسم\\s+(?:ال)?مشترك\\s+(?:ال)?أكبر)(?![ء-ي])"
+ },
+ {
+  "id": "euclidalg",
+  "ar": "خوارزمية إقليدس",
+  "en": "Euclidean algorithm",
+  "re_en": "Euclidean algorithm",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:خوارزمية\\s+إقليدس)(?![ء-ي])"
+ },
+ {
+  "id": "lincomb",
+  "ar": "تركيب خطي",
+  "en": "linear combination",
+  "re_en": "linear combination",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?تركيب\\s+(?:ال)?خطي)(?![ء-ي])"
+ },
+ {
+  "id": "lcm",
+  "ar": "المضاعف المشترك الأصغر",
+  "en": "least common multiple (lcm)",
+  "re_en": "least common multiple",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?مضاعف\\s+(?:ال)?مشترك\\s+(?:ال)?أصغر)(?![ء-ي])"
+ },
+ {
+  "id": "coprime",
+  "ar": "أوليان فيما بينهما",
+  "en": "relatively prime (coprime)",
+  "re_en": "relatively prime|coprime",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:أولي(?:ان|ة)?\\s+في(?:ما)?\\s*بين)(?![ء-ي])"
+ },
+ {
+  "id": "prime",
+  "ar": "عدد أولي",
+  "en": "prime number",
+  "re_en": "\\bprime numbers?\\b",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?أعداد\\s+(?:ال)?أولية|عدد\\s+أولي)(?![ء-ي])"
+ },
+ {
+  "id": "composite",
+  "ar": "عدد مركّب",
+  "en": "composite number",
+  "re_en": "\\bcomposite\\b",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:مركّب|(?:ال)?مركبة?\\b)(?![ء-ي])"
+ },
+ {
+  "id": "euclidlemma",
+  "ar": "تمهيدية إقليدس",
+  "en": "Euclid's lemma",
+  "re_en": "Euclid's lemma",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:تمهيدية\\s+إقليدس)(?![ء-ي])"
+ },
+ {
+  "id": "fta",
+  "ar": "المبرهنة الأساسية في الحساب",
+  "en": "fundamental theorem of arithmetic",
+  "re_en": "fundamental theorem of arithmetic",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?مبرهنة\\s+(?:ال)?أساسية)(?![ء-ي])"
+ },
+ {
+  "id": "uniquefact",
+  "ar": "التحليل الوحيد",
+  "en": "unique factorization",
+  "re_en": "unique factori[sz]ation",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?تحليل\\s+(?:ال)?وحيد)(?![ء-ي])"
+ },
+ {
+  "id": "canonical",
+  "ar": "التحليل القانوني إلى عوامل أولية",
+  "en": "prime factorization",
+  "re_en": "prime factori[sz]ation",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?تحليل\\s+إلى\\s+(?:ال)?عوامل)(?![ء-ي])"
+ },
+ {
+  "id": "infprimes",
+  "ar": "لانهائية الأعداد الأولية",
+  "en": "infinitude of primes",
+  "re_en": "infinitely many primes",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?أعداد\\s+(?:ال)?أولية\\s+لا\\s+نهائية|عدد\\s+لا\\s+نهائي\\s+من\\s+(?:ال)?أعداد\\s+(?:ال)?أولية)(?![ء-ي])"
+ },
+ {
+  "id": "sieve",
+  "ar": "غربال إراتوستينس",
+  "en": "sieve of Eratosthenes",
+  "re_en": "sieve",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:غربال)(?![ء-ي])"
+ },
+ {
+  "id": "perfectsquare",
+  "ar": "مربع كامل",
+  "en": "perfect square",
+  "re_en": "perfect squares?",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:مربع(?:ات)?\\s+كامل(?:ة)?)(?![ء-ي])"
+ },
+ {
+  "id": "dioph",
+  "ar": "معادلة ديوفانتية",
+  "en": "Diophantine equation",
+  "re_en": "Diophantine",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?ديوفانتي(?:ة)?)(?![ء-ي])"
+ },
+ {
+  "id": "parity",
+  "ar": "الزوجية والفردية",
+  "en": "parity (even and odd)",
+  "re_en": "\\bparity\\b",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?زوجية)(?![ء-ي])"
+ },
+ {
+  "id": "congruence",
+  "ar": "تطابق",
+  "en": "congruence",
+  "re_en": "\\bcongruen(?:ce|t)",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?تطابق|متطابق)(?![ء-ي])"
+ },
+ {
+  "id": "modulus",
+  "ar": "المقياس",
+  "en": "modulus",
+  "re_en": "\\bmodul(?:us|i)\\b",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?مقياس|(?:ال)?مقاييس)(?![ء-ي])"
+ },
+ {
+  "id": "residueclass",
+  "ar": "صف البواقي",
+  "en": "residue class",
+  "re_en": "residue class",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:صف(?:وف)?\\s+(?:ال)?بواقي)(?![ء-ي])"
+ },
+ {
+  "id": "crs",
+  "ar": "نظام بواقي كامل",
+  "en": "complete residue system",
+  "re_en": "complete residue system",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:نظام\\s+(?:ال)?بواقي\\s+(?:ال)?كامل)(?![ء-ي])"
+ },
+ {
+  "id": "rrs",
+  "ar": "نظام بواقي مختزل",
+  "en": "reduced residue system",
+  "re_en": "reduced residue system",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?بواقي\\s+(?:ال)?مختزل)(?![ء-ي])"
+ },
+ {
+  "id": "inverse",
+  "ar": "المعكوس بالمقياس",
+  "en": "inverse modulo m",
+  "re_en": "\\binverses?\\b",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?معكوس)(?![ء-ي])"
+ },
+ {
+  "id": "lincong",
+  "ar": "تطابق خطي",
+  "en": "linear congruence",
+  "re_en": "linear congruence",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?تطابق(?:ات)?\\s+(?:ال)?خطي(?:ة)?)(?![ء-ي])"
+ },
+ {
+  "id": "crt",
+  "ar": "مبرهنة الباقي الصينية",
+  "en": "Chinese Remainder Theorem (CRT)",
+  "re_en": "Chinese Remainder",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?باقي\\s+(?:ال)?صيني(?:ة)?)(?![ء-ي])"
+ },
+ {
+  "id": "div9",
+  "ar": "قابلية القسمة على 9",
+  "en": "divisibility by 9",
+  "re_en": "divisibility by 9|divisible by 9",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?قسمة\\s+على\\s+9)(?![ء-ي])"
+ },
+ {
+  "id": "cancellation",
+  "ar": "قانون الحذف في التطابق",
+  "en": "cancellation law",
+  "re_en": "cancell?ation",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?حذف)(?![ء-ي])"
+ },
+ {
+  "id": "fermat",
+  "ar": "مبرهنة فيرما الصغرى",
+  "en": "Fermat's little theorem",
+  "re_en": "Fermat's (?:little )?theorem",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:مبرهنة\\s+فيرما)(?![ء-ي])"
+ },
+ {
+  "id": "wilson",
+  "ar": "مبرهنة ويلسون",
+  "en": "Wilson's theorem",
+  "re_en": "Wilson's theorem",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:مبرهنة\\s+ويلسون)(?![ء-ي])"
+ },
+ {
+  "id": "residuelemma",
+  "ar": "تمهيدية البواقي",
+  "en": "residue lemma",
+  "re_en": "residue lemma",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:تمهيدية\\s+(?:ال)?بواقي)(?![ء-ي])"
+ },
+ {
+  "id": "dn",
+  "ar": "دالة عدد القواسم d(n)",
+  "en": "number-of-divisors function \\(d(n)\\)",
+  "re_en": "number of (?:positive )?divisors",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:عدد\\s+(?:ال)?قواسم)(?![ء-ي])"
+ },
+ {
+  "id": "sigma",
+  "ar": "دالة مجموع القواسم σ(n)",
+  "en": "sum-of-divisors function \\(\\sigma(n)\\)",
+  "re_en": "sum of (?:the )?(?:positive )?divisors",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:مجموع\\s+(?:ال)?قواسم)(?![ء-ي])"
+ },
+ {
+  "id": "multfunc",
+  "ar": "دالة ضربية",
+  "en": "multiplicative function",
+  "re_en": "multiplicative",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:ضربية)(?![ء-ي])"
+ },
+ {
+  "id": "perfect",
+  "ar": "عدد تام",
+  "en": "perfect number",
+  "re_en": "perfect numbers?",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?أعداد\\s+(?:ال)?تامة|عدد(?:ا)?\\s+تام(?:اً)?)(?![ء-ي])"
+ },
+ {
+  "id": "mersenne",
+  "ar": "عدد ميرسين",
+  "en": "Mersenne number",
+  "re_en": "Mersenne",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:ميرسين)(?![ء-ي])"
+ },
+ {
+  "id": "euclideuler",
+  "ar": "مبرهنة إقليدس–أويلر",
+  "en": "Euclid–Euler theorem",
+  "re_en": "Euclid[–-]Euler",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:إقليدس\\s*[–-]\\s*أويلر)(?![ء-ي])"
+ },
+ {
+  "id": "phi",
+  "ar": "دالة أويلر φ",
+  "en": "Euler's function \\(\\phi\\)",
+  "re_en": "Euler's (?:phi |totient )?function",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:دالة\\s+أويلر)(?![ء-ي])"
+ },
+ {
+  "id": "eulerthm",
+  "ar": "مبرهنة أويلر",
+  "en": "Euler's theorem",
+  "re_en": "Euler's theorem",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:مبرهنة\\s+أويلر)(?![ء-ي])"
+ },
+ {
+  "id": "group",
+  "ar": "زمرة",
+  "en": "group",
+  "re_en": "\\bgroups?\\b",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?زمرة|(?:ال)?زمر\\b)(?![ء-ي])"
+ },
+ {
+  "id": "Un",
+  "ar": "زمرة الوحدات U(n)",
+  "en": "the group \\(U(n)\\)",
+  "re_en": "group of units|units modulo",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:زمرة\\s+(?:ال)?وحدات)(?![ء-ي])"
+ },
+ {
+  "id": "lagrange",
+  "ar": "مبرهنة لاغرانج",
+  "en": "Lagrange's theorem",
+  "re_en": "Lagrange",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:لاغرانج)(?![ء-ي])"
+ },
+ {
+  "id": "order",
+  "ar": "رتبة العدد",
+  "en": "order of \\(a\\) modulo \\(m\\)",
+  "re_en": "\\border of\\b",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?رتبة)(?![ء-ي])"
+ },
+ {
+  "id": "primroot",
+  "ar": "جذر أولي",
+  "en": "primitive root",
+  "re_en": "primitive roots?",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?جذ(?:ر|ور)\\s+(?:ال)?أولي(?:ة)?)(?![ء-ي])"
+ },
+ {
+  "id": "primroottest",
+  "ar": "اختبار الجذر الأولي",
+  "en": "primitive-root test",
+  "re_en": "primitive-root test",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:اختبار\\s+(?:ال)?جذر\\s+(?:ال)?أولي)(?![ء-ي])"
+ },
+ {
+  "id": "index",
+  "ar": "الدليل (اللوغاريتم المتقطع)",
+  "en": "index (discrete logarithm)",
+  "re_en": "discrete log",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?لوغاريتم\\s+(?:ال)?متقطع)(?![ء-ي])"
+ },
+ {
+  "id": "quadcong",
+  "ar": "تطابق تربيعي",
+  "en": "quadratic congruence",
+  "re_en": "quadratic congruence",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?تطابق(?:ات)?\\s+(?:ال)?تربيعي(?:ة)?)(?![ء-ي])"
+ },
+ {
+  "id": "qr",
+  "ar": "راسب تربيعي",
+  "en": "quadratic residue",
+  "re_en": "quadratic residues?",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?راسب\\s+(?:ال)?تربيعي|(?:ال)?رواسب\\s+(?:ال)?تربيعية)(?![ء-ي])"
+ },
+ {
+  "id": "qnr",
+  "ar": "غير راسب تربيعي",
+  "en": "quadratic non-residue",
+  "re_en": "non-?residue",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:غير\\s+راسب)(?![ء-ي])"
+ },
+ {
+  "id": "eulercrit",
+  "ar": "محكّ أويلر للرواسب التربيعية",
+  "en": "Euler's criterion",
+  "re_en": "Euler's criterion",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:محكّ?\\s+أويلر|معيار\\s+أويلر)(?![ء-ي])"
+ },
+ {
+  "id": "legendre",
+  "ar": "رمز ليجندر",
+  "en": "Legendre symbol",
+  "re_en": "Legendre",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:ليجندر)(?![ء-ي])"
+ },
+ {
+  "id": "qrlaw",
+  "ar": "قانون التبادل التربيعي",
+  "en": "law of quadratic reciprocity",
+  "re_en": "quadratic reciprocity",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?تبادل\\s+(?:ال)?تربيعي)(?![ء-ي])"
+ },
+ {
+  "id": "gauss",
+  "ar": "تمهيدية غاوس",
+  "en": "Gauss's lemma",
+  "re_en": "Gauss",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:غاوس)(?![ء-ي])"
+ },
+ {
+  "id": "proofcontra",
+  "ar": "البرهان بالتناقض",
+  "en": "proof by contradiction",
+  "re_en": "contradiction",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?تناقض)(?![ء-ي])"
+ },
+ {
+  "id": "induction",
+  "ar": "الاستقراء الرياضي",
+  "en": "mathematical induction",
+  "re_en": "\\binduction\\b",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?استقراء)(?![ء-ي])"
+ },
+ {
+  "id": "cases",
+  "ar": "البرهان بالحالات",
+  "en": "proof by cases",
+  "re_en": "proof by cases|by cases",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?حالات)(?![ء-ي])"
+ },
+ {
+  "id": "nested",
+  "ar": "الأسس المتداخلة",
+  "en": "nested exponents (towers)",
+  "re_en": "nested exponent",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:(?:ال)?أس(?:س)?\\s+(?:ال)?متداخلة)(?![ء-ي])"
+ },
+ {
+  "id": "lastdigits",
+  "ar": "آخر رقمين",
+  "en": "last two digits",
+  "re_en": "last two digits",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:آخر\\s+رقمين)(?![ء-ي])"
+ },
+ {
+  "id": "binomial",
+  "ar": "مبرهنة ذات الحدين",
+  "en": "binomial theorem",
+  "re_en": "binomial",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:ذات\\s+(?:ال)?حدين)(?![ء-ي])"
+ },
+ {
+  "id": "flt",
+  "ar": "مبرهنة فيرما الأخيرة",
+  "en": "Fermat's last theorem",
+  "re_en": "x\\^n\\+y\\^n|Fermat's last",
+  "re_ar": "(?<![ء-ي])(?:[وبلفك])?(?:فيرما\\s+(?:ال)?أخيرة)(?![ء-ي])"
+ }
+]

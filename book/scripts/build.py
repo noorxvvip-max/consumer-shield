@@ -18,7 +18,7 @@ Pipeline
   5. The contents table and the index are generated from the real page numbers, so they never go stale:
      the front matter is printed again with the real numbers until its length is stable.
 """
-import html as H, json, os, re, subprocess, sys, tempfile, unicodedata
+import html as H, json, os, re, shutil, subprocess, sys, tempfile, unicodedata
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 from pypdf import PdfReader, PdfWriter
@@ -85,7 +85,50 @@ KEEP_JS = """(limit) => { let n = 0;
   return n; }"""
 
 
-def print_pdf(page, src_html, out, variant, newpage=False, nohead=True, key=None, ans=None):
+def low_pages(pdf, limit=0.30):
+    """pages of a PDF whose content ends above `limit` of the page height (footer band ignored)"""
+    from PIL import Image
+    d = Path(tempfile.mkdtemp(prefix='lf_'))
+    subprocess.run(['pdftoppm', '-r', '12', '-gray', str(pdf), str(d / 'p')], check=True)
+    bad = []
+    for f in sorted(d.iterdir()):
+        im = Image.open(f); w, h = im.size; px = im.load(); bottom = 0
+        for y in range(int(h * 0.92)):
+            if any(px[x, y] < 235 for x in range(int(w * 0.04), int(w * 0.96))):
+                bottom = y
+        if bottom / h < limit:
+            bad.append(int(f.stem.split('-')[1]) - 1)
+        f.unlink()
+    d.rmdir()
+    return bad
+
+
+ZOOMS = [1.0, 0.99, 0.98, 0.97, 0.985, 0.975, 0.965, 0.96, 1.01, 1.02]
+
+
+def print_pdf(page, src_html, out, variant, newpage=False, nohead=True, key=None, ans=None, fill=True):
+    """print one HTML file; if a page (other than a deliberately short single page) ends above 30% of its height,
+    print it again at a slightly different scale (at most 4% smaller or 2% larger) and keep the best result"""
+    best = None
+    for z in (ZOOMS if fill else [1.0]):
+        res = _print_once(page, src_html, out, variant, newpage, nohead, key, ans, z)
+        bad = low_pages(out) if fill and res[1] > 1 else []
+        if best is None or len(bad) < best[0]:
+            best = (len(bad), z, res)
+            shutil.copy(out, str(out) + '.best')
+        if not bad:
+            break
+    if best[1] != z or bad:
+        shutil.copy(str(out) + '.best', out)
+    os.remove(str(out) + '.best')
+    if best[0]:
+        print(f'    note: {Path(src_html).name}: {best[0]} short page(s) remain')
+    elif best[1] != 1.0:
+        print(f'    {Path(src_html).name}: printed at scale {best[1]}')
+    return best[2]
+
+
+def _print_once(page, src_html, out, variant, newpage, nohead, key, ans, zoom):
     """print one HTML file; return (list of (title, page index) for its h2 headings, page count, named dests)"""
     m = META.MARGINS[variant]
     mm = lambda v: float(v[:-2])
@@ -103,6 +146,8 @@ def print_pdf(page, src_html, out, variant, newpage=False, nohead=True, key=None
         css += 'main.wrap>h2{break-before:page}.lcover+h2,main.wrap>h2:first-child{break-before:auto}'
     if nohead:
         css += 'header.top{display:none!important}main.wrap>h2:first-child{break-before:auto}'
+    if zoom != 1.0:
+        css += f'html{{zoom:{zoom}}}'
     page.add_style_tag(content=css)
     page.evaluate('document.fonts.ready'); page.wait_for_timeout(300)
     # boxes and tables shorter than a third of the printable height never split across pages
@@ -187,7 +232,7 @@ def mark_terms(text, lang, terms, chap):
 # ---------------------------------------------------------------- page numbers
 def stamp_numbers(n_pages, skip, labels, out, variant):
     pdfmetrics.registerFont(TTFont('PlexNum', str(ROOT / 'fonts' / 'ttf' / 'IBMPlexSansArabic-Latin-Regular.ttf')))
-    cv = canvas.Canvas(str(out), pagesize=A4)
+    cv = canvas.Canvas(str(out), pagesize=A4, initialFontName='PlexNum', initialFontSize=9)
     for n in range(n_pages):
         if n not in skip and labels[n] is not None:
             cv.setFont('PlexNum', 9); cv.setFillGray(0.35 if variant == 'print' else 0.45)
@@ -250,7 +295,7 @@ def build(lang, variant):
             parts['cover'] = 1
         for name in ('title', 'preface'):
             f = prepare(name)
-            _, n, _ = print_pdf(pg, f, W / f'{name}.pdf', variant, newpage=True)
+            _, n, _ = print_pdf(pg, f, W / f'{name}.pdf', variant, newpage=True, fill=(name != 'title'))
             parts[name] = n
         for k in L['parts']:
             f = gen(f'part{k}', META.divider_body(lang, k), META.DIVIDER_CSS)
@@ -262,10 +307,16 @@ def build(lang, variant):
             f = prepare(c, index_terms=True, chap=c)
             heads, n, d = print_pdf(pg, f, W / f'{c}.pdf', variant, newpage=bool(newpage), nohead=False, key=L['key'], ans=L['ans'])
             info[c] = (heads, n); dests[c] = d
-        for name in ('glossary', 'references'):
-            f = prepare(name)
-            heads, n, _ = print_pdf(pg, f, W / f'{name}.pdf', variant, newpage=False)
-            info[name] = (heads, n)
+        # the glossary and the references are printed as one flow, so that the references fill the glossary's last page
+        gl = (ROOT / 'src' / lang / 'glossary.html').read_text(encoding='utf8')
+        rf = (ROOT / 'src' / lang / 'references.html').read_text(encoding='utf8')
+        body = rf[rf.index('<main class="wrap">') + len('<main class="wrap">'):rf.index('</main>')]
+        gl = gl.replace('</main>', body + '</main>', 1)
+        f = prepare('glossary', text=gl)
+        heads, n, _ = print_pdf(pg, f, W / 'glossary.pdf', variant, newpage=False)
+        assert len(heads) == 2, heads
+        info['glossary'] = (heads, n); info['references'] = ([], 0)
+        ref_offset = heads[1][1]
 
         # ---- front matter (contents) and index: iterate until the page numbers are stable
         front_pages, index_pages = 1, 1
@@ -283,7 +334,8 @@ def build(lang, variant):
                 add(f'part{k}', 1)
                 for part, c, title, _ in L['chapters']:
                     if part == k: add(c, info[c][1])
-            add('glossary', info['glossary'][1]); add('references', info['references'][1]); add('index', index_pages)
+            add('glossary', info['glossary'][1]); add('references', 0); add('index', index_pages)
+            starts['references'] = starts['glossary'] + ref_offset
             first = 1 if variant == 'digital' else 0
             num = lambda phys: phys - first + 1  # printed page number of a physical page
             # contents table
@@ -301,8 +353,10 @@ def build(lang, variant):
             rows.append((0, L['bm_index'], num(starts['index'])))
             front_src = (ROOT / 'src' / lang / 'front.html').read_text(encoding='utf8')
             front_src = front_src.replace('<!--TOC-->', META.toc_rows(lang, rows))
+            # the contents table and the study plan start on a new page; the shorter sections after them flow on
+            front_src = front_src.replace('</head>', '<style>#i2,#i3{break-before:page}</style></head>', 1)
             f = prepare('front', front_src)
-            _, n_front, _ = print_pdf(pg, f, W / 'front.pdf', variant, newpage=True)
+            _, n_front, _ = print_pdf(pg, f, W / 'front.pdf', variant, newpage=False)
             # index
             entries = {}
             for c, d in dests.items():
@@ -326,6 +380,8 @@ def build(lang, variant):
     for _, c, _, _ in L['chapters']: files[c] = W / f'{c}.pdf'
     mw = PdfWriter()
     for key in seq:
+        if key == 'references':
+            continue  # printed together with the glossary
         mw.append(str(files[key]), import_outline=False)
     merged = W / 'merged.pdf'; mw.write(str(merged))
     total = len(PdfReader(str(merged)).pages)

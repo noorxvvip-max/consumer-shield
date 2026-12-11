@@ -14,6 +14,8 @@ a.ixa { color: inherit; text-decoration: none }
 .lcover .lcgoals { padding: 3.5mm 5mm; max-width: none; border-radius: 10px }
 .lcover .lcgoals .lch { margin: 0 0 1mm; font-size: 13px }
 .lcover .lcgoals ul { font-size: 12.5px; line-height: 1.6 }
+.lcover { break-before: auto !important; page-break-before: auto !important; margin-top: 9mm !important; break-inside: avoid }
+.ucover + .lcover { margin-top: 0 !important }
 .lcover + h2 { break-before: auto !important; page-break-before: auto !important; margin-top: 2mm !important; border-top: 0 !important; padding-top: 0 !important }
 
 /* ---- title page and copyright page */

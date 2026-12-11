@@ -3,6 +3,7 @@
 Every number that appears in a solution is computed here, and every final answer is checked with SymPy
 (`check(...)` raises if anything disagrees), so the printed answers cannot drift from the mathematics.
 """
+import re
 from math import gcd, isqrt
 from sympy import isprime, factorint, totient, divisor_sigma, divisor_count, legendre_symbol, primerange, n_order
 from sympy.ntheory.modular import crt
@@ -27,6 +28,54 @@ def mod(x):
     return f'\\pmod{{{x}}}' if len(str(x)) > 1 else f'\\pmod {x}'
 
 
+AR_RUN = re.compile(r'([\u0600-\u06FF](?:[\u0600-\u06FF\s]*[\u0600-\u06FF])?|[؛،:])')
+
+
+def bidi_ar(text):
+    """Arabic text mixed with formulas typed as plain text, e.g. 'لأن 1409 ≡ 1 (mod 8)': every Latin/number run
+    becomes one left-to-right isolate, so that the run is not reordered inside the right-to-left sentence"""
+    out = []
+    for seg in AR_RUN.split(text):
+        if not seg or AR_RUN.fullmatch(seg) or not re.search(r'[0-9A-Za-z]', seg):
+            out.append(seg); continue
+        lead = seg[:len(seg) - len(seg.lstrip())]; trail = seg[len(seg.rstrip()):]; core = seg.strip()
+        pre = post = ''
+        while True:
+            if core and core[-1] in '.,:;':
+                core, post = core[:-1].rstrip(), core[-1] + post
+            elif core.count(')') > core.count('(') and core.endswith(')'):
+                core, post = core[:-1].rstrip(), ')' + post
+            elif core.count('(') > core.count(')') and core.startswith('('):
+                core, pre = core[1:].lstrip(), pre + '('
+            else:
+                break
+        lab = re.match(r'(\(\d+\))\s+(.+)$', core) if not pre else None
+        if lab:  # a leading item label '(3)' stays first in the right-to-left reading order
+            out.append(f'{lead}<bdi dir="ltr">{lab.group(1)}</bdi> <bdi dir="ltr">{lab.group(2)}</bdi>{post}{trail}')
+            continue
+        out.append(f'{lead}{pre}<bdi dir="ltr">{core}</bdi>{post}{trail}')
+    return ''.join(out)
+
+
+
+def ar_text_fix(html):
+    """apply bidi_ar to the plain-text parts of an Arabic line (tags and TeX are left alone)"""
+    if 'bdi dir="ltr"' in html:
+        return html
+    toks = re.split(r'(<[^>]+>|\\\(.*?\\\))', html)
+    return ''.join(t if (t.startswith('<') or t.startswith('\\(')) else bidi_ar(t) for t in toks)
+
+
+WHY = re.compile(r'<span class="why">\(([^<]*)\)</span>')
+
+
+def fix_ar_tail(t):
+    """wrap an Arabic reason in a right-to-left isolate, with its formulas as left-to-right isolates"""
+    if not re.search(r'[\u0600-\u06FF]', t):
+        return t
+    return WHY.sub(lambda mm: f'<span class="why"><bdi dir="rtl">({bidi_ar(mm.group(1))})</bdi></span>', t)
+
+
 class Sol:
     """solution lines in both languages"""
 
@@ -34,7 +83,7 @@ class Sol:
         self.en, self.ar = [], []
 
     def t(self, en, ar):  # a line of text (may contain m(...))
-        self.en.append(f'<span class="st">{en}</span>'); self.ar.append(f'<span class="st">{ar}</span>')
+        self.en.append(f'<span class="st">{en}</span>'); self.ar.append(f'<span class="st">{ar_text_fix(ar)}</span>')
         return self
 
     def h(self, en, ar):  # a bold step heading
@@ -43,7 +92,7 @@ class Sol:
     def x(self, tex, arrow=False, en_tail='', ar_tail=''):  # a line of math (left to right)
         a = '<span class="ar">⇒</span>' if arrow else ''
         self.en.append(f'<span class="st ml" dir="ltr">{a}{m(tex)}{en_tail}</span>')
-        self.ar.append(f'<span class="st ml" dir="ltr">{a}{m(tex)}{ar_tail}</span>')
+        self.ar.append(f'<span class="st ml" dir="ltr">{a}{m(tex)}{fix_ar_tail(ar_tail)}</span>')
         return self
 
     def xs(self, *texs):  # several short math items on one line
@@ -153,17 +202,17 @@ def q_crt(eqs):
             check(gcd(ms[i], ms[j]) == 1, f'gcd({ms[i]},{ms[j]})=1')
     M = ms[0] * ms[1] * ms[2]
     S.t('so the Chinese Remainder Theorem applies.', 'إذن تنطبق مبرهنة الباقي الصينية.')
-    S.h('Step 3: the numbers M and M<sub>i</sub>.', 'الخطوة 3: العددان M و M<sub>i</sub>.')
+    S.h(f'Step 3: the numbers {m("M")} and {m("M_i")}.', f'الخطوة 3: العددان {m("M")} و {m("M_i")}.')
     S.x(f'M={ms[0]}\\times{ms[1]}\\times{ms[2]}={M}')
     Ms = [M // n for n in ms]
     S.x(',\\quad '.join(f'M_{i + 1}={Ms[i]}' for i in range(3)))
-    S.h('Step 4: the inverses b<sub>i</sub> with M<sub>i</sub>b<sub>i</sub> ≡ 1 (mod m<sub>i</sub>).',
-        'الخطوة 4: المعكوسات b<sub>i</sub> بحيث M<sub>i</sub>b<sub>i</sub> ≡ 1 (mod m<sub>i</sub>).')
+    S.h(f'Step 4: the inverses {m("b_i")} with {m(r"M_ib_i\equiv1\pmod{m_i}")}.',
+        f'الخطوة 4: المعكوسات {m("b_i")} بحيث {m(r"M_ib_i\equiv1\pmod{m_i}")}.')
     bs = []
     for i in range(3):
         S.x(divmod_tex(Ms[i], ms[i]))
         bs.append(inverse_line(S, Ms[i] % ms[i], ms[i], f'b_{i + 1}'))
-    S.h('Step 5: the sum Σ M<sub>i</sub>b<sub>i</sub>r<sub>i</sub>.', 'الخطوة 5: المجموع Σ M<sub>i</sub>b<sub>i</sub>r<sub>i</sub>.')
+    S.h(f'Step 5: the sum {m(r"\sum M_ib_ir_i")}.', f'الخطوة 5: المجموع {m(r"\sum M_ib_ir_i")}.')
     terms = [Ms[i] * bs[i] * rs[i] for i in range(3)]
     for i in range(3):
         S.x(f'{Ms[i]}\\times{bs[i]}\\times{rs[i]}={terms[i]}')
@@ -353,7 +402,7 @@ def q_nested(a, b, c, N=100):
     S.x(f'{b}^{{{c}}}={ph}k+{e}', arrow=True, en_tail=' ...(2)', ar_tail=' ...(2)')
     S.h('Step 3: from (1) and (2)', 'الخطوة 3: من (1) و (2)')
     S.x(f'{a}^{{{b}^{{{c}}}}}=\\left({a}^{{{ph}}}\\right)^k\\cdot{a}^{{{e}}}\\equiv{a}^{{{e}}}{mod(N)}')
-    S.h(f'Step 4: compute {a}<sup>{e}</sup> modulo {N}.', f'الخطوة 4: نحسب {a}<sup>{e}</sup> بالمقياس {N}.')
+    S.h(f'Step 4: compute {m(f"{a}^{{{e}}}")} modulo {N}.', f'الخطوة 4: نحسب {m(f"{a}^{{{e}}}")} بالمقياس {N}.')
     if e == 0:
         ans = 1
     elif e == 1:

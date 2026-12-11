@@ -124,8 +124,7 @@ def c10_intro(E, lang):
                  '<li><strong>الجذور الأولية:</strong> اختبار الجذر الأولي يحتاج فقط <span class="m" dir="ltr">\\(g^{\\phi(m)/q}\\)</span> للأعداد الأولية <span class="m" dir="ltr">\\(q\\mid\\phi(m)\\)</span>؛ وبقية الجذور هي <span class="m" dir="ltr">\\(g^k\\)</span> مع <span class="m" dir="ltr">\\(\\gcd(k,\\phi(m))=1\\)</span>.</li>'
                  '<li><strong>ويلسون:</strong> اكتب العوامل الناقصة على الصورة <span class="m" dir="ltr">\\(p-k\\equiv-k\\)</span>.</li>'
                  '<li><strong>الأسس المتداخلة:</strong> اختزل الأس بالمقياس <span class="m" dir="ltr">\\(\\phi(N)\\)</span> (أو بالرتبة)، ثم احسب.</li></ol>')
-    return (box('idea', T['lab_idea'], 'What is in this chapter?' if lang == 'en' else 'ماذا في هذا الفصل؟', idea)
-            + box('warn', T['lab_warn'], 'Before you start' if lang == 'en' else 'قبل أن تبدأ', warn)
+    return (box('idea', T['lab_idea'], 'What is in this chapter?' if lang == 'en' else 'ماذا في هذا الفصل؟', idea.replace('</ul>', '') + warn.replace('<ul>', ''))
             + box('map', T['lab_tab'], tab_title, note + table)
             + box('steps', T['lab_steps'], 'What to focus on' if lang == 'en' else 'على ماذا تركّز', steps)), where, in_all
 

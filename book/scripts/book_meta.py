@@ -18,7 +18,7 @@ LANG = {
                      (1, 'c03', 'الوحدة الثالثة: فيرما، ويلسون، والقواسم', 1), (1, 'c04', 'الوحدة الرابعة: الأعداد التامة ودالة أويلر', 1),
                      (1, 'c05', 'الوحدة الخامسة: الجذور الأولية والرواسب التربيعية', 1), (2, 'c06', 'ملخص المراجعة النهائي', 0),
                      (2, 'c07', 'أهم الإثباتات', 0), (2, 'c08', 'قوالب الإجابة', 0), (2, 'c09', 'ورقة القوانين', 0),
-                     (3, 'c10', 'نماذج اختبارات نهائية محلولة', 1), (3, 'c11', 'اختبارات تجريبية', 1)],
+                     (3, 'c10', 'نماذج اختبارات نهائية محلولة', 0), (3, 'c11', 'اختبارات تجريبية', 0)],
         'parts': {1: ('الجزء الأول', 'الوحدات الخمس', '45 درساً، مع خريطة ذهنية واختبار قصير في آخر كل درس وكل وحدة'),
                   2: ('الجزء الثاني', 'المراجعة', 'الملخص، وأهم الإثباتات، وقوالب الإجابة، وورقة القوانين'),
                   3: ('الجزء الثالث', 'الاختبارات', 'أربعة نماذج اختبارات نهائية محلولة، وثمانية اختبارات تجريبية')},
@@ -38,7 +38,7 @@ LANG = {
                      (1, 'c03', 'Unit 3: Fermat, Wilson and Divisor Functions', 1), (1, 'c04', "Unit 4: Perfect Numbers and Euler's Function", 1),
                      (1, 'c05', 'Unit 5: Primitive Roots and Quadratic Residues', 1), (2, 'c06', 'Final Review Summary', 0),
                      (2, 'c07', 'Key Proofs', 0), (2, 'c08', 'Answer Templates', 0), (2, 'c09', 'Formula Sheet', 0),
-                     (3, 'c10', 'Solved Sample Final Exams', 1), (3, 'c11', 'Practice Exams', 1)],
+                     (3, 'c10', 'Solved Sample Final Exams', 0), (3, 'c11', 'Practice Exams', 0)],
         'parts': {1: ('Part One', 'The Five Units', '45 lessons, each unit with a mind map, and a short quiz at the end of every lesson and every unit'),
                   2: ('Part Two', 'Review', 'The summary, the key proofs, the answer templates and the formula sheet'),
                   3: ('Part Three', 'Exams', 'Four solved sample final exams and eight practice exams')},
@@ -59,7 +59,7 @@ COVER_CSS = """@page{size:A4;margin:0} html,body{margin:0}
 .art{position:absolute;inset:0} .art svg{width:210mm;height:297mm;display:block}
 .t{position:absolute;top:30mm;left:0;right:0;text-align:center}
 .t1{font-size:66pt;font-weight:700;color:#f3d48a;line-height:1.2}
-.en{font-weight:600;letter-spacing:.4em;font-size:13pt;color:#d9e6ea;margin-top:4mm}
+.sec{font-weight:600;letter-spacing:.4em;font-size:13pt;color:#d9e6ea;margin-top:4mm}
 .bar{width:46mm;height:1.2mm;background:#d8b25c;margin:8mm auto 7mm;border-radius:1mm}
 .t2{font-size:16pt;color:#e9f1f3;line-height:1.9}
 .sub{font-size:13pt;color:#cfe0e6;margin-top:5mm}
@@ -71,7 +71,7 @@ def cover_body(lang, inner=False):
     L = LANG[lang]
     second = 'NUMBER THEORY' if lang == 'ar' else 'A COMPLETE STUDY GUIDE'
     return (f'<section class="pg"><div class="art">{front_svg()}</div><div class="t"><div class="t1">{L["title"]}</div>'
-            f'<div class="en">{second}</div><div class="bar"></div><div class="t2">{L["cover_tag"]}</div>'
+            f'<div class="sec">{second}</div><div class="bar"></div><div class="t2">{L["cover_tag"]}</div>'
             f'<div class="sub">{L["subtitle"]}</div></div><div class="au">{L["author"]}</div><div class="b">{L["cover_foot"]}</div></section>')
 
 
