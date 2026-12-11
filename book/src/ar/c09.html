@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>ورقة القوانين</title>
-<link rel="stylesheet" href="../../fonts/fonts.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/covers.css">
+<link rel="stylesheet" href="../../fonts/fonts.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/covers.css"><link rel="stylesheet" href="../../css/book.css">
 
 
 <script>try{var t=localStorage.getItem('nt-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head><body>
@@ -20,7 +20,7 @@
 <li><strong>(e) أهم خاصية في المادة:</strong> إذا قسم <span class="m" dir="ltr">\(a\)</span> عددين فإنه يقسم أي تركيب خطي منهما. تستخدمها في نصف البراهين.</li>
 <li><strong>طريقة أي برهان قسمة:</strong> حوّل <span class="m" dir="ltr">\(a\mid b\)</span> إلى <span class="m" dir="ltr">\(b=aq\)</span>، ثم اعمل جبر، ثم انتهِ بـ <span class="m" dir="ltr">\((\dots)=a\times\)</span>(عدد صحيح) <strong>واذكر أنه صحيح</strong>.</li>
 </ul>
-</div></section><section class="box thm"><div class="lab">نظرية <b>مبدأ أصغر عدد صحيح وخوارزمية القسمة</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Well-ordering.</strong> A nonempty set of integers with a lower bound has a least element (and one with an upper bound has a largest element).</p>
+</div></section><section class="box thm"><div class="lab">مبرهنة <b>مبدأ أصغر عدد صحيح وخوارزمية القسمة</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Well-ordering.</strong> A nonempty set of integers with a lower bound has a least element (and one with an upper bound has a largest element).</p>
 <p><strong>Division Algorithm.</strong> For <span class="m" dir="ltr">\(a,b&gt;0\)</span> there is exactly one pair <span class="m" dir="ltr">\(q,r\)</span> with <span class="m" dir="ltr">\(a=bq+r\)</span> and <span class="m" dir="ltr">\(0\le r&lt;b\)</span>.</p>
 <p><strong>Consequence.</strong> For <span class="m" dir="ltr">\(m&gt;0\)</span> every integer has exactly one of the forms <span class="m" dir="ltr">\(mk,\ mk+1,\ \dots,\ mk+(m-1)\)</span>.</p>
 </div><ul>
@@ -36,7 +36,7 @@
 <li><strong>مثال:</strong> <span class="m" dir="ltr">\(\gcd(238,574)=14\)</span> و <span class="m" dir="ltr">\(\operatorname{lcm}(238,574)=9758\)</span>.</li>
 <li>لبرهان أن <span class="m" dir="ltr">\(\gcd(\dots)=d\)</span> أثبت الشرطين (i) و (ii)، أو أثبت أن <span class="m" dir="ltr">\(d\)</span> يقسم الطرفين وأن كل قاسم مشترك يقسم <span class="m" dir="ltr">\(d\)</span>.</li>
 </ul>
-</div></section><section class="box thm"><div class="lab">نظرية <b>gcd كتركيب خطي ونتائجه</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Bézout.</strong> <span class="m" dir="ltr">\(\gcd(a,b)=ax+by\)</span> for suitable integers <span class="m" dir="ltr">\(x,y\)</span> (run Euclid backwards).</p>
+</div></section><section class="box thm"><div class="lab">مبرهنة <b>gcd كتركيب خطي ونتائجه</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Bézout.</strong> <span class="m" dir="ltr">\(\gcd(a,b)=ax+by\)</span> for suitable integers <span class="m" dir="ltr">\(x,y\)</span> (run Euclid backwards).</p>
 <p><strong>Corollary 1.</strong> <span class="m" dir="ltr">\(d\mid ab\)</span> and <span class="m" dir="ltr">\(\gcd(d,a)=1\)</span> <span class="m" dir="ltr">\(\Rightarrow d\mid b\)</span>.<br/><strong>Corollary 2.</strong> Every common divisor of <span class="m" dir="ltr">\(a,b\)</span> divides <span class="m" dir="ltr">\(\gcd(a,b)\)</span>.<br/><strong>Corollary 3.</strong> Coprime <span class="m" dir="ltr">\(a,b\)</span> that both divide <span class="m" dir="ltr">\(m\)</span> <span class="m" dir="ltr">\(\Rightarrow ab\mid m\)</span>.</p>
 <p><strong>Theorem.</strong> If <span class="m" dir="ltr">\(ax+by=1\)</span> for some <span class="m" dir="ltr">\(x,y\)</span>, then <span class="m" dir="ltr">\(\gcd(a,b)=1\)</span>.<br/><strong>Theorem.</strong> <span class="m" dir="ltr">\(\gcd(a,b)\)</span> is the <strong>least positive</strong> value of <span class="m" dir="ltr">\(ax+by\)</span>.</p>
 </div><ul>
@@ -61,7 +61,7 @@
 <li><strong>اختبار الأولية:</strong> جرّب القسمة على الأعداد الأولية <span class="m" dir="ltr">\(\le\sqrt n\)</span> فقط.</li>
 <li><strong>حدسيتان (غير مبرهنتين):</strong> Goldbach: كل عدد زوجي <span class="m" dir="ltr">\(&gt;2\)</span> مجموع عددين أوليين. وهل يوجد عدد لا نهائي من الأعداد الأولية على صورة <span class="m" dir="ltr">\(n^2+1\)</span>؟</li>
 </ul>
-</div></section><section class="box thm"><div class="lab">نظرية <b>المبرهنة الأساسية للتحليل</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Euclid's lemma.</strong> A prime dividing <span class="m" dir="ltr">\(ab\)</span> divides <span class="m" dir="ltr">\(a\)</span> or <span class="m" dir="ltr">\(b\)</span> (and a prime dividing <span class="m" dir="ltr">\(a_1\cdots a_n\)</span> divides some <span class="m" dir="ltr">\(a_i\)</span>).</p>
+</div></section><section class="box thm"><div class="lab">مبرهنة <b>المبرهنة الأساسية للتحليل</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Euclid's lemma.</strong> A prime dividing <span class="m" dir="ltr">\(ab\)</span> divides <span class="m" dir="ltr">\(a\)</span> or <span class="m" dir="ltr">\(b\)</span> (and a prime dividing <span class="m" dir="ltr">\(a_1\cdots a_n\)</span> divides some <span class="m" dir="ltr">\(a_i\)</span>).</p>
 <p><strong>Prime Lemma.</strong> A prime dividing <span class="m" dir="ltr">\(q_1\cdots q_n\)</span> (all <span class="m" dir="ltr">\(q_i\)</span> prime) equals one of the <span class="m" dir="ltr">\(q_i\)</span>.</p>
 <p><strong>Fundamental Theorem of Arithmetic.</strong> Every <span class="m" dir="ltr">\(n\ge2\)</span> is a product of primes in exactly one way up to order: <span class="m" dir="ltr">\(n=\prod p_i^{\alpha_i}\)</span>.</p>
 <p><strong>Theorem.</strong> With <span class="m" dir="ltr">\(m=\prod p_i^{e_i}\)</span> and <span class="m" dir="ltr">\(n=\prod p_i^{f_i}\)</span>:</p>
@@ -78,7 +78,7 @@
 <li><strong>مثال كلاسيكي:</strong> إذا كان <span class="m" dir="ltr">\(13p+1=n^2\)</span> فإن <span class="m" dir="ltr">\(13p=(n-1)(n+1)\)</span>، ومنها تجرّب الحالات.</li>
 <li><strong>للأسئلة النظرية:</strong> المربع الكامل <span class="m" dir="ltr">\(\equiv0,1\pmod4\)</span> وعدد قواسمه <strong>فردي</strong>.</li>
 </ul>
-</div></section><section class="box thm"><div class="lab">نظرية <b>المعادلات الديوفانتية</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(ax+by=c\)</span> with integers <span class="m" dir="ltr">\(a,b,c\)</span>, solved in integers, is a <strong>linear Diophantine equation</strong>.</p>
+</div></section><section class="box thm"><div class="lab">مبرهنة <b>المعادلات الديوفانتية</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(ax+by=c\)</span> with integers <span class="m" dir="ltr">\(a,b,c\)</span>, solved in integers, is a <strong>linear Diophantine equation</strong>.</p>
 <p><strong>Theorem.</strong> Let <span class="m" dir="ltr">\(d=\gcd(a,b)\)</span>. If <span class="m" dir="ltr">\(d\nmid c\)</span>: <strong>no</strong> solutions. If <span class="m" dir="ltr">\(d\mid c\)</span>: infinitely many, namely (from one solution <span class="m" dir="ltr">\((x_0,y_0)\)</span>)</p>
 <p></p><div class="dm" dir="ltr">\[x=x_0+\frac bd\,t,\qquad y=y_0-\frac ad\,t,\qquad t\in\mathbb{Z}.\]</div>
 <p><strong>Theorem.</strong> <span class="m" dir="ltr">\(\gcd(a_1,\dots,a_n)=\gcd(\gcd(a_1,a_2),a_3,\dots,a_n)\)</span>.</p>
@@ -116,14 +116,14 @@
 </li>
 <li><strong>إثبات <span class="m" dir="ltr">\(m\mid f(n)\)</span> لكل <span class="m" dir="ltr">\(n\)</span>:</strong> إما بالاستقراء، أو بتجربة كل البواقي <span class="m" dir="ltr">\(n\equiv0,1,\dots,m-1\pmod m\)</span>.</li>
 </ul>
-</div></section><section class="box thm"><div class="lab">نظرية <b>قابلية القسمة على 9</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Theorem.</strong> A number is congruent mod <span class="m" dir="ltr">\(9\)</span> to the sum of its digits (since <span class="m" dir="ltr">\(10\equiv1\pmod9\)</span>).</p>
-</div></div></section><section class="box thm"><div class="lab">نظرية <b>الاختصار والتطابق بمقياس lcm</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Cancellation.</strong> If <span class="m" dir="ltr">\(ka\equiv kb\pmod m\)</span> and <span class="m" dir="ltr">\(d=\gcd(k,m)\)</span>, then <span class="m" dir="ltr">\(a\equiv b\pmod{m/d}\)</span>.</p>
+</div></section><section class="box thm"><div class="lab">مبرهنة <b>قابلية القسمة على 9</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Theorem.</strong> A number is congruent mod <span class="m" dir="ltr">\(9\)</span> to the sum of its digits (since <span class="m" dir="ltr">\(10\equiv1\pmod9\)</span>).</p>
+</div></div></section><section class="box thm"><div class="lab">مبرهنة <b>الاختصار والتطابق بمقياس lcm</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Cancellation.</strong> If <span class="m" dir="ltr">\(ka\equiv kb\pmod m\)</span> and <span class="m" dir="ltr">\(d=\gcd(k,m)\)</span>, then <span class="m" dir="ltr">\(a\equiv b\pmod{m/d}\)</span>.</p>
 <p><strong>Special case.</strong> If <span class="m" dir="ltr">\(\gcd(k,m)=1\)</span>, cancel <span class="m" dir="ltr">\(k\)</span> and keep the modulus <span class="m" dir="ltr">\(m\)</span>.</p>
 <p><strong>Theorem.</strong> <span class="m" dir="ltr">\(a\equiv b\)</span> modulo <span class="m" dir="ltr">\(m_1\)</span> and modulo <span class="m" dir="ltr">\(m_2\)</span> <span class="m" dir="ltr">\(\Rightarrow a\equiv b\pmod{[m_1,m_2]}\)</span>.</p>
 </div><ul>
 <li><strong>عند الاختصار على عامل ليس أولياً مع <span class="m" dir="ltr">\(m\)</span> يتغير المقياس إلى <span class="m" dir="ltr">\(\frac md\)</span>.</strong></li>
 </ul>
-</div></section><section class="box thm"><div class="lab">نظرية <b>التطابق الخطي <span class="m" dir="ltr">\(ax\equiv b\pmod m\)</span></b></div><div class="in"><div class="en" dir="ltr"><p><strong>Theorem.</strong> With <span class="m" dir="ltr">\(d=\gcd(a,m)\)</span>, <span class="m" dir="ltr">\(ax\equiv b\pmod m\)</span> is solvable <strong>exactly when <span class="m" dir="ltr">\(d\mid b\)</span></strong>, and then it has <strong><span class="m" dir="ltr">\(d\)</span></strong> solutions mod <span class="m" dir="ltr">\(m\)</span>:</p>
+</div></section><section class="box thm"><div class="lab">مبرهنة <b>التطابق الخطي <span class="m" dir="ltr">\(ax\equiv b\pmod m\)</span></b></div><div class="in"><div class="en" dir="ltr"><p><strong>Theorem.</strong> With <span class="m" dir="ltr">\(d=\gcd(a,m)\)</span>, <span class="m" dir="ltr">\(ax\equiv b\pmod m\)</span> is solvable <strong>exactly when <span class="m" dir="ltr">\(d\mid b\)</span></strong>, and then it has <strong><span class="m" dir="ltr">\(d\)</span></strong> solutions mod <span class="m" dir="ltr">\(m\)</span>:</p>
 <p></p><div class="dm" dir="ltr">\[x\equiv x_0+\frac md\,t\pmod m,\qquad t=0,1,\dots,d-1.\]</div>
 </div><section class="box steps"><div class="lab">خطوات الفهم <b>الخطوات</b></div><div class="in"><ol>
 <li><span class="m" dir="ltr">\(d=\gcd(a,m)\)</span>. إذا <span class="m" dir="ltr">\(d\nmid b\)</span> ← لا حل.</li>
@@ -133,7 +133,7 @@
 </div></section><ul>
 <li><strong>مثال:</strong> <span class="m" dir="ltr">\(6x\equiv4\pmod{10}\)</span>: <span class="m" dir="ltr">\(d=2\)</span> ← <span class="m" dir="ltr">\(3x\equiv2\pmod5\)</span> ← <span class="m" dir="ltr">\(x_0=4\)</span> ← الحلان <span class="m" dir="ltr">\(x\equiv4,9\pmod{10}\)</span>.</li>
 </ul>
-</div></section><section class="box thm"><div class="lab">نظرية <b>مبرهنة الباقي الصينية (CRT)</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Chinese Remainder Theorem.</strong> For pairwise coprime <span class="m" dir="ltr">\(m_1,\dots,m_r\)</span>, the system <span class="m" dir="ltr">\(x\equiv a_i\pmod{m_i}\)</span> has a solution, unique mod <span class="m" dir="ltr">\(M=m_1\cdots m_r\)</span>:</p>
+</div></section><section class="box thm"><div class="lab">مبرهنة <b>مبرهنة الباقي الصينية (CRT)</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Chinese Remainder Theorem.</strong> For pairwise coprime <span class="m" dir="ltr">\(m_1,\dots,m_r\)</span>, the system <span class="m" dir="ltr">\(x\equiv a_i\pmod{m_i}\)</span> has a solution, unique mod <span class="m" dir="ltr">\(M=m_1\cdots m_r\)</span>:</p>
 <p></p><div class="dm" dir="ltr">\[x_0=\sum_i M_ib_ia_i,\qquad M_i=\frac M{m_i},\qquad M_ib_i\equiv1\pmod{m_i}.\]</div>
 </div><section class="box steps"><div class="lab">خطوات الفهم <b>الخطوات</b></div><div class="in"><ol>
 <li>تأكد أن المقاييس أولية فيما بينها <strong>مثنى مثنى</strong>.</li>
@@ -151,14 +151,14 @@
 </div><ul>
 <li>هذه أدوات برهان فيرما: نضرب الأعداد <span class="m" dir="ltr">\(a,2a,\dots,(p-1)a\)</span> معاً ونختصر <span class="m" dir="ltr">\((p-1)!\)</span>.</li>
 </ul>
-</div></section><section class="box thm"><div class="lab">نظرية <b>مبرهنة فيرما الصغرى</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Fermat's Little Theorem.</strong> <span class="m" dir="ltr">\(p\)</span> prime, <span class="m" dir="ltr">\(p\nmid a\)</span> <span class="m" dir="ltr">\(\Rightarrow a^{p-1}\equiv1\pmod p\)</span>.</p>
+</div></section><section class="box thm"><div class="lab">مبرهنة <b>مبرهنة فيرما الصغرى</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Fermat's Little Theorem.</strong> <span class="m" dir="ltr">\(p\)</span> prime, <span class="m" dir="ltr">\(p\nmid a\)</span> <span class="m" dir="ltr">\(\Rightarrow a^{p-1}\equiv1\pmod p\)</span>.</p>
 <p><strong>Corollary.</strong> <span class="m" dir="ltr">\(p\)</span> prime <span class="m" dir="ltr">\(\Rightarrow a^p\equiv a\pmod p\)</span> for <strong>every</strong> <span class="m" dir="ltr">\(a\)</span>.</p>
 </div><ul>
 <li><strong>باقي <span class="m" dir="ltr">\(a^k\pmod p\)</span>:</strong> اقسم الأس <span class="m" dir="ltr">\(k\)</span> على <span class="m" dir="ltr">\(p-1\)</span> وخذ الباقي: <span class="m" dir="ltr">\(a^k\equiv a^{k\bmod(p-1)}\)</span>.</li>
 <li><strong>مثال:</strong> <span class="m" dir="ltr">\(3^{100}\pmod7\)</span>: <span class="m" dir="ltr">\(100=6\cdot16+4\)</span> ← <span class="m" dir="ltr">\(3^{100}\equiv3^4=81\equiv4\pmod7\)</span>.</li>
 <li><strong>في البراهين:</strong> لإثبات <span class="m" dir="ltr">\(n\mid a^k-a\)</span> حلّل <span class="m" dir="ltr">\(n\)</span> إلى أعداد أولية، وطبّق <strong><bdi dir="ltr">Corollary</bdi></strong> على كل عدد أولي، ثم استخدم Corollary 3 من الوحدة الأولى.</li>
 </ul>
-</div></section><section class="box thm"><div class="lab">نظرية <b>x² ≡ 1، الزمرة U(p)، ومبرهنة ويلسون</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Example.</strong> Modulo a prime <span class="m" dir="ltr">\(p\)</span>, <span class="m" dir="ltr">\(x^2\equiv1\)</span> only for <span class="m" dir="ltr">\(x\equiv\pm1\)</span> (i.e. <span class="m" dir="ltr">\(1\)</span> and <span class="m" dir="ltr">\(p-1\)</span>).</p>
+</div></section><section class="box thm"><div class="lab">مبرهنة <b>x² ≡ 1، الزمرة U(p)، ومبرهنة ويلسون</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Example.</strong> Modulo a prime <span class="m" dir="ltr">\(p\)</span>, <span class="m" dir="ltr">\(x^2\equiv1\)</span> only for <span class="m" dir="ltr">\(x\equiv\pm1\)</span> (i.e. <span class="m" dir="ltr">\(1\)</span> and <span class="m" dir="ltr">\(p-1\)</span>).</p>
 <p><strong>Theorem.</strong> <span class="m" dir="ltr">\(U(p)=\{1,\dots,p-1\}\)</span> is a group under multiplication mod <span class="m" dir="ltr">\(p\)</span>.</p>
 <p><strong>Wilson's Theorem.</strong> <span class="m" dir="ltr">\(p&gt;1\)</span> is prime <strong>exactly when</strong> <span class="m" dir="ltr">\((p-1)!\equiv-1\pmod p\)</span>.</p>
 </div><ul>
@@ -215,7 +215,7 @@
 <li><strong>خواص :</strong> <span class="m" dir="ltr">\(\phi(n)\)</span> زوجي لكل <span class="m" dir="ltr">\(n\ge3\)</span>. و <span class="m" dir="ltr">\(\phi(2n)=\phi(n)\)</span> إذا <span class="m" dir="ltr">\(n\)</span> فردي، و <span class="m" dir="ltr">\(\phi(2n)=2\phi(n)\)</span> إذا <span class="m" dir="ltr">\(n\)</span> زوجي. و <span class="m" dir="ltr">\(\sigma(p)+\phi(p)=p\,d(p)\)</span> للعدد الأولي <span class="m" dir="ltr">\(p\)</span>.</li>
 <li><strong>إيجاد كل <span class="m" dir="ltr">\(n\)</span> حيث <span class="m" dir="ltr">\(\phi(n)=k\)</span>:</strong> كل <span class="m" dir="ltr">\(p\mid n\)</span> يحقق <span class="m" dir="ltr">\((p-1)\mid k\)</span>. اجمع الأعداد الأولية الممكنة وجرّب.</li>
 </ul>
-</div></section><section class="box thm"><div class="lab">نظرية <b>لاغرانج ومبرهنة أويلر</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Lagrange.</strong> In a finite group <span class="m" dir="ltr">\(G\)</span>, <span class="m" dir="ltr">\(|H|\)</span> divides <span class="m" dir="ltr">\(|G|\)</span> for every subgroup <span class="m" dir="ltr">\(H\)</span>.<br/><strong>Corollary 1.</strong> <span class="m" dir="ltr">\(|a|\)</span> divides <span class="m" dir="ltr">\(|G|\)</span>. <span class="m" dir="ltr">\(\quad\)</span> <strong>Corollary 2.</strong> <span class="m" dir="ltr">\(a^{|G|}=e\)</span>.</p>
+</div></section><section class="box thm"><div class="lab">مبرهنة <b>لاغرانج ومبرهنة أويلر</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Lagrange.</strong> In a finite group <span class="m" dir="ltr">\(G\)</span>, <span class="m" dir="ltr">\(|H|\)</span> divides <span class="m" dir="ltr">\(|G|\)</span> for every subgroup <span class="m" dir="ltr">\(H\)</span>.<br/><strong>Corollary 1.</strong> <span class="m" dir="ltr">\(|a|\)</span> divides <span class="m" dir="ltr">\(|G|\)</span>. <span class="m" dir="ltr">\(\quad\)</span> <strong>Corollary 2.</strong> <span class="m" dir="ltr">\(a^{|G|}=e\)</span>.</p>
 <p><strong>Definitions.</strong> <strong>Canonical reduced residues</strong> mod <span class="m" dir="ltr">\(n\)</span>: the elements of <span class="m" dir="ltr">\(U(n)\)</span>. <strong>Reduced residue system</strong>: <span class="m" dir="ltr">\(\phi(n)\)</span> pairwise incongruent integers, each coprime to <span class="m" dir="ltr">\(n\)</span>.</p>
 <p><strong>Theorem.</strong> If <span class="m" dir="ltr">\(\gcd(a,n)=1\)</span> and <span class="m" dir="ltr">\(\{r_i\}\)</span> is a reduced residue system, so is <span class="m" dir="ltr">\(\{ar_i\}\)</span>.</p>
 <p><strong>Euler's Theorem.</strong> <span class="m" dir="ltr">\(\gcd(a,n)=1\Rightarrow a^{\phi(n)}\equiv1\pmod n\)</span>.</p>
@@ -240,7 +240,7 @@
 <li><strong>مثال:</strong> <span class="m" dir="ltr">\(\mathrm{ord}_7(3)=6=\phi(7)\)</span> إذن <span class="m" dir="ltr">\(3\)</span> جذر أولي لـ 7.</li>
 <li><strong>انتبه:</strong> هذا الاختبار <strong>غير</strong> معيار أويلر للرواسب التربيعية تحت، رغم أن بعض المراجع تسمي الاثنين باسم أويلر.</li>
 </ul>
-</div></section><section class="box thm"><div class="lab">نظرية <b>التطابقات التربيعية ومعيار أويلر</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Note.</strong> <span class="m" dir="ltr">\(x^2\equiv0\pmod p\iff x\equiv0\)</span>.</p>
+</div></section><section class="box thm"><div class="lab">مبرهنة <b>التطابقات التربيعية ومعيار أويلر</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Note.</strong> <span class="m" dir="ltr">\(x^2\equiv0\pmod p\iff x\equiv0\)</span>.</p>
 <p><strong>Remark.</strong> Solutions of <span class="m" dir="ltr">\(x^2\equiv a\pmod p\)</span> come in pairs <span class="m" dir="ltr">\(r,\ p-r\)</span>.</p>
 <p><strong>Theorem.</strong> For an odd prime <span class="m" dir="ltr">\(p\nmid a\)</span>, <span class="m" dir="ltr">\(x^2\equiv a\pmod p\)</span> has <strong>two</strong> solutions or <strong>none</strong>.<br/>(<strong>Not</strong> for composite moduli: <span class="m" dir="ltr">\(x^2\equiv1\pmod8\)</span> has 4 solutions.)</p>
 <p><strong>Euler's Criterion.</strong> For an odd prime <span class="m" dir="ltr">\(p\nmid a\)</span>: solvable <span class="m" dir="ltr">\(\iff a^{\frac{p-1}2}\equiv1\)</span>; not solvable <span class="m" dir="ltr">\(\iff a^{\frac{p-1}2}\equiv-1\pmod p\)</span>.</p>

@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html dir="ltr" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Final Review Summary</title>
-<link rel="stylesheet" href="../../fonts/fonts.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/covers.css">
+<link rel="stylesheet" href="../../fonts/fonts.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/covers.css"><link rel="stylesheet" href="../../css/book.css">
 
 
 <script>try{var t=localStorage.getItem('nt-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head><body>
 <header class="top"><div class="wrap"><h1>Final Review Summary</h1><p class="sub">Methods, proofs and common mistakes, ordered by question type</p></div></header>
 <nav class="toc"><div class="wrap tbar"><div class="scroll"><a href="#i1">1. Systems of Congruences (CRT)</a><a href="#i2">2. The Legendre Symbol for a Large Prime</a><a href="#i3">3. Perfect Numbers</a><a href="#i4">4. Primitive Roots</a><a href="#i5">5. Products Using Wilson</a><a href="#i6">6. The Function φ</a><a href="#i7">7. Nested Exponents (Euler)</a><a href="#i8">8. d(n)=kd(n)=kd(n)=k and Facts about σ\</a><a href="#i9">9. Bonus: Short Proofs from Unit 1</a><a href="#i10">A List of Proofs to Memorize (in Order o</a></div><button aria-label="Toggle theme" class="theme" type="button"></button></div></nav>
-<main class="wrap"><section class="box idea"><div class="lab">In simple terms <b>How to use this summary</b></div><div class="in"><ul>
+<main class="wrap"><section class="box idea"><div class="lab">The idea <b>How to use this summary</b></div><div class="in"><ul>
 <li>It is organized <strong>by type of exam question</strong>, not by the order of the lessons.</li>
 <li>The most common question types in number theory exams come first.</li>
 <li>In each section: <strong>what is asked</strong>, then <strong>the method step by step</strong>, then <strong>the proof as you write it</strong>, then <strong>the traps</strong>.</li>
@@ -57,7 +57,7 @@
 </tr>
 </tbody></table></div>
 </div></section><h2 id="i1"><span class="n">1</span>1. Systems of Congruences (CRT)</h2>
-<section class="box steps"><div class="lab">Steps to understand <b>The method (6 fixed steps)</b></div><div class="in"><ol>
+<section class="box steps"><div class="lab">Step by step <b>The method (6 fixed steps)</b></div><div class="in"><ol>
 <li><strong>Turn each equation into <span class="m" dir="ltr">\(x\equiv a_i\pmod{m_i}\)</span>.</strong> If it is <span class="m" dir="ltr">\(ax\equiv b\pmod m\)</span> with <span class="m" dir="ltr">\(\gcd(a,m)=1\)</span>: add <span class="m" dir="ltr">\(m\)</span> to <span class="m" dir="ltr">\(b\)</span> until it becomes a multiple of <span class="m" dir="ltr">\(a\)</span>, then cancel <span class="m" dir="ltr">\(a\)</span>. Example: <span class="m" dir="ltr">\(3x\equiv25\pmod{26}\)</span> ⇒ <span class="m" dir="ltr">\(25+26=51\)</span> ⇒ <span class="m" dir="ltr">\(3x\equiv51\)</span> ⇒ <span class="m" dir="ltr">\(x\equiv17\)</span>.</li>
 <li><strong>Check the condition:</strong> the moduli are pairwise relatively prime. Write it explicitly: "Note that <span class="m" dir="ltr">\(\gcd(25,26)=\gcd(25,27)\)</span><br/><span class="m" dir="ltr">\(=\gcd(26,27)=1\)</span>".</li>
 <li><strong><span class="m" dir="ltr">\(M=m_1m_2m_3\)</span></strong> and <strong><span class="m" dir="ltr">\(M_i=\frac M{m_i}\)</span></strong>.</li>
@@ -71,7 +71,7 @@
 <li><strong>Note:</strong> when the moduli are consecutive numbers (like 29, 30, 31), one of the inverses is <span class="m" dir="ltr">\(\equiv-1\)</span> at once, because the product of the two neighbours is <span class="m" dir="ltr">\(\equiv-1\)</span>.</li>
 </ul>
 </div></section><h2 id="i2"><span class="n">2</span>2. The Legendre Symbol for a Large Prime</h2>
-<section class="box steps"><div class="lab">Steps to understand <b>The method</b></div><div class="in"><ol>
+<section class="box steps"><div class="lab">Step by step <b>The method</b></div><div class="in"><ol>
 <li><strong>If asked "Show that <span class="m" dir="ltr">\(p\)</span> is prime":</strong> compute <span class="m" dir="ltr">\(\lfloor\sqrt p\rfloor\)</span>, try <strong>every</strong> prime up to this bound, and write the remainder for each.</li>
 <li><strong>Factor the numerator</strong> into primes: <span class="m" dir="ltr">\((ab|p)=(a|p)(b|p)\)</span>, and remove the squares: <span class="m" dir="ltr">\((k^2|p)=1\)</span>.</li>
 <li><strong>The factor 2:</strong> <span class="m" dir="ltr">\((2|p)=1\)</span> if <span class="m" dir="ltr">\(p\equiv\pm1\pmod8\)</span>, and <span class="m" dir="ltr">\(-1\)</span> if <span class="m" dir="ltr">\(p\equiv\pm3\pmod8\)</span>.</li>
@@ -87,7 +87,7 @@
 <li>When reducing, double-check the arithmetic: <span class="m" dir="ltr">\(p=q\times(\dots)+r\)</span>. Write the division in full.</li>
 </ul>
 </div></section><h2 id="i3"><span class="n">3</span>3. Perfect Numbers</h2>
-<section class="box steps"><div class="lab">Steps to understand <b>The possible questions and how to answer each</b></div><div class="in"><ol>
+<section class="box steps"><div class="lab">Step by step <b>The possible questions and how to answer each</b></div><div class="in"><ol>
 <li><strong>"Show that if <span class="m" dir="ltr">\(2^k-1\)</span> is prime then <span class="m" dir="ltr">\(2^{k-1}(2^k-1)\)</span> is perfect"</strong> ⇒ Euclid's proof (below).</li>
 <li><strong>"Show that <span class="m" dir="ltr">\(N\)</span> is perfect"</strong> ⇒ write <span class="m" dir="ltr">\(N=2^{k-1}(2^k-1)\)</span> and prove that <span class="m" dir="ltr">\(2^k-1\)</span> is prime.</li>
 <li><strong>"Is <span class="m" dir="ltr">\(N\)</span> a perfect number?"</strong> ⇒ either (a) <span class="m" dir="ltr">\(N\)</span> is a proper multiple of a perfect number (like 28 or 496) ⇒ not perfect, or (b) compute <span class="m" dir="ltr">\(\sigma(N)\)</span>.</li>
@@ -99,7 +99,7 @@
 <p><strong>Multiple of a perfect number.</strong> If <span class="m" dir="ltr">\(m\)</span> is perfect and <span class="m" dir="ltr">\(m\mid N\)</span>, <span class="m" dir="ltr">\(N&gt;m\)</span>, then every divisor of <span class="m" dir="ltr">\(m\)</span> divides <span class="m" dir="ltr">\(N\)</span>, and <span class="m" dir="ltr">\(N\)</span> divides <span class="m" dir="ltr">\(N\)</span> but not <span class="m" dir="ltr">\(m\)</span>, so <span class="m" dir="ltr">\(\sum_{d\mid N}\frac1d&gt;\sum_{d\mid m}\frac1d=2\)</span>. So <span class="m" dir="ltr">\(N\)</span> is not perfect.</p>
 </div><section class="box warn"><div class="lab">Common mistakes <b>Memorize</b></div><div class="in"><p>The first perfect numbers: <span class="m" dir="ltr">\(6=2(3)\)</span>, <span class="m" dir="ltr">\(28=4(7)\)</span>, <span class="m" dir="ltr">\(496=16(31)\)</span>, <span class="m" dir="ltr">\(8128=64(127)\)</span>. And <span class="m" dir="ltr">\(2^{11}-1=2047=23\times89\)</span> <strong>is not prime</strong> (a favourite trap).</p>
 </div></section><h2 id="i4"><span class="n">4</span>4. Primitive Roots</h2>
-<section class="box steps"><div class="lab">Steps to understand <b>The possible questions</b></div><div class="in"><ol>
+<section class="box steps"><div class="lab">Step by step <b>The possible questions</b></div><div class="in"><ol>
 <li><strong>"Is <span class="m" dir="ltr">\(a\)</span> a primitive root of <span class="m" dir="ltr">\(m\)</span>?"</strong> ⇒ the primitive-root test: compute <span class="m" dir="ltr">\(\phi(m)\)</span>, factor it, and check <span class="m" dir="ltr">\(a^{\phi(m)/q}\)</span> for each prime <span class="m" dir="ltr">\(q\mid\phi(m)\)</span>. If none of them gives 1 ⇒ a primitive root.</li>
 <li><strong>"Use (a) to find all primitive roots of <span class="m" dir="ltr">\(p\)</span>"</strong> ⇒ the roots are <span class="m" dir="ltr">\(a^i\)</span> with <span class="m" dir="ltr">\(\gcd(i,\phi(p))=1\)</span>, and there are <span class="m" dir="ltr">\(\phi(\phi(p))\)</span> of them. Compute each power and reduce it.</li>
 <li><strong>"Prove or disprove: <span class="m" dir="ltr">\(m\)</span> has a primitive root"</strong> (like 8, 12 or 15) ⇒ prove that <span class="m" dir="ltr">\(a^k\equiv1\)</span> for every <span class="m" dir="ltr">\(a\)</span> relatively prime to <span class="m" dir="ltr">\(m\)</span>, with <span class="m" dir="ltr">\(k&lt;\phi(m)\)</span>.</li>
@@ -111,7 +111,7 @@
 <li>We check <span class="m" dir="ltr">\(\frac{\phi(m)}q\)</span> only for the <strong>primes</strong> <span class="m" dir="ltr">\(q\)</span>.</li>
 </ul>
 </div></section><h2 id="i5"><span class="n">5</span>5. Products Using Wilson</h2>
-<section class="box steps"><div class="lab">Steps to understand <b>The only trick you need</b></div><div class="in"><ol>
+<section class="box steps"><div class="lab">Step by step <b>The only trick you need</b></div><div class="in"><ol>
 <li>Always start with Wilson: <span class="m" dir="ltr">\((p-1)!\equiv-1\pmod p\)</span>.</li>
 <li><strong>The key:</strong> <span class="m" dir="ltr">\(p-r\equiv-r\pmod p\)</span>. That is, every large number equals minus a small number.</li>
 <li>Replace half the numbers by minus the other half, and <strong>squares</strong> appear, together with <span class="m" dir="ltr">\(-1\)</span> raised to the number of replacements.</li>
@@ -159,7 +159,7 @@
 </div></section><div class="en" dir="ltr"><p><strong>Template (<span class="m" dir="ltr">\(2^2\cdot4^2\cdots(p-1)^2\)</span>).</strong> By Wilson, <span class="m" dir="ltr">\(1\cdot2\cdots(p-1)\equiv-1\)</span>. Since <span class="m" dir="ltr">\(p-r\equiv-r\)</span>: <span class="m" dir="ltr">\(1\equiv-(p-1)\)</span>, <span class="m" dir="ltr">\(3\equiv-(p-3)\)</span>, …, <span class="m" dir="ltr">\(p-2\equiv-2\)</span>. Replacing the <span class="m" dir="ltr">\(\frac{p-1}2\)</span> odd factors: <span class="m" dir="ltr">\((-1)^{\frac{p-1}2}\,2^2\cdot4^2\cdots(p-1)^2\equiv-1\)</span>, so <span class="m" dir="ltr">\(2^2\cdot4^2\cdots(p-1)^2\equiv(-1)^{\frac{p+1}2}\pmod p\)</span>. <span class="m" dir="ltr">\(\blacksquare\)</span></p>
 </div><section class="box warn"><div class="lab">Common mistakes <b>The "is it still true?" trap</b></div><div class="in"><p>When <span class="m" dir="ltr">\(p\equiv1\pmod4\)</span>, <span class="m" dir="ltr">\(\left(\frac{p-1}2\right)!\equiv\pm1\)</span> does not hold. The counterexample: <span class="m" dir="ltr">\(p=5\)</span>, and <span class="m" dir="ltr">\(2!=2\)</span>.</p>
 </div></section><h2 id="i6"><span class="n">6</span>6. The Function φ</h2>
-<section class="box steps"><div class="lab">Steps to understand <b>The possible questions</b></div><div class="in"><ol>
+<section class="box steps"><div class="lab">Step by step <b>The possible questions</b></div><div class="in"><ol>
 <li><strong>"Define <span class="m" dir="ltr">\(\phi\)</span>"</strong> ⇒ <span class="m" dir="ltr">\(\phi(n)=\#\{x:1\le x&lt;n,\ \gcd(x,n)=1\}\)</span>.</li>
 <li><strong>"Find <span class="m" dir="ltr">\(\phi(N)\)</span>" for a large number</strong> ⇒ factor it (try 2, 3, 7, …), then <span class="m" dir="ltr">\(\phi(p^k)=p^k-p^{k-1}\)</span> and multiply. Example: <span class="m" dir="ltr">\(\phi(54936)\)</span><br/><span class="m" dir="ltr">\(=\phi(2^3)\phi(3^2)\phi(7)\phi(109)\)</span><br/><span class="m" dir="ltr">\(=4\cdot6\cdot6\cdot108=15552\)</span>.</li>
 <li><strong><span class="m" dir="ltr">\(\phi(2n)\)</span></strong> ⇒ <span class="m" dir="ltr">\(\phi(n)\)</span> if <span class="m" dir="ltr">\(n\)</span> is odd, and <span class="m" dir="ltr">\(2\phi(n)\)</span> if <span class="m" dir="ltr">\(n\)</span> is even (write <span class="m" dir="ltr">\(n=2^km\)</span>).</li>
@@ -169,7 +169,7 @@
 </div></section><div class="en" dir="ltr"><p><strong><span class="m" dir="ltr">\(\phi(2n)\)</span>, <span class="m" dir="ltr">\(n\)</span> even.</strong> <span class="m" dir="ltr">\(n=2^km\)</span>, <span class="m" dir="ltr">\(k\ge1\)</span>, <span class="m" dir="ltr">\(m\)</span> odd. <span class="m" dir="ltr">\(\phi(2n)=\phi(2^{k+1})\phi(m)=2^k\phi(m)\)</span> and <span class="m" dir="ltr">\(2\phi(n)=2\cdot2^{k-1}\phi(m)=2^k\phi(m)\)</span>. So <span class="m" dir="ltr">\(\phi(2n)=2\phi(n)\)</span>. <span class="m" dir="ltr">\(\blacksquare\)</span></p>
 </div><section class="box warn"><div class="lab">Common mistakes <b>Trap</b></div><div class="in"><p><span class="m" dir="ltr">\(\phi(ab)=\phi(a)\phi(b)\)</span> <strong>only</strong> when <span class="m" dir="ltr">\(\gcd(a,b)=1\)</span>. That is why we separate <span class="m" dir="ltr">\(2^k\)</span> from the odd part <span class="m" dir="ltr">\(m\)</span>.</p>
 </div></section><h2 id="i7"><span class="n">7</span>7. Nested Exponents (Euler)</h2>
-<section class="box steps"><div class="lab">Steps to understand <b>The method: the remainder of <span class="m" dir="ltr">\(a^{b^c}\)</span> on division by <span class="m" dir="ltr">\(n\)</span></b></div><div class="in"><ol>
+<section class="box steps"><div class="lab">Step by step <b>The method: the remainder of <span class="m" dir="ltr">\(a^{b^c}\)</span> on division by <span class="m" dir="ltr">\(n\)</span></b></div><div class="in"><ol>
 <li><span class="m" dir="ltr">\(\gcd(a,n)=1\)</span>? Compute <span class="m" dir="ltr">\(\phi(n)\)</span> ⇒ <span class="m" dir="ltr">\(a^{\phi(n)}\equiv1\)</span> ...(1)</li>
 <li>Compute the exponent <span class="m" dir="ltr">\(b^c\)</span> <strong>modulo <span class="m" dir="ltr">\(\phi(n)\)</span></strong> (with Euler again or with a small power that gives 1). Write <span class="m" dir="ltr">\(b^c=\phi(n)k+r\)</span> ...(2)</li>
 <li>From (1) and (2): <span class="m" dir="ltr">\(a^{b^c}\equiv a^r\pmod n\)</span>.</li>
@@ -177,20 +177,20 @@
 </ol>
 </div></section><section class="box ex"><div class="lab">Worked example <b>Examples</b></div><div class="in"><p><span class="st ml" dir="ltr"><span class="m" dir="ltr">\(17^{3^{50}}\bmod100\)</span>: <span class="m" dir="ltr">\(\phi(100)=40\)</span></span><span class="st ml" dir="ltr"><span class="m" dir="ltr">\(3^4\equiv1\pmod{40}\)</span></span><span class="st ml" dir="ltr"><span class="ar">⇒</span><span class="m" dir="ltr">\(3^{50}\equiv9\)</span></span><span class="st"><span class="ar">⇒</span> the answer is <span class="m" dir="ltr">\(17^9\equiv97\)</span>.</span><span class="st ml" dir="ltr"><span class="m" dir="ltr">\(10\mid3^{4n}+9\)</span>: <span class="m" dir="ltr">\(3^4=81\equiv1\pmod{10}\)</span></span><span class="st ml" dir="ltr"><span class="ar">⇒</span><span class="m" dir="ltr">\(3^{4n}\equiv1\)</span></span><span class="st ml" dir="ltr"><span class="ar">⇒</span><span class="m" dir="ltr">\(1+9\equiv0\)</span></span></p>
 </div></section><h2 id="i8"><span class="n">8</span>8. <span class="m" dir="ltr">\(d(n)=k\)</span> and Facts about <span class="m" dir="ltr">\(\sigma\)</span> and <span class="m" dir="ltr">\(d\)</span></h2>
-<section class="box steps"><div class="lab">Steps to understand</div><div class="in"><ol>
+<section class="box steps"><div class="lab">Step by step</div><div class="in"><ol>
 <li><span class="m" dir="ltr">\(d(n)=\prod(\alpha_i+1)\)</span>, and <span class="m" dir="ltr">\(\sigma(p^k)=\frac{p^{k+1}-1}{p-1}\)</span>.</li>
 <li><strong>"Find all <span class="m" dir="ltr">\(n\)</span> with <span class="m" dir="ltr">\(d(n)=12\)</span>":</strong> write 12 in every way as a product of numbers greater than 1: <span class="m" dir="ltr">\(12\)</span>, <span class="m" dir="ltr">\(6\cdot2\)</span>, <span class="m" dir="ltr">\(4\cdot3\)</span>, <span class="m" dir="ltr">\(3\cdot2\cdot2\)</span> ⇒ <span class="m" dir="ltr">\(p^{11}\)</span>, <span class="m" dir="ltr">\(p^5q\)</span>, <span class="m" dir="ltr">\(p^3q^2\)</span>, <span class="m" dir="ltr">\(p^2qr\)</span>.</li>
 <li><strong>The smallest <span class="m" dir="ltr">\(n\)</span>:</strong> put the largest exponent on the smallest prime.</li>
 </ol>
 </div></section><h2 id="i9"><span class="n">9</span>9. Bonus: Short Proofs from Unit 1</h2>
-<section class="box steps"><div class="lab">Steps to understand <b>Recurring tricks</b></div><div class="in"><ol>
+<section class="box steps"><div class="lab">Step by step <b>Recurring tricks</b></div><div class="in"><ol>
 <li><strong>Factoring a difference of squares:</strong> <span class="m" dir="ltr">\(n^4+4=(n^2+2)^2-(2n)^2\)</span>. Likewise <span class="m" dir="ltr">\(n^4+n^2+1=(n^2+1)^2-n^2\)</span> and <span class="m" dir="ltr">\(n^4+64=(n^2+8)^2-(4n)^2\)</span>.</li>
 <li><strong>A product of consecutive numbers:</strong> <span class="m" dir="ltr">\(n(n+1)(n+2)(n+3)+1\)</span><br/><span class="m" dir="ltr">\(=(n^2+3n+1)^2\)</span>.</li>
 <li><strong>Linear combinations:</strong> <span class="m" dir="ltr">\(\alpha a+\beta b=1\Rightarrow\gcd(a,b)=1\)</span>. But not with <span class="m" dir="ltr">\(d\ge2\)</span>: <span class="m" dir="ltr">\(3\cdot5+1\cdot7=22\)</span> but <span class="m" dir="ltr">\(\gcd(5,7)=1\)</span>.</li>
 <li><strong>Divisibility by 6 or 8:</strong> cases on the remainder, or the fact that <span class="m" dir="ltr">\(-1\)</span> to an even power equals 1.</li>
 </ol>
 </div></section><h2 id="i10"><span class="n">10</span>A List of Proofs to Memorize (in Order of Importance)</h2>
-<section class="box steps"><div class="lab">Steps to understand</div><div class="in"><ol>
+<section class="box steps"><div class="lab">Step by step</div><div class="in"><ol>
 <li>Euclid's proof for perfect numbers.</li>
 <li>Every even perfect number ends in 6 or 8.</li>
 <li>The primitive-root test (both directions).</li>

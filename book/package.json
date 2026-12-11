@@ -1,0 +1,1 @@
+{ "name": "number-theory-book-build", "private": true, "dependencies": { "katex": "0.16.11" } }

@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html dir="ltr" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Formula Sheet</title>
-<link rel="stylesheet" href="../../fonts/fonts.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/covers.css">
+<link rel="stylesheet" href="../../fonts/fonts.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/covers.css"><link rel="stylesheet" href="../../css/book.css">
 
 
 <script>try{var t=localStorage.getItem('nt-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head><body>
 <header class="top"><div class="wrap"><h1>Formula Sheet</h1><p class="sub">All the formulas and methods in one place</p></div></header>
 <nav class="toc"><div class="wrap tbar"><div class="scroll"><a href="#i1">Unit 1 · Divisibility, gcd and Primes</a><a href="#i2">Unit 2 · Congruences and CRT</a><a href="#i3">Unit 3 · Fermat, Wilson, d(n) and σ(n)</a><a href="#i4">Unit 4 · Perfect Numbers, φ and Euler</a><a href="#i5">Unit 5 · Order, Primitive Roots and the </a><a href="#i6">Which Theorem Do I Use?</a><a href="#i7">Mistakes That Cost Marks</a></div><button aria-label="Toggle theme" class="theme" type="button"></button></div></nav>
-<main class="wrap"><section class="box idea"><div class="lab">In simple terms <b>How to use this page the night before the exam</b></div><div class="in"><ul>
+<main class="wrap"><section class="box idea"><div class="lab">The idea <b>How to use this page the night before the exam</b></div><div class="in"><ul>
 <li>The formal statement is the standard wording and notation; <strong>write it this way in the exam</strong>. The line below it tells you <strong>when to use it</strong>.</li>
 <li>Every number in the small examples has been checked by computer.</li>
 <li>If you forget the proof of a theorem, go back to its unit, where the proof is given in full.</li>
@@ -83,13 +83,13 @@
 <p></p><div class="dm" dir="ltr">\[x=x_0+\frac bd\,t,\qquad y=y_0-\frac ad\,t,\qquad t\in\mathbb{Z}.\]</div>
 <p><strong>Theorem.</strong> <span class="m" dir="ltr">\(\gcd(a_1,\dots,a_n)=\gcd(\gcd(a_1,a_2),a_3,\dots,a_n)\)</span>.</p>
 <p><strong>Theorem.</strong> <span class="m" dir="ltr">\(a_1x_1+\dots+a_nx_n=c\)</span> is solvable exactly when <span class="m" dir="ltr">\(\gcd(a_1,\dots,a_n)\mid c\)</span>, and then infinitely often.</p>
-</div><section class="box steps"><div class="lab">Steps to understand <b>The solution steps (two variables)</b></div><div class="in"><ol>
+</div><section class="box steps"><div class="lab">Step by step <b>The solution steps (two variables)</b></div><div class="in"><ol>
 <li><span class="m" dir="ltr">\(d=\gcd(a,b)\)</span> by Euclid. If <span class="m" dir="ltr">\(d\nmid c\)</span> ⇒ there is no solution.</li>
 <li>Write <span class="m" dir="ltr">\(d=ax'+by'\)</span> by back substitution, then multiply by <span class="m" dir="ltr">\(\frac cd\)</span>: <span class="m" dir="ltr">\(x_0=x'\frac cd\)</span>, <span class="m" dir="ltr">\(y_0=y'\frac cd\)</span>.</li>
 <li>Write the general solution. <strong>Note:</strong> division by <span class="m" dir="ltr">\(d\)</span>, and the two signs are opposite.</li>
 <li><strong>Positive solutions:</strong> solve the inequalities <span class="m" dir="ltr">\(x&gt;0\)</span> and <span class="m" dir="ltr">\(y&gt;0\)</span> to find the values of <span class="m" dir="ltr">\(n\)</span>.</li>
 </ol>
-</div></section><section class="box steps"><div class="lab">Steps to understand <b>With three variables <span class="m" dir="ltr">\(ax+by+cz=e\)</span></b></div><div class="in"><ol>
+</div></section><section class="box steps"><div class="lab">Step by step <b>With three variables <span class="m" dir="ltr">\(ax+by+cz=e\)</span></b></div><div class="in"><ol>
 <li>Let <span class="m" dir="ltr">\(ax+by=\gcd(a,b)\,w\)</span> (an auxiliary variable).</li>
 <li>Solve <span class="m" dir="ltr">\(\gcd(a,b)\,w+cz=e\)</span> ⇒ you get <span class="m" dir="ltr">\(w,z\)</span> in terms of <span class="m" dir="ltr">\(t\)</span>.</li>
 <li>Solve <span class="m" dir="ltr">\(ax+by=\gcd(a,b)\,w\)</span> ⇒ you get <span class="m" dir="ltr">\(x,y\)</span> in terms of <span class="m" dir="ltr">\(t,s\)</span>.</li>
@@ -125,7 +125,7 @@
 </ul>
 </div></section><section class="box thm"><div class="lab">Theorem <b>The linear congruence <span class="m" dir="ltr">\(ax\equiv b\pmod m\)</span></b></div><div class="in"><div class="en" dir="ltr"><p><strong>Theorem.</strong> With <span class="m" dir="ltr">\(d=\gcd(a,m)\)</span>, <span class="m" dir="ltr">\(ax\equiv b\pmod m\)</span> is solvable <strong>exactly when <span class="m" dir="ltr">\(d\mid b\)</span></strong>, and then it has <strong><span class="m" dir="ltr">\(d\)</span></strong> solutions mod <span class="m" dir="ltr">\(m\)</span>:</p>
 <p></p><div class="dm" dir="ltr">\[x\equiv x_0+\frac md\,t\pmod m,\qquad t=0,1,\dots,d-1.\]</div>
-</div><section class="box steps"><div class="lab">Steps to understand <b>The steps</b></div><div class="in"><ol>
+</div><section class="box steps"><div class="lab">Step by step <b>The steps</b></div><div class="in"><ol>
 <li><span class="m" dir="ltr">\(d=\gcd(a,m)\)</span>. If <span class="m" dir="ltr">\(d\nmid b\)</span> ⇒ no solution.</li>
 <li>Divide everything by <span class="m" dir="ltr">\(d\)</span>: <span class="m" dir="ltr">\(\frac ad x\equiv\frac bd\pmod{\frac md}\)</span>, and solve it to get <span class="m" dir="ltr">\(x_0\)</span>.</li>
 <li>Write all <span class="m" dir="ltr">\(d\)</span> solutions modulo <span class="m" dir="ltr">\(m\)</span>.</li>
@@ -135,7 +135,7 @@
 </ul>
 </div></section><section class="box thm"><div class="lab">Theorem <b>The Chinese Remainder Theorem (CRT)</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Chinese Remainder Theorem.</strong> For pairwise coprime <span class="m" dir="ltr">\(m_1,\dots,m_r\)</span>, the system <span class="m" dir="ltr">\(x\equiv a_i\pmod{m_i}\)</span> has a solution, unique mod <span class="m" dir="ltr">\(M=m_1\cdots m_r\)</span>:</p>
 <p></p><div class="dm" dir="ltr">\[x_0=\sum_i M_ib_ia_i,\qquad M_i=\frac M{m_i},\qquad M_ib_i\equiv1\pmod{m_i}.\]</div>
-</div><section class="box steps"><div class="lab">Steps to understand <b>The steps</b></div><div class="in"><ol>
+</div><section class="box steps"><div class="lab">Step by step <b>The steps</b></div><div class="in"><ol>
 <li>Make sure the moduli are <strong>pairwise</strong> relatively prime.</li>
 <li>Compute <span class="m" dir="ltr">\(M\)</span> and each <span class="m" dir="ltr">\(M_i=\frac M{m_i}\)</span>.</li>
 <li>Solve <span class="m" dir="ltr">\(M_ib_i\equiv1\pmod{m_i}\)</span> for each <span class="m" dir="ltr">\(i\)</span>.</li>
@@ -253,7 +253,7 @@
 <p><span class="m" dir="ltr">\((-1|p)=+1\)</span> for <span class="m" dir="ltr">\(p\equiv1\pmod4\)</span>; <span class="m" dir="ltr">\(\ -1\)</span> for <span class="m" dir="ltr">\(p\equiv3\pmod4\)</span>.</p>
 <p><span class="m" dir="ltr">\((2|p)=+1\)</span> for <span class="m" dir="ltr">\(p\equiv\pm1\pmod8\)</span>; <span class="m" dir="ltr">\(\ -1\)</span> for <span class="m" dir="ltr">\(p\equiv\pm3\pmod8\)</span>.</p>
 <p><strong>Quadratic Reciprocity.</strong> For odd primes <span class="m" dir="ltr">\(p\ne q\)</span>: <span class="m" dir="ltr">\((p|q)=-(q|p)\)</span> if <span class="m" dir="ltr">\(p\equiv q\equiv3\pmod4\)</span>, and <span class="m" dir="ltr">\((p|q)=(q|p)\)</span> otherwise.</p>
-</div><section class="box steps"><div class="lab">Steps to understand <b>The steps for computing <span class="m" dir="ltr">\((a|p)\)</span></b></div><div class="in"><ol>
+</div><section class="box steps"><div class="lab">Step by step <b>The steps for computing <span class="m" dir="ltr">\((a|p)\)</span></b></div><div class="in"><ol>
 <li>Reduce <span class="m" dir="ltr">\(a\)</span> modulo <span class="m" dir="ltr">\(p\)</span> (property A). You may use a negative remainder.</li>
 <li>Factor <span class="m" dir="ltr">\(a\)</span> into <span class="m" dir="ltr">\((-1)\)</span>, <span class="m" dir="ltr">\(2\)</span> and odd primes (property C), and remove the squares (property B).</li>
 <li>Compute <span class="m" dir="ltr">\((-1|p)\)</span> and <span class="m" dir="ltr">\((2|p)\)</span> with their rules.</li>

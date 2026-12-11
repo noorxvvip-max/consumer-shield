@@ -1,0 +1,25 @@
+/* Black-and-white print edition: greys only, light grey boxes with clear dark borders, nothing bleeds off the page. */
+:root, :root[data-theme=light] {
+  --ld0:#ffffff; --ld1:#000000; --ld2:#4a4a4a; --ld3:#8c8c8c; --ld4:#f7f7f7;
+  --ld5:#262626; --ld6:#f0f0f0; --ld7:#262626; --ld8:#f3f3f3; --ld9:#262626; --ld10:#f5f5f5;
+  --ld11:#000000; --ld12:#ececec; --ld13:#262626; --ld14:#f3f3f3; --ld15:#262626; --ld16:#ffffff; --ld17:#f5f5f5;
+  --ld18:#e6e6e6; --ld19:#000000; --ld20:#e6e6e6; --ld21:#000000; --ld22:#e6e6e6; --ld23:#000000;
+  --ld24:#262626; --ld25:#f3f3f3; --ld26:#262626 }
+body { color: #000 }
+.box { border: 1px solid #6e6e6e !important; border-inline-start: 4px solid #262626 !important }
+.warn, .exam { border-inline-start-style: double !important; border-inline-start-width: 6px !important }
+.en, table, td, th { border-color: #8c8c8c !important }
+th { background: #ececec !important }
+.qopt, ol.qz > li.qq, .qkey { border-color: #8c8c8c !important }
+/* unit title pages: white page, dark text and frame instead of a full colour panel */
+.ucover { background: #f2f2f2 !important; color: #000 !important; border: 1.5px solid #262626 !important }
+.ucover h1, .ucover .ulabel, .ucover .usub, .ucover .unum { color: #000 !important }
+.ucover .ubar { background: #262626 !important }
+.ucover ol.ulist li b { background: #d9d9d9 !important; color: #000 }
+.ucover .umotif svg * { stroke: #8c8c8c !important; fill: none }
+.ucover .umotif text { fill: #8c8c8c !important }
+.lcover { background: #f2f2f2 !important; border-inline-start: 6px solid #262626 !important }
+.lcover .lctop { color: #000 !important }
+.lcover .lcdots i { background: #262626 !important }
+h2 .n, .mroot, .next { background: #262626 !important; color: #fff !important }
+.fig { background: #fff !important; border-color: #8c8c8c !important }
