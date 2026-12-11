@@ -6,11 +6,11 @@
 
 <script>try{var t=localStorage.getItem('nt-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head><body>
 <header class="top"><div class="wrap"><h1>ملخص المراجعة النهائي</h1><p class="sub">الطرق والبراهين والأخطاء الشائعة، مرتبة حسب أنواع الأسئلة</p></div></header>
-<nav class="toc"><div class="wrap tbar"><div class="scroll"><a href="#i1">1. نظام التطابقات (CRT)</a><a href="#i2">2. رمز ليجندر لعدد أولي كبير</a><a href="#i3">3. الأعداد التامة</a><a href="#i4">4. الجذور الأولية</a><a href="#i5">5. حواصل الضرب باستخدام Wilson</a><a href="#i6">6. دالة φ</a><a href="#i7">7. الأسس المتداخلة (Euler)</a><a href="#i8">8. d(n)=kd(n)=kd(n)=k وحقائق σ\sigmaσ و </a><a href="#i9">9. Bonus: براهين قصيرة من الوحدة الأولى</a><a href="#i10">قائمة البراهين للحفظ (مرتبة حسب الأهمية)</a></div><button aria-label="تبديل الوضع" class="theme" type="button"></button></div></nav>
+<nav class="toc"><div class="wrap tbar"><div class="scroll"><a href="#i1">1. نظام التطابقات (CRT)</a><a href="#i2">2. رمز ليجندر لعدد أولي كبير</a><a href="#i3">3. الأعداد التامة</a><a href="#i4">4. الجذور الأولية</a><a href="#i5">5. حواصل الضرب باستخدام Wilson</a><a href="#i6">6. دالة φ</a><a href="#i7">7. الأسس المتداخلة (Euler)</a><a href="#i8">8. d(n) = k وحقائق σ و d</a><a href="#i9">9. Bonus: براهين قصيرة من الوحدة الأولى</a><a href="#i10">قائمة البراهين للحفظ (مرتبة حسب الأهمية)</a></div><button aria-label="تبديل الوضع" class="theme" type="button"></button></div></nav>
 <main class="wrap"><section class="box idea"><div class="lab">الفكرة ببساطة <b>كيف تستخدم هذا الملخص</b></div><div class="in"><ul>
 <li>مرتب <strong>حسب أنواع أسئلة الاختبار</strong>، وليس حسب ترتيب الدروس.</li>
 <li>أكثر أنواع الأسئلة شيوعاً في اختبارات نظرية الأعداد تأتي أولاً.</li>
-<li>في كل قسم: <strong>ماذا يُسأل</strong>، ثم <strong>الطريقة خطوة بخطوة</strong>، ثم <strong>البرهان كما تكتبه</strong> (بالإنجليزي)، ثم <strong>الفخاخ</strong>.</li>
+<li>في كل قسم: <strong>ماذا يُسأل</strong>، ثم <strong>الطريقة خطوة بخطوة</strong>، ثم <strong>البرهان المكتوب</strong> (بالإنجليزية)، ثم <strong>الفخاخ</strong>.</li>
 </ul>
 </div></section><section class="box map"><div class="lab">جدول <b>أنواع الأسئلة الشائعة وأين تجدها</b></div><div class="in"><div class="tw"><table>
 <thead>
@@ -59,7 +59,7 @@
 </div></section><h2 id="i1"><span class="n">1</span>1. نظام التطابقات (CRT)</h2>
 <section class="box steps"><div class="lab">خطوات الفهم <b>الطريقة (6 خطوات ثابتة)</b></div><div class="in"><ol>
 <li><strong>حوّل كل معادلة إلى <span class="m" dir="ltr">\(x\equiv a_i\pmod{m_i}\)</span>.</strong> إذا كان <span class="m" dir="ltr">\(ax\equiv b\pmod m\)</span> مع <span class="m" dir="ltr">\(\gcd(a,m)=1\)</span>: أضف <span class="m" dir="ltr">\(m\)</span> إلى <span class="m" dir="ltr">\(b\)</span> حتى يصبح من مضاعفات <span class="m" dir="ltr">\(a\)</span>، ثم احذف <span class="m" dir="ltr">\(a\)</span>. مثال: <span class="m" dir="ltr">\(3x\equiv25\pmod{26}\)</span> ← <span class="m" dir="ltr">\(25+26=51\)</span> ← <span class="m" dir="ltr">\(3x\equiv51\)</span> ← <span class="m" dir="ltr">\(x\equiv17\)</span>.</li>
-<li><strong>تحقق من الشرط:</strong> المقاييس أولية فيما بينها مثنى مثنى. اكتبه صراحة: "Note that <span class="m" dir="ltr">\(\gcd(25,26)=\gcd(25,27)\)</span><br/><span class="m" dir="ltr">\(=\gcd(26,27)=1\)</span>".</li>
+<li><strong>تحقق من الشرط:</strong> المقاييس أولية فيما بينها مثنى مثنى. اكتبه صراحة: "Observe that <span class="m" dir="ltr">\(\gcd(25,26)=\gcd(25,27)\)</span><br/><span class="m" dir="ltr">\(=\gcd(26,27)=1\)</span>".</li>
 <li><strong><span class="m" dir="ltr">\(M=m_1m_2m_3\)</span></strong> و <strong><span class="m" dir="ltr">\(M_i=\frac M{m_i}\)</span></strong>.</li>
 <li><strong><span class="m" dir="ltr">\(b_i\)</span>:</strong> حل <span class="m" dir="ltr">\(M_ib_i\equiv1\pmod{m_i}\)</span>. اختصر <span class="m" dir="ltr">\(M_i\)</span> أولاً بمقياس <span class="m" dir="ltr">\(m_i\)</span> (مثلاً <span class="m" dir="ltr">\(899\equiv-1\pmod{30}\)</span>).</li>
 <li><strong><span class="m" dir="ltr">\(x\equiv M_1b_1a_1+M_2b_2a_2+M_3b_3a_3\pmod M\)</span></strong>، ثم اختصر.</li>
@@ -160,7 +160,7 @@
 </div><section class="box warn"><div class="lab">أخطاء شائعة <b>فخ "هل ما زال صحيحاً؟"</b></div><div class="in"><p>عند <span class="m" dir="ltr">\(p\equiv1\pmod4\)</span> لا يكون <span class="m" dir="ltr">\(\left(\frac{p-1}2\right)!\equiv\pm1\)</span>. المثال المضاد: <span class="m" dir="ltr">\(p=5\)</span>، و <span class="m" dir="ltr">\(2!=2\)</span>.</p>
 </div></section><h2 id="i6"><span class="n">6</span>6. دالة φ</h2>
 <section class="box steps"><div class="lab">خطوات الفهم <b>الأسئلة الممكنة</b></div><div class="in"><ol>
-<li><bdi dir="ltr"><strong>"Define <span class="m" dir="ltr">\(\phi\)</span>"</strong> ← <span class="m" dir="ltr">\(\phi(n)=\#\{x:1\le x&lt;n,\ \gcd(x,n)=1\}\)</span>.</bdi></li>
+<li><strong><bdi dir="ltr">"Define <span class="m" dir="ltr">\(\phi\)</span>"</bdi></strong> ← <span class="m" dir="ltr">\(\phi(n)\)</span> هو عدد الأعداد الصحيحة <span class="m" dir="ltr">\(x\)</span> التي تحقق <span class="m" dir="ltr">\(1\le x\le n\)</span> و <span class="m" dir="ltr">\(\gcd(x,n)=1\)</span>.</li>
 <li><strong>"Find <span class="m" dir="ltr">\(\phi(N)\)</span>" لعدد كبير</strong> ← حلّل (جرّب 2، 3، 7 ...) ثم <span class="m" dir="ltr">\(\phi(p^k)=p^k-p^{k-1}\)</span> واضرب. مثال: <span class="m" dir="ltr">\(\phi(54936)\)</span><br/><span class="m" dir="ltr">\(=\phi(2^3)\phi(3^2)\phi(7)\phi(109)\)</span><br/><span class="m" dir="ltr">\(=4\cdot6\cdot6\cdot108=15552\)</span>.</li>
 <li><strong><span class="m" dir="ltr">\(\phi(2n)\)</span></strong> ← <span class="m" dir="ltr">\(\phi(n)\)</span> إذا <span class="m" dir="ltr">\(n\)</span> فردي، و <span class="m" dir="ltr">\(2\phi(n)\)</span> إذا <span class="m" dir="ltr">\(n\)</span> زوجي (اكتب <span class="m" dir="ltr">\(n=2^km\)</span>).</li>
 <li><strong><span class="m" dir="ltr">\(n=2\phi(n)\Rightarrow n=2^j\)</span></strong> ← اكتب <span class="m" dir="ltr">\(n=2^jm\)</span> ← <span class="m" dir="ltr">\(m=\phi(m)\)</span> ← <span class="m" dir="ltr">\(m=1\)</span>.</li>

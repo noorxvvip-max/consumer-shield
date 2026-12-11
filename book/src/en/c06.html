@@ -6,11 +6,11 @@
 
 <script>try{var t=localStorage.getItem('nt-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head><body>
 <header class="top"><div class="wrap"><h1>Final Review Summary</h1><p class="sub">Methods, proofs and common mistakes, ordered by question type</p></div></header>
-<nav class="toc"><div class="wrap tbar"><div class="scroll"><a href="#i1">1. Systems of Congruences (CRT)</a><a href="#i2">2. The Legendre Symbol for a Large Prime</a><a href="#i3">3. Perfect Numbers</a><a href="#i4">4. Primitive Roots</a><a href="#i5">5. Products Using Wilson</a><a href="#i6">6. The Function φ</a><a href="#i7">7. Nested Exponents (Euler)</a><a href="#i8">8. d(n)=kd(n)=kd(n)=k and Facts about σ\</a><a href="#i9">9. Bonus: Short Proofs from Unit 1</a><a href="#i10">A List of Proofs to Memorize (in Order o</a></div><button aria-label="Toggle theme" class="theme" type="button"></button></div></nav>
+<nav class="toc"><div class="wrap tbar"><div class="scroll"><a href="#i1">1. Systems of Congruences (CRT)</a><a href="#i2">2. The Legendre Symbol for a Large Prime</a><a href="#i3">3. Perfect Numbers</a><a href="#i4">4. Primitive Roots</a><a href="#i5">5. Products Using Wilson</a><a href="#i6">6. The Function φ</a><a href="#i7">7. Nested Exponents (Euler)</a><a href="#i8">8. d(n) = k and Facts about σ and d</a><a href="#i9">9. Bonus: Short Proofs from Unit 1</a><a href="#i10">A List of Proofs to Memorize (in Order o</a></div><button aria-label="Toggle theme" class="theme" type="button"></button></div></nav>
 <main class="wrap"><section class="box idea"><div class="lab">The idea <b>How to use this summary</b></div><div class="in"><ul>
 <li>It is organized <strong>by type of exam question</strong>, not by the order of the lessons.</li>
 <li>The most common question types in number theory exams come first.</li>
-<li>In each section: <strong>what is asked</strong>, then <strong>the method step by step</strong>, then <strong>the proof as you write it</strong>, then <strong>the traps</strong>.</li>
+<li>In each section: <strong>what is asked</strong>, then <strong>the method step by step</strong>, then <strong>the written proof</strong>, then <strong>the traps</strong>.</li>
 </ul>
 </div></section><section class="box map"><div class="lab">Table <b>Common question types and where to find them</b></div><div class="in"><div class="tw"><table>
 <thead>
@@ -59,7 +59,7 @@
 </div></section><h2 id="i1"><span class="n">1</span>1. Systems of Congruences (CRT)</h2>
 <section class="box steps"><div class="lab">Step by step <b>The method (6 fixed steps)</b></div><div class="in"><ol>
 <li><strong>Turn each equation into <span class="m" dir="ltr">\(x\equiv a_i\pmod{m_i}\)</span>.</strong> If it is <span class="m" dir="ltr">\(ax\equiv b\pmod m\)</span> with <span class="m" dir="ltr">\(\gcd(a,m)=1\)</span>: add <span class="m" dir="ltr">\(m\)</span> to <span class="m" dir="ltr">\(b\)</span> until it becomes a multiple of <span class="m" dir="ltr">\(a\)</span>, then cancel <span class="m" dir="ltr">\(a\)</span>. Example: <span class="m" dir="ltr">\(3x\equiv25\pmod{26}\)</span> ⇒ <span class="m" dir="ltr">\(25+26=51\)</span> ⇒ <span class="m" dir="ltr">\(3x\equiv51\)</span> ⇒ <span class="m" dir="ltr">\(x\equiv17\)</span>.</li>
-<li><strong>Check the condition:</strong> the moduli are pairwise relatively prime. Write it explicitly: "Note that <span class="m" dir="ltr">\(\gcd(25,26)=\gcd(25,27)\)</span><br/><span class="m" dir="ltr">\(=\gcd(26,27)=1\)</span>".</li>
+<li><strong>Check the condition:</strong> the moduli are pairwise relatively prime. Write it explicitly: "Observe that <span class="m" dir="ltr">\(\gcd(25,26)=\gcd(25,27)\)</span><br/><span class="m" dir="ltr">\(=\gcd(26,27)=1\)</span>".</li>
 <li><strong><span class="m" dir="ltr">\(M=m_1m_2m_3\)</span></strong> and <strong><span class="m" dir="ltr">\(M_i=\frac M{m_i}\)</span></strong>.</li>
 <li><strong><span class="m" dir="ltr">\(b_i\)</span>:</strong> solve <span class="m" dir="ltr">\(M_ib_i\equiv1\pmod{m_i}\)</span>. Reduce <span class="m" dir="ltr">\(M_i\)</span> mod <span class="m" dir="ltr">\(m_i\)</span> first (for example <span class="m" dir="ltr">\(899\equiv-1\pmod{30}\)</span>).</li>
 <li><strong><span class="m" dir="ltr">\(x\equiv M_1b_1a_1+M_2b_2a_2+M_3b_3a_3\pmod M\)</span></strong>, then reduce.</li>
@@ -68,7 +68,7 @@
 </div></section><section class="box warn"><div class="lab">Common mistakes <b>Traps</b></div><div class="in"><ul>
 <li>Do not forget to convert the equation with a coefficient <strong>before</strong> CRT. The common mistake: using <span class="m" dir="ltr">\(b\)</span> instead of <span class="m" dir="ltr">\(x\equiv a\)</span>.</li>
 <li><span class="m" dir="ltr">\(M_ib_i\equiv1\)</span> is solved modulo <span class="m" dir="ltr">\(m_i\)</span>, <strong>not</strong> modulo <span class="m" dir="ltr">\(M\)</span>.</li>
-<li><strong>Note:</strong> when the moduli are consecutive numbers (like 29, 30, 31), one of the inverses is <span class="m" dir="ltr">\(\equiv-1\)</span> at once, because the product of the two neighbours is <span class="m" dir="ltr">\(\equiv-1\)</span>.</li>
+<li><strong>Remark:</strong> when the moduli are consecutive numbers (like 29, 30, 31), one of the inverses is <span class="m" dir="ltr">\(\equiv-1\)</span> at once, because the product of the two neighbours is <span class="m" dir="ltr">\(\equiv-1\)</span>.</li>
 </ul>
 </div></section><h2 id="i2"><span class="n">2</span>2. The Legendre Symbol for a Large Prime</h2>
 <section class="box steps"><div class="lab">Step by step <b>The method</b></div><div class="in"><ol>
@@ -160,7 +160,7 @@
 </div><section class="box warn"><div class="lab">Common mistakes <b>The "is it still true?" trap</b></div><div class="in"><p>When <span class="m" dir="ltr">\(p\equiv1\pmod4\)</span>, <span class="m" dir="ltr">\(\left(\frac{p-1}2\right)!\equiv\pm1\)</span> does not hold. The counterexample: <span class="m" dir="ltr">\(p=5\)</span>, and <span class="m" dir="ltr">\(2!=2\)</span>.</p>
 </div></section><h2 id="i6"><span class="n">6</span>6. The Function φ</h2>
 <section class="box steps"><div class="lab">Step by step <b>The possible questions</b></div><div class="in"><ol>
-<li><strong>"Define <span class="m" dir="ltr">\(\phi\)</span>"</strong> ⇒ <span class="m" dir="ltr">\(\phi(n)=\#\{x:1\le x&lt;n,\ \gcd(x,n)=1\}\)</span>.</li>
+<li><strong>"Define <span class="m" dir="ltr">\(\phi\)</span>"</strong> ⇒ <span class="m" dir="ltr">\(\phi(n)\)</span> is the number of integers <span class="m" dir="ltr">\(x\)</span> with <span class="m" dir="ltr">\(1\le x\le n\)</span> and <span class="m" dir="ltr">\(\gcd(x,n)=1\)</span>.</li>
 <li><strong>"Find <span class="m" dir="ltr">\(\phi(N)\)</span>" for a large number</strong> ⇒ factor it (try 2, 3, 7, …), then <span class="m" dir="ltr">\(\phi(p^k)=p^k-p^{k-1}\)</span> and multiply. Example: <span class="m" dir="ltr">\(\phi(54936)\)</span><br/><span class="m" dir="ltr">\(=\phi(2^3)\phi(3^2)\phi(7)\phi(109)\)</span><br/><span class="m" dir="ltr">\(=4\cdot6\cdot6\cdot108=15552\)</span>.</li>
 <li><strong><span class="m" dir="ltr">\(\phi(2n)\)</span></strong> ⇒ <span class="m" dir="ltr">\(\phi(n)\)</span> if <span class="m" dir="ltr">\(n\)</span> is odd, and <span class="m" dir="ltr">\(2\phi(n)\)</span> if <span class="m" dir="ltr">\(n\)</span> is even (write <span class="m" dir="ltr">\(n=2^km\)</span>).</li>
 <li><strong><span class="m" dir="ltr">\(n=2\phi(n)\Rightarrow n=2^j\)</span></strong> ⇒ write <span class="m" dir="ltr">\(n=2^jm\)</span> ⇒ <span class="m" dir="ltr">\(m=\phi(m)\)</span> ⇒ <span class="m" dir="ltr">\(m=1\)</span>.</li>
