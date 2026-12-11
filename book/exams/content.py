@@ -150,8 +150,8 @@ def exams():
     S2, roots = q_all_primroots(29, 2)
     qs.append(Q('root', [3, 4], r"(a) Using the primitive-root test, show that 2 is a primitive root modulo 29. (b) Deduce the complete list of primitive roots modulo 29.",
                 join(part('(a)', '(a)', S1), part('(b)', '(b)', S2)), 'primitive roots mod 29: ' + ', '.join(map(str, roots))))
-    S, ans = q_legendre(1153, 3 * 7 * 13)
-    qs.append(Q('leg', [1, 4, 1], r"(a) Verify that 1153 is prime. (b) Find \((273|1153)\). (c) Does \(x^2\equiv273\pmod{1153}\) have a solution?", S, ans[0]))
+    S, ans = q_legendre(1153, 5 * 7 * 13)
+    qs.append(Q('leg', [1, 4, 1], r"(a) Verify that 1153 is prime. (b) Find \((455|1153)\). (c) Does \(x^2\equiv455\pmod{1153}\) have a solution?", S, ans[0]))
     check(pow(factorial(14), 2, 29) == 28 and factorial(14) % 29 == 12, '14!^2 = -1 mod 29')
     S = proof([r"(a) Let \(h=\frac{p-1}2\). By Wilson, \(-1\equiv(p-1)!=\big[1\cdot2\cdots h\big]\cdot\big[(h+1)\cdots(p-1)\big]\pmod p\).",
                r"In the second bracket write each factor as \(p-j\equiv-j\) for \(j=1,\dots,h\): the bracket is \(\equiv(-1)^h\,h!\).",
@@ -253,8 +253,8 @@ def exams():
                r"إذن \(\sum_{d\mid56896}\frac1d\ge2+\frac1{56896}>2\): <strong>56896 ليس تاماً</strong>. (مباشرة: \(\sigma(56896)=\sigma(2^6)\sigma(7)\sigma(127)=127\times8\times128=130048\ne113792\).)"])
     check(int(divisor_sigma(56896)) == 130048 and 2 * 56896 == 113792, 'sigma(56896)')
     qs.append(Q('perf', [3, 3], r"(a) Prove that \(n\) is perfect if and only if \(\sum_{d\mid n}\frac1d=2\). (b) Is \(56896=7\times8128\) perfect? Justify.", S, '56896 is not perfect'))
-    S, ans = q_legendre(1879, 2 * 3 * 5 * 7)
-    qs.append(Q('leg', [1, 4, 1], r"(a) Prove that 1879 is prime. (b) Compute \((210|1879)\). (c) Is \(x^2\equiv210\pmod{1879}\) solvable?", S, ans[0]))
+    S, ans = q_legendre(1879, 2 * 11 * 13)
+    qs.append(Q('leg', [1, 4, 1], r"(a) Prove that 1879 is prime. (b) Compute \((286|1879)\). (c) Is \(x^2\equiv286\pmod{1879}\) solvable?", S, ans[0]))
     S1 = proof([r"(a) Let \(t=\mathrm{ord}_m(a)\); then \(t\mid\phi(m)\). Suppose \(a\) is not a primitive root, so \(t<\phi(m)\) and \(\phi(m)=tk\) with \(k>1\).",
                 r"Let \(q\) be a prime factor of \(k\). Then \(q\mid\phi(m)\) and \(\frac{\phi(m)}q=t\cdot\frac kq\) is a multiple of \(t\), so \(a^{\phi(m)/q}=(a^t)^{k/q}\equiv1\pmod m\).",
                 r"This contradicts the hypothesis. So \(t=\phi(m)\): \(a\) is a primitive root. \(\blacksquare\)"],
