@@ -1,0 +1,31 @@
+/* Print overrides applied on top of each chapter's own styles when exporting to PDF (A4). */
+nav,.theme,#theme,.next,.tbtn,button,.msearch,.mnone,.qbar,.qres,.qintro,footer{display:none!important}
+body{font-family:'IBM Plex Sans Arabic',sans-serif!important}
+tr,.st,li,.qopt{break-inside:avoid}
+h1,h2,h3,summary,.box>.lab{break-after:avoid}
+.qopt input{display:none}
+.qopt{min-height:0;padding:3px 10px;background:transparent}
+.qo{gap:3px}
+.qe{display:none!important}
+ol.qz>li.qq{break-inside:avoid;margin:8px 0;padding:8px 12px}
+.qkey{margin-top:10px;padding:10px 14px;border:1px dashed var(--line);border-radius:10px;font-size:14.5px;line-height:1.8;break-inside:avoid-page}
+.qkey h4{margin:0 0 4px;font-size:15px;color:var(--q)}
+.qkey ol{margin:0;padding-inline-start:22px}.qkey li{margin:3px 0}
+.mind a{color:inherit;text-decoration:none}
+.mindw{break-inside:auto}
+header.top{padding-top:10mm}
+body{font-size:13.5px!important;line-height:1.85!important}
+.wrap{max-width:none!important;padding-inline:0!important}
+p{margin:7px 0}li{margin:5px 0}ol,ul{margin:5px 0}
+.box{margin:12px 0;padding:6px 14px 10px}
+.box .lab{font-size:12px}.box .lab b{font-size:14px}
+.en{font-size:13px;line-height:1.7;padding:4px 12px}
+h2{font-size:21px;margin:10px 0 12px;padding-top:8px}
+h2 .n{width:32px;height:32px;font-size:15px}
+h3{font-size:16px;margin:14px 0 6px}
+h1{font-size:30px}
+.qt{line-height:1.7}.qe,.qkey{font-size:12.5px}
+.mind li{margin:5px 0}.mindw{padding:8px 10px}
+.dm{padding:4px 0;margin:4px 0}
+table{font-size:12.5px}
+.tw table{width:100%}

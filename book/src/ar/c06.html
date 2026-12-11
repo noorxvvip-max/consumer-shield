@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>ملخص المراجعة النهائي</title>
+<link rel="stylesheet" href="../../fonts/fonts.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/covers.css">
+
+
+<script>try{var t=localStorage.getItem('nt-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head><body>
+<header class="top"><div class="wrap"><h1>ملخص المراجعة النهائي</h1><p class="sub">الطرق والبراهين والأخطاء الشائعة، مرتبة حسب أنواع الأسئلة</p></div></header>
+<nav class="toc"><div class="wrap tbar"><div class="scroll"><a href="#i1">1. نظام التطابقات (CRT)</a><a href="#i2">2. رمز ليجندر لعدد أولي كبير</a><a href="#i3">3. الأعداد التامة</a><a href="#i4">4. الجذور الأولية</a><a href="#i5">5. حواصل الضرب باستخدام Wilson</a><a href="#i6">6. دالة φ</a><a href="#i7">7. الأسس المتداخلة (Euler)</a><a href="#i8">8. d(n)=kd(n)=kd(n)=k وحقائق σ\sigmaσ و </a><a href="#i9">9. Bonus: براهين قصيرة من الوحدة الأولى</a><a href="#i10">قائمة البراهين للحفظ (مرتبة حسب الأهمية)</a></div><button aria-label="تبديل الوضع" class="theme" type="button"></button></div></nav>
+<main class="wrap"><section class="box idea"><div class="lab">الفكرة ببساطة <b>كيف تستخدم هذا الملخص</b></div><div class="in"><ul>
+<li>مرتب <strong>حسب أنواع أسئلة الاختبار</strong>، وليس حسب ترتيب الدروس.</li>
+<li>أكثر أنواع الأسئلة شيوعاً في اختبارات نظرية الأعداد تأتي أولاً.</li>
+<li>في كل قسم: <strong>ماذا يُسأل</strong>، ثم <strong>الطريقة خطوة بخطوة</strong>، ثم <strong>البرهان كما تكتبه</strong> (بالإنجليزي)، ثم <strong>الفخاخ</strong>.</li>
+</ul>
+</div></section><section class="box map"><div class="lab">جدول <b>أنواع الأسئلة الشائعة وأين تجدها</b></div><div class="in"><div class="tw"><table>
+<thead>
+<tr>
+<th>نوع السؤال</th>
+<th>مكانه في الكتاب</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>نظام تطابقات بمعاملات (CRT)</td>
+<td>الوحدة الثانية، الدرسان 8–9</td>
+</tr>
+<tr>
+<td>رمز ليجندر + هل يوجد حل؟</td>
+<td>الوحدة الخامسة، الدروس 6–8</td>
+</tr>
+<tr>
+<td>الأعداد التامة</td>
+<td>الوحدة الرابعة، الدروس 1–3</td>
+</tr>
+<tr>
+<td>الجذور الأولية</td>
+<td>الوحدة الخامسة، الدروس 1–3</td>
+</tr>
+<tr>
+<td>حاصل ضرب بـ Wilson</td>
+<td>الوحدة الثالثة، الدرس 5</td>
+</tr>
+<tr>
+<td>دالة <span class="m" dir="ltr">\(\phi\)</span></td>
+<td>الوحدة الرابعة، الدروس 4–6</td>
+</tr>
+<tr>
+<td>أسس متداخلة (Euler)</td>
+<td>الوحدة الرابعة، الدرس 9</td>
+</tr>
+<tr>
+<td><span class="m" dir="ltr">\(d(n)=k\)</span></td>
+<td>الوحدة الثالثة، الدرس 8</td>
+</tr>
+<tr>
+<td>برهان قصير</td>
+<td>الوحدة الأولى</td>
+</tr>
+</tbody></table></div>
+</div></section><h2 id="i1"><span class="n">1</span>1. نظام التطابقات (CRT)</h2>
+<section class="box steps"><div class="lab">خطوات الفهم <b>الطريقة (6 خطوات ثابتة)</b></div><div class="in"><ol>
+<li><strong>حوّل كل معادلة إلى <span class="m" dir="ltr">\(x\equiv a_i\pmod{m_i}\)</span>.</strong> إذا كان <span class="m" dir="ltr">\(ax\equiv b\pmod m\)</span> مع <span class="m" dir="ltr">\(\gcd(a,m)=1\)</span>: أضف <span class="m" dir="ltr">\(m\)</span> إلى <span class="m" dir="ltr">\(b\)</span> حتى يصبح من مضاعفات <span class="m" dir="ltr">\(a\)</span>، ثم احذف <span class="m" dir="ltr">\(a\)</span>. مثال: <span class="m" dir="ltr">\(3x\equiv25\pmod{26}\)</span> ← <span class="m" dir="ltr">\(25+26=51\)</span> ← <span class="m" dir="ltr">\(3x\equiv51\)</span> ← <span class="m" dir="ltr">\(x\equiv17\)</span>.</li>
+<li><strong>تحقق من الشرط:</strong> المقاييس أولية فيما بينها مثنى مثنى. اكتبه صراحة: "Note that <span class="m" dir="ltr">\(\gcd(25,26)=\gcd(25,27)\)</span><br/><span class="m" dir="ltr">\(=\gcd(26,27)=1\)</span>".</li>
+<li><strong><span class="m" dir="ltr">\(M=m_1m_2m_3\)</span></strong> و <strong><span class="m" dir="ltr">\(M_i=\frac M{m_i}\)</span></strong>.</li>
+<li><strong><span class="m" dir="ltr">\(b_i\)</span>:</strong> حل <span class="m" dir="ltr">\(M_ib_i\equiv1\pmod{m_i}\)</span>. اختصر <span class="m" dir="ltr">\(M_i\)</span> أولاً بمقياس <span class="m" dir="ltr">\(m_i\)</span> (مثلاً <span class="m" dir="ltr">\(899\equiv-1\pmod{30}\)</span>).</li>
+<li><strong><span class="m" dir="ltr">\(x\equiv M_1b_1a_1+M_2b_2a_2+M_3b_3a_3\pmod M\)</span></strong>، ثم اختصر.</li>
+<li><strong>تحقق</strong> من كل معادلة. واكتب الجواب النهائي: <span class="m" dir="ltr">\(x=x_0+Mt\)</span>، <span class="m" dir="ltr">\(t\in\mathbb{Z}\)</span>.</li>
+</ol>
+</div></section><section class="box warn"><div class="lab">أخطاء شائعة <b>فخاخ</b></div><div class="in"><ul>
+<li>لا تنسَ تحويل المعادلة ذات المعامل <strong>قبل</strong> CRT. الخطأ الشائع: استخدام <span class="m" dir="ltr">\(b\)</span> بدل <span class="m" dir="ltr">\(x\equiv a\)</span>.</li>
+<li><span class="m" dir="ltr">\(M_ib_i\equiv1\)</span> تُحل بمقياس <span class="m" dir="ltr">\(m_i\)</span>، <strong>وليس</strong> بمقياس <span class="m" dir="ltr">\(M\)</span>.</li>
+<li><strong>ملاحظة:</strong> عندما تكون المقاييس أعداداً متتالية (مثل 29 و 30 و 31)، أحد المعكوسات يكون <span class="m" dir="ltr">\(\equiv-1\)</span> مباشرة، لأن حاصل ضرب الجارين <span class="m" dir="ltr">\(\equiv-1\)</span>.</li>
+</ul>
+</div></section><h2 id="i2"><span class="n">2</span>2. رمز ليجندر لعدد أولي كبير</h2>
+<section class="box steps"><div class="lab">خطوات الفهم <b>الطريقة</b></div><div class="in"><ol>
+<li><strong>إذا طُلب "Show that <span class="m" dir="ltr">\(p\)</span> is prime":</strong> احسب <span class="m" dir="ltr">\(\lfloor\sqrt p\rfloor\)</span>، وجرّب <strong>كل</strong> الأعداد الأولية حتى هذا الحد، واكتب الباقي لكل واحد.</li>
+<li><strong>حلّل البسط</strong> إلى عوامل أولية: <span class="m" dir="ltr">\((ab|p)=(a|p)(b|p)\)</span>، واحذف المربعات: <span class="m" dir="ltr">\((k^2|p)=1\)</span>.</li>
+<li><strong>العامل 2:</strong> <span class="m" dir="ltr">\((2|p)=1\)</span> إذا <span class="m" dir="ltr">\(p\equiv\pm1\pmod8\)</span>، و <span class="m" dir="ltr">\(-1\)</span> إذا <span class="m" dir="ltr">\(p\equiv\pm3\pmod8\)</span>.</li>
+<li><strong>العامل <span class="m" dir="ltr">\(-1\)</span>:</strong> <span class="m" dir="ltr">\((-1|p)=1\)</span> إذا <span class="m" dir="ltr">\(p\equiv1\pmod4\)</span>، و <span class="m" dir="ltr">\(-1\)</span> إذا <span class="m" dir="ltr">\(p\equiv3\pmod4\)</span>.</li>
+<li><strong>عامل أولي فردي <span class="m" dir="ltr">\(q\)</span>:</strong> اقلب <span class="m" dir="ltr">\((q|p)=(p|q)\)</span>، مع إشارة سالبة <strong>فقط</strong> إذا كان <span class="m" dir="ltr">\(p\equiv q\equiv3\pmod4\)</span>. ثم اختصر <span class="m" dir="ltr">\(p\)</span> بمقياس <span class="m" dir="ltr">\(q\)</span>.</li>
+<li><strong>اكتب السبب في كل سطر</strong>: "since <span class="m" dir="ltr">\(1031\equiv3\pmod4\)</span>"، وهكذا يُكتب الحل الكامل.</li>
+<li><strong>الخلاصة:</strong> <span class="m" dir="ltr">\(=1\)</span> ← "has a solution"، و <span class="m" dir="ltr">\(=-1\)</span> ← "has no solution". <strong>لا تبحث عن الحل.</strong></li>
+</ol>
+</div></section><section class="box ex"><div class="lab">مثال محلول <b>مثال من نموذج اختبار (النموذج ب)</b></div><div class="in"><p><span class="st ml" dir="ltr"><span class="m" dir="ltr">\((858|2129)\)</span>: <span class="m" dir="ltr">\(858=2\cdot3\cdot11\cdot13\)</span></span><span class="st"><span class="m" dir="ltr">\((2|2129)=1\)</span> since <span class="m" dir="ltr">\(2129\equiv1\pmod8\)</span>، وكل قلب بلا سالب since <span class="m" dir="ltr">\(2129\equiv1\pmod4\)</span>.</span><span class="st ml" dir="ltr"><span class="m" dir="ltr">\((3|2129)=(2129|3)=(2|3)=-1\)</span></span><span class="st ml" dir="ltr"><span class="m" dir="ltr">\((11|2129)=(2129|11)=(6|11)=(2|11)(3|11)=(-1)(1)=-1\)</span></span><span class="st ml" dir="ltr"><span class="m" dir="ltr">\((13|2129)=(2129|13)=(10|13)=(2|13)(5|13)=(-1)(-1)=1\)</span></span><span class="st ml" dir="ltr"><span class="m" dir="ltr">\((858|2129)=1\cdot(-1)\cdot(-1)\cdot1=1\)</span></span><span class="st"><strong>الجواب:</strong></span><span class="st ml" dir="ltr"><span class="m" dir="ltr">\(1\)</span></span><span class="st"><span class="ar">←</span> يوجد حل.</span></p>
+</div></section><section class="box warn"><div class="lab">أخطاء شائعة <b>فخاخ</b></div><div class="in"><ul>
+<li>لا تقلب رمزاً <strong>بسطه غير أولي</strong>: حلّله أولاً.</li>
+<li><span class="m" dir="ltr">\((2|p)\)</span> يعتمد على <span class="m" dir="ltr">\(p\bmod8\)</span>، <strong>وليس</strong> <span class="m" dir="ltr">\(\bmod4\)</span>.</li>
+<li>عند الاختصار تأكد من الحساب: <span class="m" dir="ltr">\(p=q\times(\dots)+r\)</span>. اكتب القسمة كاملة.</li>
+</ul>
+</div></section><h2 id="i3"><span class="n">3</span>3. الأعداد التامة</h2>
+<section class="box steps"><div class="lab">خطوات الفهم <b>الأسئلة الممكنة وطريقة كل واحد</b></div><div class="in"><ol>
+<li><strong><bdi dir="ltr">"Show that if <span class="m" dir="ltr">\(2^k-1\)</span> is prime then <span class="m" dir="ltr">\(2^{k-1}(2^k-1)\)</span> is perfect"</bdi></strong> ← برهان Euclid (أدناه).</li>
+<li><strong><bdi dir="ltr">"Show that <span class="m" dir="ltr">\(N\)</span> is perfect"</bdi></strong> ← اكتب <span class="m" dir="ltr">\(N=2^{k-1}(2^k-1)\)</span> وأثبت أن <span class="m" dir="ltr">\(2^k-1\)</span> أولي.</li>
+<li><strong><bdi dir="ltr">"Is <span class="m" dir="ltr">\(N\)</span> a perfect number?"</bdi></strong> ← إما (أ) <span class="m" dir="ltr">\(N\)</span> مضاعف فعلي لعدد تام (مثل 28 أو 496) ← ليس تاماً، أو (ب) احسب <span class="m" dir="ltr">\(\sigma(N)\)</span>.</li>
+<li><strong><bdi dir="ltr">"Every even perfect number ends in 6 or 8"</bdi></strong> ← البرهان أدناه.</li>
+<li><strong><bdi dir="ltr">"<span class="m" dir="ltr">\(n\)</span> perfect ⟺ <span class="m" dir="ltr">\(\sum_{d\mid n}\frac1d=2\)</span>"</bdi></strong> ← لأن <span class="m" dir="ltr">\(\sigma(n)=n\sum\frac1d\)</span>.</li>
+</ol>
+</div></section><div class="en" dir="ltr"><p><strong>Euclid.</strong> Let <span class="m" dir="ltr">\(n=2^{k-1}(2^k-1)\)</span> with <span class="m" dir="ltr">\(q=2^k-1\)</span> prime. <span class="m" dir="ltr">\(\sigma(2^{k-1})=2^k-1\)</span> and <span class="m" dir="ltr">\(\sigma(q)=q+1=2^k\)</span>. Since <span class="m" dir="ltr">\(q\)</span> is odd, <span class="m" dir="ltr">\(\gcd(2^{k-1},q)=1\)</span>, and <span class="m" dir="ltr">\(\sigma\)</span> is multiplicative, so <span class="m" dir="ltr">\(\sigma(n)=(2^k-1)2^k=2n\)</span>. <span class="m" dir="ltr">\(\blacksquare\)</span></p>
+<p><strong>Ends in 6 or 8.</strong> <span class="m" dir="ltr">\(n=2^{p-1}(2^p-1)\)</span> (Euler). If <span class="m" dir="ltr">\(p=2\)</span>, <span class="m" dir="ltr">\(n=6\)</span>. Use <span class="m" dir="ltr">\(16\equiv6\)</span> and <span class="m" dir="ltr">\(6^k\equiv6\pmod{10}\)</span>:<br/><span class="m" dir="ltr">\(p=4k+1\)</span>: <span class="m" dir="ltr">\(2^{p-1}=16^k\equiv6\)</span>, <span class="m" dir="ltr">\(2^p-1=2\cdot16^k-1\equiv1\)</span> ⇒ <span class="m" dir="ltr">\(n\equiv6\)</span>.<br/><span class="m" dir="ltr">\(p=4k+3\)</span>: <span class="m" dir="ltr">\(2^{p-1}=4\cdot16^k\equiv4\)</span>, <span class="m" dir="ltr">\(2^p-1=8\cdot16^k-1\equiv7\)</span> ⇒ <span class="m" dir="ltr">\(n\equiv28\equiv8\pmod{10}\)</span>. <span class="m" dir="ltr">\(\blacksquare\)</span></p>
+<p><strong>Multiple of a perfect number.</strong> If <span class="m" dir="ltr">\(m\)</span> is perfect and <span class="m" dir="ltr">\(m\mid N\)</span>, <span class="m" dir="ltr">\(N&gt;m\)</span>, then every divisor of <span class="m" dir="ltr">\(m\)</span> divides <span class="m" dir="ltr">\(N\)</span>, and <span class="m" dir="ltr">\(N\)</span> divides <span class="m" dir="ltr">\(N\)</span> but not <span class="m" dir="ltr">\(m\)</span>, so <span class="m" dir="ltr">\(\sum_{d\mid N}\frac1d&gt;\sum_{d\mid m}\frac1d=2\)</span>. So <span class="m" dir="ltr">\(N\)</span> is not perfect.</p>
+</div><section class="box warn"><div class="lab">أخطاء شائعة <b>احفظ</b></div><div class="in"><p>الأعداد التامة الأولى: <span class="m" dir="ltr">\(6=2(3)\)</span>، <span class="m" dir="ltr">\(28=4(7)\)</span>، <span class="m" dir="ltr">\(496=16(31)\)</span>، <span class="m" dir="ltr">\(8128=64(127)\)</span>. و <span class="m" dir="ltr">\(2^{11}-1=2047=23\times89\)</span> <strong>ليس أولياً</strong> (السؤال المحبب للفخ).</p>
+</div></section><h2 id="i4"><span class="n">4</span>4. الجذور الأولية</h2>
+<section class="box steps"><div class="lab">خطوات الفهم <b>الأسئلة الممكنة</b></div><div class="in"><ol>
+<li><strong><bdi dir="ltr">"Is <span class="m" dir="ltr">\(a\)</span> a primitive root of <span class="m" dir="ltr">\(m\)</span>?"</bdi></strong> ← اختبار الجذر الأولي: احسب <span class="m" dir="ltr">\(\phi(m)\)</span>، حلّله، وافحص <span class="m" dir="ltr">\(a^{\phi(m)/q}\)</span> لكل أولي <span class="m" dir="ltr">\(q\mid\phi(m)\)</span>. إذا لم يعطِ أيٌّ منها 1 ← جذر أولي.</li>
+<li><strong><bdi dir="ltr">"Use (a) to find all primitive roots of <span class="m" dir="ltr">\(p\)</span>"</bdi></strong> ← الجذور هي <span class="m" dir="ltr">\(a^i\)</span> مع <span class="m" dir="ltr">\(\gcd(i,\phi(p))=1\)</span>، وعددها <span class="m" dir="ltr">\(\phi(\phi(p))\)</span>. احسب كل قوة واختصرها.</li>
+<li><strong><bdi dir="ltr">"Prove or disprove: <span class="m" dir="ltr">\(m\)</span> has a primitive root"</bdi></strong> (مثل 8 أو 12 أو 15) ← أثبت أن <span class="m" dir="ltr">\(a^k\equiv1\)</span> لكل <span class="m" dir="ltr">\(a\)</span> أولي مع <span class="m" dir="ltr">\(m\)</span>، مع <span class="m" dir="ltr">\(k&lt;\phi(m)\)</span>.</li>
+<li><strong>برهان اختبار الجذر الأولي</strong> (جاء كاملاً في النموذج ب).</li>
+</ol>
+</div></section><div class="en" dir="ltr"><p><strong>Primitive root test.</strong> (<span class="m" dir="ltr">\(\Rightarrow\)</span>) If <span class="m" dir="ltr">\(a\)</span> is a primitive root and <span class="m" dir="ltr">\(a^{\phi(m)/q}\equiv1\)</span>, then <span class="m" dir="ltr">\(\mathrm{ord}_m(a)\le\frac{\phi(m)}q&lt;\phi(m)=\mathrm{ord}_m(a)\)</span>, contradiction.<br/>(<span class="m" dir="ltr">\(\Leftarrow\)</span>) If <span class="m" dir="ltr">\(a\)</span> is not a primitive root, <span class="m" dir="ltr">\(\mathrm{ord}_m(a)\mid\phi(m)\)</span> and <span class="m" dir="ltr">\(\phi(m)=k\,\mathrm{ord}_m(a)\)</span>, <span class="m" dir="ltr">\(k&gt;1\)</span>. Take a prime <span class="m" dir="ltr">\(q\mid k\)</span>, <span class="m" dir="ltr">\(k=\alpha q\)</span>. Then <span class="m" dir="ltr">\(\frac{\phi(m)}q=\alpha\,\mathrm{ord}_m(a)\)</span> and <span class="m" dir="ltr">\(a^{\phi(m)/q}=(a^{\mathrm{ord}_m(a)})^\alpha\equiv1\)</span>, contradiction. <span class="m" dir="ltr">\(\blacksquare\)</span></p>
+<p><strong>12 has no primitive root.</strong> <span class="m" dir="ltr">\(\phi(12)=4\)</span>. If <span class="m" dir="ltr">\(\gcd(a,12)=1\)</span> then <span class="m" dir="ltr">\(a=6k+1\)</span> or <span class="m" dir="ltr">\(6k+5\)</span>, and <span class="m" dir="ltr">\((6k+1)^2=12(3k^2+k)+1\equiv1\)</span>, <span class="m" dir="ltr">\((6k+5)^2=12(3k^2+5k+2)+1\equiv1\)</span>. So <span class="m" dir="ltr">\(\mathrm{ord}_{12}(a)\le2&lt;4\)</span>. <span class="m" dir="ltr">\(\blacksquare\)</span></p>
+</div><section class="box warn"><div class="lab">أخطاء شائعة <b>فخاخ</b></div><div class="in"><ul>
+<li>نفحص <span class="m" dir="ltr">\(\frac{\phi(m)}q\)</span> للأعداد <strong>الأولية</strong> <span class="m" dir="ltr">\(q\)</span> فقط.</li>
+</ul>
+</div></section><h2 id="i5"><span class="n">5</span>5. حواصل الضرب باستخدام Wilson</h2>
+<section class="box steps"><div class="lab">خطوات الفهم <b>الحيلة الوحيدة التي تحتاجها</b></div><div class="in"><ol>
+<li>ابدأ دائماً بـ Wilson: <span class="m" dir="ltr">\((p-1)!\equiv-1\pmod p\)</span>.</li>
+<li><strong>المفتاح:</strong> <span class="m" dir="ltr">\(p-r\equiv-r\pmod p\)</span>. أي أن كل عدد كبير يساوي سالب عدد صغير.</li>
+<li>استبدل نصف الأعداد بسالب النصف الآخر، فتظهر <strong>مربعات</strong>، ومعها <span class="m" dir="ltr">\(-1\)</span> مرفوعة لعدد الاستبدالات.</li>
+<li>عدد الاستبدالات دائماً <span class="m" dir="ltr">\(\frac{p-1}2\)</span>. انقل الإشارة إلى الطرف الآخر.</li>
+</ol>
+</div></section><section class="box map"><div class="lab">جدول <b>الأشكال التي جاءت أو يمكن أن تأتي</b></div><div class="in"><div class="tw"><table>
+<thead>
+<tr>
+<th>المطلوب</th>
+<th>النتيجة</th>
+<th>الاستبدال</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><span class="m" dir="ltr">\(1^2\cdot3^2\cdots(p-2)^2\)</span></td>
+<td><span class="m" dir="ltr">\((-1)^{\frac{p+1}2}\)</span></td>
+<td>كل زوجي ← سالب فردي</td>
+</tr>
+<tr>
+<td><span class="m" dir="ltr">\(2^2\cdot4^2\cdots(p-1)^2\)</span></td>
+<td><span class="m" dir="ltr">\((-1)^{\frac{p+1}2}\)</span></td>
+<td>كل فردي ← سالب زوجي</td>
+</tr>
+<tr>
+<td><span class="m" dir="ltr">\(\left[\left(\frac{p-1}2\right)!\right]^2\)</span></td>
+<td><span class="m" dir="ltr">\((-1)^{\frac{p+1}2}\)</span></td>
+<td>النصف الأعلى ← سالب النصف الأدنى (النموذج ب)</td>
+</tr>
+<tr>
+<td><span class="m" dir="ltr">\(\left(\frac{p-1}2\right)!\)</span> مع <span class="m" dir="ltr">\(p\equiv3\ (4)\)</span></td>
+<td><span class="m" dir="ltr">\(\pm1\)</span></td>
+<td>من السطر السابق: المربع <span class="m" dir="ltr">\(\equiv1\)</span></td>
+</tr>
+<tr>
+<td><span class="m" dir="ltr">\((p-2)!\)</span></td>
+<td><span class="m" dir="ltr">\(1\)</span></td>
+<td><span class="m" dir="ltr">\((p-1)\equiv-1\)</span></td>
+</tr>
+<tr>
+<td><span class="m" dir="ltr">\(2\,(p-3)!\)</span></td>
+<td><span class="m" dir="ltr">\(-1\)</span></td>
+<td><span class="m" dir="ltr">\((p-1)(p-2)\equiv(-1)(-2)\)</span></td>
+</tr>
+</tbody></table></div>
+</div></section><div class="en" dir="ltr"><p><strong>Template (<span class="m" dir="ltr">\(2^2\cdot4^2\cdots(p-1)^2\)</span>).</strong> By Wilson, <span class="m" dir="ltr">\(1\cdot2\cdots(p-1)\equiv-1\)</span>. Since <span class="m" dir="ltr">\(p-r\equiv-r\)</span>: <span class="m" dir="ltr">\(1\equiv-(p-1)\)</span>, <span class="m" dir="ltr">\(3\equiv-(p-3)\)</span>, …, <span class="m" dir="ltr">\(p-2\equiv-2\)</span>. Replacing the <span class="m" dir="ltr">\(\frac{p-1}2\)</span> odd factors: <span class="m" dir="ltr">\((-1)^{\frac{p-1}2}\,2^2\cdot4^2\cdots(p-1)^2\equiv-1\)</span>, so <span class="m" dir="ltr">\(2^2\cdot4^2\cdots(p-1)^2\equiv(-1)^{\frac{p+1}2}\pmod p\)</span>. <span class="m" dir="ltr">\(\blacksquare\)</span></p>
+</div><section class="box warn"><div class="lab">أخطاء شائعة <b>فخ "هل ما زال صحيحاً؟"</b></div><div class="in"><p>عند <span class="m" dir="ltr">\(p\equiv1\pmod4\)</span> لا يكون <span class="m" dir="ltr">\(\left(\frac{p-1}2\right)!\equiv\pm1\)</span>. المثال المضاد: <span class="m" dir="ltr">\(p=5\)</span>، و <span class="m" dir="ltr">\(2!=2\)</span>.</p>
+</div></section><h2 id="i6"><span class="n">6</span>6. دالة φ</h2>
+<section class="box steps"><div class="lab">خطوات الفهم <b>الأسئلة الممكنة</b></div><div class="in"><ol>
+<li><bdi dir="ltr"><strong>"Define <span class="m" dir="ltr">\(\phi\)</span>"</strong> ← <span class="m" dir="ltr">\(\phi(n)=\#\{x:1\le x&lt;n,\ \gcd(x,n)=1\}\)</span>.</bdi></li>
+<li><strong>"Find <span class="m" dir="ltr">\(\phi(N)\)</span>" لعدد كبير</strong> ← حلّل (جرّب 2، 3، 7 ...) ثم <span class="m" dir="ltr">\(\phi(p^k)=p^k-p^{k-1}\)</span> واضرب. مثال: <span class="m" dir="ltr">\(\phi(54936)\)</span><br/><span class="m" dir="ltr">\(=\phi(2^3)\phi(3^2)\phi(7)\phi(109)\)</span><br/><span class="m" dir="ltr">\(=4\cdot6\cdot6\cdot108=15552\)</span>.</li>
+<li><strong><span class="m" dir="ltr">\(\phi(2n)\)</span></strong> ← <span class="m" dir="ltr">\(\phi(n)\)</span> إذا <span class="m" dir="ltr">\(n\)</span> فردي، و <span class="m" dir="ltr">\(2\phi(n)\)</span> إذا <span class="m" dir="ltr">\(n\)</span> زوجي (اكتب <span class="m" dir="ltr">\(n=2^km\)</span>).</li>
+<li><strong><span class="m" dir="ltr">\(n=2\phi(n)\Rightarrow n=2^j\)</span></strong> ← اكتب <span class="m" dir="ltr">\(n=2^jm\)</span> ← <span class="m" dir="ltr">\(m=\phi(m)\)</span> ← <span class="m" dir="ltr">\(m=1\)</span>.</li>
+<li><strong>براهين أخرى :</strong> <span class="m" dir="ltr">\(\phi(n)\)</span> زوجي لـ <span class="m" dir="ltr">\(n\ge3\)</span>، <span class="m" dir="ltr">\(\phi(n)=n-1\)</span> ⟺ أولي، <span class="m" dir="ltr">\(\phi(p^k)\)</span>، <span class="m" dir="ltr">\(\sum\phi(d)=n\)</span>، <span class="m" dir="ltr">\(\phi\)</span> ضربية.</li>
+</ol>
+</div></section><div class="en" dir="ltr"><p><strong><span class="m" dir="ltr">\(\phi(2n)\)</span>, <span class="m" dir="ltr">\(n\)</span> even.</strong> <span class="m" dir="ltr">\(n=2^km\)</span>, <span class="m" dir="ltr">\(k\ge1\)</span>, <span class="m" dir="ltr">\(m\)</span> odd. <span class="m" dir="ltr">\(\phi(2n)=\phi(2^{k+1})\phi(m)=2^k\phi(m)\)</span> and <span class="m" dir="ltr">\(2\phi(n)=2\cdot2^{k-1}\phi(m)=2^k\phi(m)\)</span>. So <span class="m" dir="ltr">\(\phi(2n)=2\phi(n)\)</span>. <span class="m" dir="ltr">\(\blacksquare\)</span></p>
+</div><section class="box warn"><div class="lab">أخطاء شائعة <b>فخ</b></div><div class="in"><p><span class="m" dir="ltr">\(\phi(ab)=\phi(a)\phi(b)\)</span> <strong>فقط</strong> عندما <span class="m" dir="ltr">\(\gcd(a,b)=1\)</span>. لذلك نفصل <span class="m" dir="ltr">\(2^k\)</span> عن الجزء الفردي <span class="m" dir="ltr">\(m\)</span>.</p>
+</div></section><h2 id="i7"><span class="n">7</span>7. الأسس المتداخلة (Euler)</h2>
+<section class="box steps"><div class="lab">خطوات الفهم <b>الطريقة: باقي <span class="m" dir="ltr">\(a^{b^c}\)</span> على <span class="m" dir="ltr">\(n\)</span></b></div><div class="in"><ol>
+<li><span class="m" dir="ltr">\(\gcd(a,n)=1\)</span>؟ احسب <span class="m" dir="ltr">\(\phi(n)\)</span> ← <span class="m" dir="ltr">\(a^{\phi(n)}\equiv1\)</span> ...(1)</li>
+<li>احسب الأس <span class="m" dir="ltr">\(b^c\)</span> <strong>بمقياس <span class="m" dir="ltr">\(\phi(n)\)</span></strong> (بأويلر مرة ثانية أو بقوة صغيرة تعطي 1). اكتب <span class="m" dir="ltr">\(b^c=\phi(n)k+r\)</span> ...(2)</li>
+<li>من (1) و (2): <span class="m" dir="ltr">\(a^{b^c}\equiv a^r\pmod n\)</span>.</li>
+<li><strong>إذا لم يكن <span class="m" dir="ltr">\(\gcd(b,\phi(n))=1\)</span></strong> (مثل <span class="m" dir="ltr">\(5^{1000}\)</span> بمقياس 40): استخدم نمطاً مباشراً (<span class="m" dir="ltr">\(5^2=25\)</span>، <span class="m" dir="ltr">\(5^3\equiv5\)</span>، ...).</li>
+</ol>
+</div></section><section class="box ex"><div class="lab">مثال محلول <b>أمثلة</b></div><div class="in"><p><span class="st ml" dir="ltr"><span class="m" dir="ltr">\(17^{3^{50}}\bmod100\)</span>: <span class="m" dir="ltr">\(\phi(100)=40\)</span></span><span class="st ml" dir="ltr"><span class="m" dir="ltr">\(3^4\equiv1\pmod{40}\)</span></span><span class="st ml" dir="ltr"><span class="ar">⇒</span><span class="m" dir="ltr">\(3^{50}\equiv9\)</span></span><span class="st"><span class="ar">←</span> الجواب <span class="m" dir="ltr">\(17^9\equiv97\)</span>.</span><span class="st ml" dir="ltr"><span class="m" dir="ltr">\(10\mid3^{4n}+9\)</span>: <span class="m" dir="ltr">\(3^4=81\equiv1\pmod{10}\)</span></span><span class="st ml" dir="ltr"><span class="ar">⇒</span><span class="m" dir="ltr">\(3^{4n}\equiv1\)</span></span><span class="st ml" dir="ltr"><span class="ar">⇒</span><span class="m" dir="ltr">\(1+9\equiv0\)</span></span></p>
+</div></section><h2 id="i8"><span class="n">8</span>8. <span class="m" dir="ltr">\(d(n)=k\)</span> وحقائق <span class="m" dir="ltr">\(\sigma\)</span> و <span class="m" dir="ltr">\(d\)</span></h2>
+<section class="box steps"><div class="lab">خطوات الفهم</div><div class="in"><ol>
+<li><span class="m" dir="ltr">\(d(n)=\prod(\alpha_i+1)\)</span>، و <span class="m" dir="ltr">\(\sigma(p^k)=\frac{p^{k+1}-1}{p-1}\)</span>.</li>
+<li><strong><bdi dir="ltr">"Find all <span class="m" dir="ltr">\(n\)</span> with <span class="m" dir="ltr">\(d(n)=12\)</span>":</bdi></strong> اكتب 12 بكل الطرق كحاصل ضرب أعداد أكبر من 1: <span class="m" dir="ltr">\(12\)</span>، <span class="m" dir="ltr">\(6\cdot2\)</span>، <span class="m" dir="ltr">\(4\cdot3\)</span>، <span class="m" dir="ltr">\(3\cdot2\cdot2\)</span> ← <span class="m" dir="ltr">\(p^{11}\)</span>، <span class="m" dir="ltr">\(p^5q\)</span>، <span class="m" dir="ltr">\(p^3q^2\)</span>، <span class="m" dir="ltr">\(p^2qr\)</span>.</li>
+<li><strong>أصغر <span class="m" dir="ltr">\(n\)</span>:</strong> ضع الأس الأكبر على العدد الأولي الأصغر.</li>
+</ol>
+</div></section><h2 id="i9"><span class="n">9</span>9. Bonus: براهين قصيرة من الوحدة الأولى</h2>
+<section class="box steps"><div class="lab">خطوات الفهم <b>الحيل المتكررة</b></div><div class="in"><ol>
+<li><strong>تحليل فرق مربعين:</strong> <span class="m" dir="ltr">\(n^4+4=(n^2+2)^2-(2n)^2\)</span>. كذلك <span class="m" dir="ltr">\(n^4+n^2+1=(n^2+1)^2-n^2\)</span> و <span class="m" dir="ltr">\(n^4+64=(n^2+8)^2-(4n)^2\)</span>.</li>
+<li><strong>حاصل ضرب أعداد متتالية:</strong> <span class="m" dir="ltr">\(n(n+1)(n+2)(n+3)+1\)</span><br/><span class="m" dir="ltr">\(=(n^2+3n+1)^2\)</span>.</li>
+<li><strong>التركيب الخطي:</strong> <span class="m" dir="ltr">\(\alpha a+\beta b=1\Rightarrow\gcd(a,b)=1\)</span>. أما بـ <span class="m" dir="ltr">\(d\ge2\)</span> فلا: <span class="m" dir="ltr">\(3\cdot5+1\cdot7=22\)</span> لكن <span class="m" dir="ltr">\(\gcd(5,7)=1\)</span>.</li>
+<li><strong>القسمة على 6 أو 8:</strong> حالات الباقي، أو أن <span class="m" dir="ltr">\(-1\)</span> مرفوعة لأس زوجي تساوي 1.</li>
+</ol>
+</div></section><h2 id="i10"><span class="n">10</span>قائمة البراهين للحفظ (مرتبة حسب الأهمية)</h2>
+<section class="box steps"><div class="lab">خطوات الفهم</div><div class="in"><ol>
+<li>برهان Euclid للأعداد التامة.</li>
+<li>كل تام زوجي ينتهي بـ 6 أو 8.</li>
+<li>اختبار الجذر الأولي (الاتجاهان).</li>
+<li>Wilson وحواصل الضرب الثلاثة (فردية، زوجية، <span class="m" dir="ltr">\(\left(\frac{p-1}2\right)!\)</span>).</li>
+<li><span class="m" dir="ltr">\(\phi(2n)\)</span>، و <span class="m" dir="ltr">\(n=2\phi(n)\Rightarrow n=2^j\)</span>.</li>
+<li>"12 (أو 8 أو 15) ليس له جذر أولي".</li>
+<li><span class="m" dir="ltr">\(n\)</span> تام ⟺ <span class="m" dir="ltr">\(\sum\frac1d=2\)</span>، ومضاعف التام ليس تاماً.</li>
+<li><span class="m" dir="ltr">\(2^k-1\)</span> أولي ⟹ <span class="m" dir="ltr">\(k\)</span> أولي.</li>
+<li>CRT (طريقة الحل وليس البرهان).</li>
+<li><span class="m" dir="ltr">\(\phi(p^k)\)</span>، و <span class="m" dir="ltr">\(\phi(n)=n-1\)</span> ⟺ أولي، و <span class="m" dir="ltr">\(\phi(n)\)</span> زوجي.</li>
+</ol>
+</div></section></main>
+<script>(function(){var r=document.documentElement,b=document.querySelector('.theme');
+function cur(){return r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+function lab(){b.textContent=cur()==='dark'?'☀ الوضع النهاري':'☾ الوضع الليلي'}
+b.onclick=function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('nt-theme',n)}catch(e){}lab()};
+lab();try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',lab)}catch(e){}})();</script>
+<script>(function(){
+var LV=[[90,'ممتاز','مستواك متقن. انتقل إلى الدرس التالي.'],[70,'جيد جداً','راجع الأسئلة التي أخطأت فيها فقط، ثم انتقل.'],[50,'مقبول','أعد قراءة الشرح والأمثلة، ثم أعد الاختبار.'],[0,'يحتاج مراجعة','أعد الدرس كاملاً، وحل «ثبّت المعلومة»، ثم أعد الاختبار.']];
+document.querySelectorAll('[data-quiz]').forEach(function(z){
+ var qs=z.querySelectorAll('.qq'),chk=z.querySelector('.qcheck'),rst=z.querySelector('.qreset'),res=z.querySelector('.qres');
+ chk.onclick=function(){var c=0;qs.forEach(function(q){var s=q.querySelector('input:checked'),a=q.dataset.a;q.classList.remove('ok','bad');
+  var good=s&&s.value===a;if(good)c++;q.classList.add(good?'ok':'bad');q.querySelector('.qe').hidden=false;
+  q.querySelectorAll('.qopt').forEach(function(l,j){l.classList.toggle('right',String(j)===a);l.classList.toggle('wrong',!!s&&s.value===String(j)&&!good)});});
+  var p=Math.round(100*c/qs.length),L=LV.find(function(x){return p>=x[0]});
+  res.hidden=false;res.className='qres lv'+LV.indexOf(L);res.innerHTML='<div class="qscore">'+c+' / '+qs.length+' <small>('+p+'%)</small></div><div class="qlv">المستوى: <b>'+L[1]+'</b></div><div>'+L[2]+'</div>';
+  chk.hidden=true;rst.hidden=false;res.scrollIntoView({block:'nearest',behavior:'smooth'});};
+ rst.onclick=function(){qs.forEach(function(q){q.classList.remove('ok','bad');q.querySelector('.qe').hidden=true;q.querySelectorAll('input').forEach(function(i){i.checked=false});q.querySelectorAll('.qopt').forEach(function(l){l.classList.remove('right','wrong')});});res.hidden=true;chk.hidden=false;rst.hidden=true;};
+});
+document.querySelectorAll('.mindw').forEach(function(w){var inp=w.querySelector('.msearch'),none=w.querySelector('.mnone');
+ var norm=function(s){return (s||'').toLowerCase().replace(/[ً-ْ]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي')};
+ inp.oninput=function(){var q=norm(inp.value.trim()),any=false;
+  w.querySelectorAll('.mind li').forEach(function(li){li.classList.remove('hit','dim')});
+  if(!q){none.hidden=true;return}
+  w.querySelectorAll('.mind li').forEach(function(li){var own=li.cloneNode(true);own.querySelectorAll('ul').forEach(function(u){u.remove()});
+   if(norm(own.textContent).indexOf(q)>-1){li.classList.add('hit');any=true}});
+  w.querySelectorAll('.mind li').forEach(function(li){if(!li.classList.contains('hit')&&!li.querySelector('.hit')&&!li.closest('.hit'))li.classList.add('dim')});
+  none.hidden=any;};});
+})();</script>
+</body></html>

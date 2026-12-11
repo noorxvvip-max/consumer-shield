@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>نظرية الأعداد</title>
+<link rel="stylesheet" href="../../fonts/fonts.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/covers.css">
+
+
+<script>try{var t=localStorage.getItem('nt-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head><body>
+<header class="top"><div class="wrap"><h1>نظرية الأعداد</h1><p class="sub">المقدمة والمحتويات</p></div></header>
+<nav class="toc"><div class="wrap tbar"><div class="scroll"><a href="#i1">كيف تستخدم هذا الكتاب</a><a href="#i2">المحتويات</a><a href="#i3">خطة تدريس مقترحة في 20 محاضرة</a><a href="#i4">كيف ترتبط الأفكار ببعضها</a><a href="#i5">أنواع أسئلة الاختبار الشائعة: أين تجدها</a><a href="#i6">كيف تذاكر لتثبت المعلومة</a><a href="#i7">كيف تكتب الإجابة لتحصل على الدرجة الكامل</a><a href="#i8">مقدمة: نظرية الأعداد، بدايتها وتطورها وأ</a></div><button aria-label="تبديل الوضع" class="theme" type="button"></button></div></nav>
+<main class="wrap"><h2 id="i1"><span class="n">1</span>كيف تستخدم هذا الكتاب</h2>
+<section class="box idea"><div class="lab">الفكرة ببساطة <b>كيف تستخدم هذا الكتاب</b></div><div class="in"><ul>
+<li>هذا الكتاب يشرح <strong>نظرية الأعداد الأساسية</strong> لكل من يدرسها، في ثلاثة أجزاء: <strong>الوحدات الخمس</strong> (45 درساً)، ثم <strong>المراجعة</strong>، ثم <strong>الاختبارات</strong>.</li>
+<li><strong>كل وحدة تبدأ بخريطة ذهنية</strong> للدروس والمواضيع، وجدول <strong>أي طريقة أستخدم؟</strong> يربط عبارة السؤال بالأداة والدرس.</li>
+<li><strong>كل درس مبني بنفس الشكل:</strong> أهداف الدرس، ثم <strong>تذكّر</strong> (المعلومة السابقة التي يحتاجها الدرس)، ثم الشرح والنظرية والبرهان، ثم أمثلة محلولة، ثم مسائل إضافية، ثم أسئلة نماذج الاختبارات، ثم <strong>ثبّت المعلومة</strong>، ثم <strong>اختبار الدرس</strong>، ثم <strong>نصيحة الأستاذ</strong>.</li>
+<li><strong>اختبارات الدروس والوحدات:</strong> حل الأسئلة أولاً، ثم قارن بـ <strong>مفتاح الإجابات</strong> في آخر كل اختبار. مستواك: 90% فأكثر ممتاز، 70–89% جيد جداً، 50–69% مقبول، وأقل من 50% يحتاج مراجعة الدرس.</li>
+<li><strong>حلول التدريبات</strong> في آخر كل درس، تحت عنوان «الحلول». حاول قبل أن تقرأها.</li>
+<li>في الحلول: كل خطوة في سطر، والمعادلات من اليسار إلى اليمين، والعلامة ← تعني "إذن".</li>
+</ul>
+</div></section><h2 id="i2"><span class="n">2</span>المحتويات</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>الموضوع</th>
+<th>الصفحة</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>الجزء الأول: الوحدات الخمس</strong></td>
+<td><strong>19</strong></td>
+</tr>
+<tr>
+<td><strong>الوحدة الأولى: الأعداد الصحيحة</strong></td>
+<td><strong>20</strong></td>
+</tr>
+<tr>
+<td>الدرس 1: الأعداد الصحيحة والقسمة (Divisibility)</td>
+<td>25</td>
+</tr>
+<tr>
+<td>الدرس 2: مبدأ أصغر وأكبر عدد صحيح وخوارزمية القسمة</td>
+<td>36</td>
+</tr>
+<tr>
+<td>الدرس 3: القاسم المشترك الأكبر وخوارزمية إقليدس (gcd)</td>
+<td>48</td>
+</tr>
+<tr>
+<td>الدرس 4: كتابة gcd كتركيب خطي ax + by ونتائجها</td>
+<td>59</td>
+</tr>
+<tr>
+<td>الدرس 5: المضاعف المشترك الأصغر (lcm) وحقائق إضافية عن gcd</td>
+<td>72</td>
+</tr>
+<tr>
+<td>الدرس 6: الأعداد الأولية فيما بينها (Relatively Prime)</td>
+<td>82</td>
+</tr>
+<tr>
+<td>الدرس 7: الأعداد الأولية والمركبة</td>
+<td>93</td>
+</tr>
+<tr>
+<td>الدرس 8: المبرهنة الأساسية للتحليل (Unique Factorization)</td>
+<td>105</td>
+</tr>
+<tr>
+<td>الدرس 9: المربع الكامل (Perfect Square) وحيل التحليل</td>
+<td>117</td>
+</tr>
+<tr>
+<td>الدرس 10: المعادلات الديوفانتية الخطية بمتغيرين ax + by = c</td>
+<td>130</td>
+</tr>
+<tr>
+<td>الدرس 11: gcd لأكثر من عددين والمعادلات بأكثر من متغيرين</td>
+<td>146</td>
+</tr>
+<tr>
+<td>اختبار الوحدة الأولى</td>
+<td>159</td>
+</tr>
+<tr>
+<td><strong>الوحدة الثانية: التطابق</strong></td>
+<td><strong>162</strong></td>
+</tr>
+<tr>
+<td>الدرس 1: تعريف التطابق والبواقي (Congruence)</td>
+<td>166</td>
+</tr>
+<tr>
+<td>الدرس 2: خواص التطابق (Lemma: (1)–(8))</td>
+<td>176</td>
+</tr>
+<tr>
+<td>الدرس 3: حساب باقي القوى الكبيرة</td>
+<td>184</td>
+</tr>
+<tr>
+<td>الدرس 4: إثبات قابلية القسمة لكل n</td>
+<td>196</td>
+</tr>
+<tr>
+<td>الدرس 5: البرهان بالحالات باستخدام التطابق</td>
+<td>206</td>
+</tr>
+<tr>
+<td>الدرس 6: قابلية القسمة على 9</td>
+<td>218</td>
+</tr>
+<tr>
+<td>الدرس 7: الاختصار (القسمة) في التطابق، والتطابق بمقياس lcm</td>
+<td>225</td>
+</tr>
+<tr>
+<td>الدرس 8: التطابقات الخطية ax ≡ b (mod m)</td>
+<td>234</td>
+</tr>
+<tr>
+<td>الدرس 9: مبرهنة الباقي الصينية (Chinese Remainder Theorem)</td>
+<td>248</td>
+</tr>
+<tr>
+<td>اختبار الوحدة الثانية</td>
+<td>265</td>
+</tr>
+<tr>
+<td><strong>الوحدة الثالثة: فيرما، ويلسون، والقواسم</strong></td>
+<td><strong>268</strong></td>
+</tr>
+<tr>
+<td>الدرس 1: تمهيدية البواقي (Lemma 1) و gcd(p, (p−1)!)</td>
+<td>272</td>
+</tr>
+<tr>
+<td>الدرس 2: مبرهنة فيرما الصغرى (Fermat’s Theorem) وحساب البواقي</td>
+<td>282</td>
+</tr>
+<tr>
+<td>الدرس 3: براهين باستخدام فيرما</td>
+<td>297</td>
+</tr>
+<tr>
+<td>الدرس 4: المعادلة x² ≡ 1 (mod p)، الزمرة U(p)، ومبرهنة ويلسون</td>
+<td>307</td>
+</tr>
+<tr>
+<td>الدرس 5: تطبيقات مبرهنة ويلسون</td>
+<td>317</td>
+</tr>
+<tr>
+<td>الدرس 6: دالتا عدد القواسم d(n) ومجموع القواسم σ(n)</td>
+<td>329</td>
+</tr>
+<tr>
+<td>الدرس 7: الدوال الضربية (Multiplicative Functions)</td>
+<td>339</td>
+</tr>
+<tr>
+<td>الدرس 8: مسائل d(n) و σ(n) (إيجاد n، الأعداد الأولية، المربعات، حاصل ضرب القواسم)</td>
+<td>347</td>
+</tr>
+<tr>
+<td>اختبار الوحدة الثالثة</td>
+<td>359</td>
+</tr>
+<tr>
+<td><strong>الوحدة الرابعة: الأعداد التامة ودالة أويلر</strong></td>
+<td><strong>362</strong></td>
+</tr>
+<tr>
+<td>الدرس 1: الأعداد التامة (Perfect Numbers)</td>
+<td>366</td>
+</tr>
+<tr>
+<td>الدرس 2: مبرهنة إقليدس وأعداد ميرسين (2^k − 1)</td>
+<td>376</td>
+</tr>
+<tr>
+<td>الدرس 3: شكل كل عدد تام زوجي، وانتهاؤه بـ 6 أو 8</td>
+<td>385</td>
+</tr>
+<tr>
+<td>الدرس 4: دالة أويلر φ(n): التعريف و φ(pⁿ)</td>
+<td>394</td>
+</tr>
+<tr>
+<td>الدرس 5: φ دالة ضربية، والصيغة العامة، و Σφ(d) = n</td>
+<td>401</td>
+</tr>
+<tr>
+<td>الدرس 6: خواص إضافية لـ φ</td>
+<td>411</td>
+</tr>
+<tr>
+<td>الدرس 7: الزمر ومبرهنة لاغرانج ومبرهنة أويلر (البرهان الأول)</td>
+<td>419</td>
+</tr>
+<tr>
+<td>الدرس 8: نظام البواقي المختزل ومبرهنة أويلر (البرهان الثاني)</td>
+<td>427</td>
+</tr>
+<tr>
+<td>الدرس 9: تطبيقات مبرهنة أويلر</td>
+<td>435</td>
+</tr>
+<tr>
+<td>اختبار الوحدة الرابعة</td>
+<td>448</td>
+</tr>
+<tr>
+<td><strong>الوحدة الخامسة: الجذور الأولية والرواسب التربيعية</strong></td>
+<td><strong>451</strong></td>
+</tr>
+<tr>
+<td>الدرس 1: رتبة العدد ord_m(a)</td>
+<td>455</td>
+</tr>
+<tr>
+<td>الدرس 2: الجذور الأولية (Primitive Roots)</td>
+<td>466</td>
+</tr>
+<tr>
+<td>الدرس 3: اختبار الجذر الأولي (تسميه بعض المراجع Euler Criterion)</td>
+<td>476</td>
+</tr>
+<tr>
+<td>الدرس 4: التطابقات التربيعية Ax² + Bx + C ≡ 0 (mod p)</td>
+<td>485</td>
+</tr>
+<tr>
+<td>الدرس 5: معيار أويلر (Euler’s Criterion) للرواسب التربيعية</td>
+<td>495</td>
+</tr>
+<tr>
+<td>الدرس 6: رمز ليجندر (Legendre Symbol) وخواصه</td>
+<td>505</td>
+</tr>
+<tr>
+<td>الدرس 7: (−1</td>
+<td>p) و (2</td>
+</tr>
+<tr>
+<td>الدرس 8: قانون التبادل التربيعي (Quadratic Reciprocity)</td>
+<td>522</td>
+</tr>
+<tr>
+<td>اختبار الوحدة الخامسة</td>
+<td>538</td>
+</tr>
+<tr>
+<td><strong>الجزء الثاني: المراجعة</strong></td>
+<td><strong>541</strong></td>
+</tr>
+<tr>
+<td><strong>ملخص المراجعة النهائي</strong></td>
+<td><strong>542</strong></td>
+</tr>
+<tr>
+<td>1. نظام التطابقات (CRT)</td>
+<td>542</td>
+</tr>
+<tr>
+<td>2. رمز ليجندر لعدد أولي كبير</td>
+<td>543</td>
+</tr>
+<tr>
+<td>3. الأعداد التامة</td>
+<td>544</td>
+</tr>
+<tr>
+<td>4. الجذور الأولية</td>
+<td>544</td>
+</tr>
+<tr>
+<td>5. حواصل الضرب باستخدام Wilson</td>
+<td>545</td>
+</tr>
+<tr>
+<td>6. دالة φ</td>
+<td>546</td>
+</tr>
+<tr>
+<td>7. الأسس المتداخلة (Euler)</td>
+<td>546</td>
+</tr>
+<tr>
+<td>8. <span class="m" dir="ltr">\(d(n)=k\)</span> وحقائق <span class="m" dir="ltr">\(\sigma\)</span> و <span class="m" dir="ltr">\(d\)</span></td>
+<td>547</td>
+</tr>
+<tr>
+<td>9. Bonus: براهين قصيرة من الوحدة الأولى</td>
+<td>547</td>
+</tr>
+<tr>
+<td>قائمة البراهين للحفظ (مرتبة حسب الأهمية)</td>
+<td>547</td>
+</tr>
+<tr>
+<td><strong>أهم الإثباتات</strong></td>
+<td><strong>549</strong></td>
+</tr>
+<tr>
+<td>1. Euclid: العدد الزوجي الكامل</td>
+<td>549</td>
+</tr>
+<tr>
+<td>2. العدد الكامل الزوجي ينتهي بـ 6 أو 8</td>
+<td>549</td>
+</tr>
+<tr>
+<td>3. اختبار الجذر الأولي</td>
+<td>550</td>
+</tr>
+<tr>
+<td>4. مربعات Wilson</td>
+<td>550</td>
+</tr>
+<tr>
+<td>5. نصف المضروب عندما <span class="m" dir="ltr">\(p\equiv3\pmod4\)</span></td>
+<td>551</td>
+</tr>
+<tr>
+<td>6. قيمة <span class="m" dir="ltr">\(\phi(2n)\)</span></td>
+<td>551</td>
+</tr>
+<tr>
+<td>7. متى <span class="m" dir="ltr">\(n=2\phi(n)\)</span>؟</td>
+<td>551</td>
+</tr>
+<tr>
+<td>8. 12 ليس له جذر أولي</td>
+<td>552</td>
+</tr>
+<tr>
+<td>9. أولية <span class="m" dir="ltr">\(2^k-1\)</span> تعني أولية <span class="m" dir="ltr">\(k\)</span></td>
+<td>552</td>
+</tr>
+<tr>
+<td><bdi dir="ltr">10. Wilson</bdi></td>
+<td>552</td>
+</tr>
+<tr>
+<td><bdi dir="ltr">11. Fermat</bdi></td>
+<td>553</td>
+</tr>
+<tr>
+<td>12. الرتبة تقسم كل أس يعطي 1</td>
+<td>553</td>
+</tr>
+<tr>
+<td>13. العدد الكامل ومجموع المقلوبات</td>
+<td>553</td>
+</tr>
+<tr>
+<td>14. <span class="m" dir="ltr">\(n^4+4\)</span> مركّب</td>
+<td>554</td>
+</tr>
+<tr>
+<td>15. حاصل أربعة أعداد متتالية زائد 1</td>
+<td>554</td>
+</tr>
+<tr>
+<td>16. تركيب خطي يساوي 1</td>
+<td>554</td>
+</tr>
+<tr>
+<td><strong>قوالب الإجابة</strong></td>
+<td><strong>555</strong></td>
+</tr>
+<tr>
+<td>1. CRT: نظام تطابقات بمعاملات</td>
+<td>555</td>
+</tr>
+<tr>
+<td>2. رمز ليجندر لعدد أولي كبير</td>
+<td>556</td>
+</tr>
+<tr>
+<td>3. Wilson: حواصل الضرب</td>
+<td>557</td>
+</tr>
+<tr>
+<td>4. الجذور الأولية</td>
+<td>557</td>
+</tr>
+<tr>
+<td>5. الأعداد التامة</td>
+<td>558</td>
+</tr>
+<tr>
+<td>6. دالة φ</td>
+<td>559</td>
+</tr>
+<tr>
+<td>7. الأسس المتداخلة (Euler)</td>
+<td>559</td>
+</tr>
+<tr>
+<td>8. Bonus: براهين الوحدة الأولى</td>
+<td>559</td>
+</tr>
+<tr>
+<td><strong>ورقة القوانين</strong></td>
+<td><strong>561</strong></td>
+</tr>
+<tr>
+<td>الوحدة الأولى · القسمة و gcd والأعداد الأولية</td>
+<td>561</td>
+</tr>
+<tr>
+<td>الوحدة الثانية · التطابقات و CRT</td>
+<td>564</td>
+</tr>
+<tr>
+<td>الوحدة الثالثة · فيرما وويلسون و d(n) و σ(n)</td>
+<td>567</td>
+</tr>
+<tr>
+<td>الوحدة الرابعة · الأعداد التامة و φ ومبرهنة أويلر</td>
+<td>568</td>
+</tr>
+<tr>
+<td>الوحدة الخامسة · الرتبة والجذور الأولية ورمز ليجندر</td>
+<td>570</td>
+</tr>
+<tr>
+<td>أي نظرية أستخدم؟</td>
+<td>571</td>
+</tr>
+<tr>
+<td>أخطاء تضيع الدرجات</td>
+<td>572</td>
+</tr>
+<tr>
+<td><strong>الجزء الثالث: الاختبارات</strong></td>
+<td><strong>573</strong></td>
+</tr>
+<tr>
+<td><strong>نماذج اختبارات نهائية محلولة</strong></td>
+<td><strong>574</strong></td>
+</tr>
+<tr>
+<td>نموذج الاختبار النهائي أ (35 درجة + Bonus)</td>
+<td>576</td>
+</tr>
+<tr>
+<td>نموذج الاختبار النهائي ب (35 درجة + Bonus)</td>
+<td>581</td>
+</tr>
+<tr>
+<td>نموذج الاختبار النهائي ج (40 درجة)</td>
+<td>585</td>
+</tr>
+<tr>
+<td>نموذج الاختبار النهائي د (35 درجة + Bonus)</td>
+<td>589</td>
+</tr>
+<tr>
+<td><strong>اختبارات تجريبية</strong></td>
+<td><strong>593</strong></td>
+</tr>
+<tr>
+<td>الاختبار التجريبي 1</td>
+<td>594</td>
+</tr>
+<tr>
+<td>الاختبار التجريبي 2</td>
+<td>599</td>
+</tr>
+<tr>
+<td>الاختبار التجريبي 3</td>
+<td>603</td>
+</tr>
+<tr>
+<td>الاختبار التجريبي 4</td>
+<td>608</td>
+</tr>
+<tr>
+<td>الاختبار التجريبي 5</td>
+<td>613</td>
+</tr>
+<tr>
+<td>الاختبار التجريبي 6</td>
+<td>617</td>
+</tr>
+<tr>
+<td>الاختبار التجريبي 7</td>
+<td>622</td>
+</tr>
+<tr>
+<td>الاختبار التجريبي 8</td>
+<td>626</td>
+</tr>
+</tbody></table></div>
+<h2 id="i3"><span class="n">3</span>خطة تدريس مقترحة في 20 محاضرة</h2>
+<section class="box map"><div class="lab">جدول</div><div class="in"><div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>المحاضرة</th>
+<th>الوحدة والدروس</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>القسمة وخواصها</td>
+<td>الوحدة الأولى، الدرس 1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>خوارزمية القسمة والبرهان بالحالات</td>
+<td>الوحدة الأولى، الدرس 2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>gcd، إقليدس، التركيب الخطي، lcm</td>
+<td>الوحدة الأولى، الدروس 3–5</td>
+</tr>
+<tr>
+<td>4</td>
+<td>الأولية فيما بينها، الأعداد الأولية، التحليل، المربع الكامل، الديوفانتية</td>
+<td>الوحدة الأولى، الدروس 6–11</td>
+</tr>
+<tr>
+<td>5</td>
+<td>التطابق وخواصه</td>
+<td>الوحدة الثانية، الدرسان 1–2</td>
+</tr>
+<tr>
+<td>6</td>
+<td>القوى الكبيرة، القسمة لكل <span class="m" dir="ltr">\(n\)</span>، الحالات، القسمة على 9</td>
+<td>الوحدة الثانية، الدروس 3–6</td>
+</tr>
+<tr>
+<td>7</td>
+<td>الحذف والتطابق الخطي</td>
+<td>الوحدة الثانية، الدرسان 7–8</td>
+</tr>
+<tr>
+<td>8</td>
+<td>مبرهنة الباقي الصينية</td>
+<td>الوحدة الثانية، الدرس 9</td>
+</tr>
+<tr>
+<td>9</td>
+<td>تمهيدية البواقي وفيرما</td>
+<td>الوحدة الثالثة، الدرسان 1–2</td>
+</tr>
+<tr>
+<td>10</td>
+<td>براهين بفيرما، وويلسون</td>
+<td>الوحدة الثالثة، الدرسان 3–4</td>
+</tr>
+<tr>
+<td>11</td>
+<td>تطبيقات ويلسون (حواصل الضرب)</td>
+<td>الوحدة الثالثة، الدرس 5</td>
+</tr>
+<tr>
+<td>12</td>
+<td><span class="m" dir="ltr">\(d(n)\)</span> و <span class="m" dir="ltr">\(\sigma(n)\)</span> والدوال الضربية</td>
+<td>الوحدة الثالثة، الدروس 6–8</td>
+</tr>
+<tr>
+<td>13</td>
+<td>الأعداد التامة: Euclid و Euler و 6 أو 8</td>
+<td>الوحدة الرابعة، الدروس 1–3</td>
+</tr>
+<tr>
+<td>14</td>
+<td>دالة <span class="m" dir="ltr">\(\phi\)</span> وصيغتها</td>
+<td>الوحدة الرابعة، الدرسان 4–5</td>
+</tr>
+<tr>
+<td>15</td>
+<td>خواص <span class="m" dir="ltr">\(\phi\)</span>، والزمر ولاغرانج</td>
+<td>الوحدة الرابعة، الدرسان 6–7</td>
+</tr>
+<tr>
+<td>16</td>
+<td>أويلر والأسس المتداخلة</td>
+<td>الوحدة الرابعة، الدرسان 8–9</td>
+</tr>
+<tr>
+<td>17</td>
+<td>الرتبة والجذور الأولية</td>
+<td>الوحدة الخامسة، الدرسان 1–2</td>
+</tr>
+<tr>
+<td>18</td>
+<td>اختبار الجذر الأولي</td>
+<td>الوحدة الخامسة، الدرس 3</td>
+</tr>
+<tr>
+<td>19</td>
+<td>التطابق التربيعي، معيار أويلر، رمز ليجندر</td>
+<td>الوحدة الخامسة، الدروس 4–6</td>
+</tr>
+<tr>
+<td>20</td>
+<td><span class="m" dir="ltr">\((-1\mid p)\)</span> و <span class="m" dir="ltr">\((2\mid p)\)</span> والتبادل التربيعي</td>
+<td>الوحدة الخامسة، الدرسان 7–8</td>
+</tr>
+</tbody></table></div>
+</div></section><h2 id="i4"><span class="n">4</span>كيف ترتبط الأفكار ببعضها</h2>
+<section class="box link"><div class="lab">تذكّر واربط <b>السلسلة الأساسية للكتاب</b></div><div class="in"><ol>
+<li><strong>القسمة</strong> <span class="m" dir="ltr">\(a\mid b\)</span> ← <strong>خوارزمية القسمة</strong> (الباقي) ← <strong>التطابق</strong> <span class="m" dir="ltr">\(a\equiv b\pmod m\)</span>.</li>
+<li><strong>إقليدس</strong> ← <span class="m" dir="ltr">\(\gcd=\alpha a+\beta b\)</span> ← <strong>المعكوس</strong> mod <span class="m" dir="ltr">\(m\)</span> ← <strong>التطابق الخطي</strong> ← <strong><bdi dir="ltr">CRT</bdi></strong>.</li>
+<li><strong>التحليل الوحيد</strong> ← صيغ <span class="m" dir="ltr">\(d(n)\)</span> و <span class="m" dir="ltr">\(\sigma(n)\)</span> و <span class="m" dir="ltr">\(\phi(n)\)</span>.</li>
+<li><strong>لمّة إقليدس</strong> (<span class="m" dir="ltr">\(p\mid ab\Rightarrow p\mid a\)</span> أو <span class="m" dir="ltr">\(p\mid b\)</span>) ← <span class="m" dir="ltr">\(x^2\equiv1\pmod p\Rightarrow x\equiv\pm1\)</span> ← <strong>ويلسون</strong>.</li>
+<li><strong>تمهيدية البواقي</strong> ← <strong>فيرما</strong> ← (نفس البرهان بنظام مختزل) ← <strong>أويلر</strong>.</li>
+<li><span class="m" dir="ltr">\(\sigma\)</span> <strong>ضربية</strong> ← <strong>الأعداد التامة</strong> (Euclid و Euler).</li>
+<li><strong>لاغرانج</strong> (الرتبة تقسم <span class="m" dir="ltr">\(\phi(m)\)</span>) ← <strong>الجذر الأولي</strong> (رتبة <span class="m" dir="ltr">\(\phi(m)\)</span>) ← <strong>اختبار الجذر الأولي</strong>.</li>
+<li><strong>فيرما</strong> ← <span class="m" dir="ltr">\(a^{\frac{p-1}2}\equiv\pm1\)</span> ← <strong>معيار أويلر</strong> ← <strong>رمز ليجندر</strong> ← <strong>التبادل</strong>.</li>
+<li><strong>ويلسون</strong> ← <span class="m" dir="ltr">\(\left(\frac{p-1}2\right)!^2\equiv-1\)</span> عندما <span class="m" dir="ltr">\(p\equiv1\pmod4\)</span> ← <span class="m" dir="ltr">\((-1|p)=1\)</span>.</li>
+</ol>
+</div></section><section class="box map"><div class="lab">جدول <b>كل مفهوم: يعتمد على ماذا، ويُستخدم أين</b></div><div class="in"><div class="tw"><table>
+<thead>
+<tr>
+<th>المفهوم</th>
+<th>يعتمد على</th>
+<th>يُستخدم في</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>الخاصية (e) للقسمة</td>
+<td>تعريف القسمة</td>
+<td>كل البراهين، وتعريف التطابق</td>
+</tr>
+<tr>
+<td>خوارزمية القسمة</td>
+<td>مبدأ أصغر عدد</td>
+<td>إقليدس، الحالات، الباقي</td>
+</tr>
+<tr>
+<td><span class="m" dir="ltr">\(\gcd=\alpha a+\beta b\)</span></td>
+<td>إقليدس</td>
+<td>المعكوس، الديوفانتية، لمّة إقليدس</td>
+</tr>
+<tr>
+<td>التحليل الوحيد</td>
+<td>لمّة إقليدس</td>
+<td><span class="m" dir="ltr">\(d\)</span>، <span class="m" dir="ltr">\(\sigma\)</span>، <span class="m" dir="ltr">\(\phi\)</span>، المربع الكامل</td>
+</tr>
+<tr>
+<td>التطابق الخطي</td>
+<td>المعكوس، gcd</td>
+<td><bdi dir="ltr">CRT</bdi></td>
+</tr>
+<tr>
+<td><bdi dir="ltr">CRT</bdi></td>
+<td>التطابق الخطي</td>
+<td>أنظمة التطابقات، ضربية <span class="m" dir="ltr">\(\phi\)</span></td>
+</tr>
+<tr>
+<td>فيرما</td>
+<td>تمهيدية البواقي، الحذف</td>
+<td>أويلر، معيار أويلر، الرتبة</td>
+</tr>
+<tr>
+<td>ويلسون</td>
+<td>المعكوس، <span class="m" dir="ltr">\(x^2\equiv1\)</span></td>
+<td>حواصل الضرب، <span class="m" dir="ltr">\((-1\mid p)\)</span></td>
+</tr>
+<tr>
+<td><span class="m" dir="ltr">\(\sigma\)</span> ضربية</td>
+<td>التحليل</td>
+<td>الأعداد التامة</td>
+</tr>
+<tr>
+<td><span class="m" dir="ltr">\(\phi\)</span> ضربية</td>
+<td><bdi dir="ltr">CRT</bdi></td>
+<td>حساب <span class="m" dir="ltr">\(\phi\)</span>، خواص <span class="m" dir="ltr">\(\phi(2n)\)</span></td>
+</tr>
+<tr>
+<td>أويلر</td>
+<td>نظام مختزل</td>
+<td>الأسس المتداخلة، الرتبة</td>
+</tr>
+<tr>
+<td>الرتبة</td>
+<td>أويلر، لاغرانج</td>
+<td>الجذور الأولية</td>
+</tr>
+<tr>
+<td>معيار أويلر</td>
+<td>فيرما</td>
+<td>ليجندر</td>
+</tr>
+<tr>
+<td>التبادل</td>
+<td>ليجندر</td>
+<td>حساب <span class="m" dir="ltr">\((a\mid p)\)</span> لعدد كبير</td>
+</tr>
+</tbody></table></div>
+</div></section><h2 id="i5"><span class="n">5</span>أنواع أسئلة الاختبار الشائعة: أين تجدها</h2>
+<section class="box map"><div class="lab">جدول</div><div class="in"><div class="tw"><table>
+<thead>
+<tr>
+<th>نوع السؤال</th>
+<th>الدرس</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>CRT بمعاملات</td>
+<td>الوحدة الثانية، الدرسان 8–9</td>
+</tr>
+<tr>
+<td>رمز ليجندر + "هل يوجد حل؟"</td>
+<td>الوحدة الخامسة، الدروس 6–8 (وأولية <span class="m" dir="ltr">\(p\)</span>: الوحدة الأولى، الدرس 7)</td>
+</tr>
+<tr>
+<td>الأعداد التامة</td>
+<td>الوحدة الرابعة، الدروس 1–3</td>
+</tr>
+<tr>
+<td>الجذور الأولية</td>
+<td>الوحدة الخامسة، الدروس 1–3</td>
+</tr>
+<tr>
+<td>حاصل ضرب بويلسون</td>
+<td>الوحدة الثالثة، الدرس 5</td>
+</tr>
+<tr>
+<td>دالة <span class="m" dir="ltr">\(\phi\)</span></td>
+<td>الوحدة الرابعة، الدروس 4–6</td>
+</tr>
+<tr>
+<td>أسس متداخلة</td>
+<td>الوحدة الرابعة، الدرس 9</td>
+</tr>
+<tr>
+<td>برهان قصير من الوحدة الأولى</td>
+<td>الوحدة الأولى، الدروس 4 و 9</td>
+</tr>
+<tr>
+<td><span class="m" dir="ltr">\(d(n)=k\)</span></td>
+<td>الوحدة الثالثة، الدرس 8</td>
+</tr>
+</tbody></table></div>
+</div></section><h2 id="i6"><span class="n">6</span>كيف تذاكر لتثبت المعلومة</h2>
+<section class="box steps"><div class="lab">خطوات الفهم <b>التكرار المتباعد (طريقة ثبّت المعلومة)</b></div><div class="in"><ol>
+<li><strong>يوم المحاضرة:</strong> اقرأ الدرس، وحل الأمثلة بنفسك قبل قراءة الحل، ثم أجب <strong>ثبّت المعلومة</strong> دون النظر.</li>
+<li><strong>بعد يوم:</strong> أجب <strong>ثبّت المعلومة</strong> للدرس مرة أخرى من الذاكرة، ثم راجع ما أخطأت فيه فقط.</li>
+<li><strong>بعد 3 أيام:</strong> حل سؤالاً واحداً من <strong>في نماذج الاختبارات</strong> للدرس دون النظر.</li>
+<li><strong>بعد أسبوع:</strong> حل <strong>الاختبار القصير الشامل</strong> في آخر الجزء.</li>
+<li><strong>كل أسبوع بعدها:</strong> اختبار تجريبي واحد من الجزء الثالث من الكتاب، وارجع للدرس المرتبط بكل سؤال تخطئ فيه.</li>
+</ol>
+</div></section><h2 id="i7"><span class="n">7</span>كيف تكتب الإجابة لتحصل على الدرجة الكاملة</h2>
+<section class="box steps"><div class="lab">خطوات الفهم <b>في أسئلة الحساب (CRT، <span class="m" dir="ltr">\(\phi(N)\)</span>، ليجندر، باقي القوى)</b></div><div class="in"><ol>
+<li>اكتب القانون أو المبرهنة التي ستستخدمها باسمها.</li>
+<li>تحقق من شروطها كتابةً: "13 أولي و <span class="m" dir="ltr">\(13\nmid5\)</span>"، "<span class="m" dir="ltr">\(\gcd(a,m)=1\)</span>"، "المقاييس أولية فيما بينها مثنى مثنى".</li>
+<li>عوّض المعطيات.</li>
+<li>نفّذ الحساب، كل خطوة في سطر.</li>
+<li>اكتب النتيجة النهائية بوضوح، وتحقق منها إن أمكن (عوّض في التطابقات).</li>
+</ol>
+</div></section><section class="box steps"><div class="lab">خطوات الفهم <b>في أسئلة البرهان (Prove / Show that)</b></div><div class="in"><ol>
+<li><strong>المعطى:</strong> اكتبه بالرموز.</li>
+<li><strong>المطلوب:</strong> اكتبه بالرموز.</li>
+<li><strong>الأداة:</strong> ما التعريف أو المبرهنة التي تربط المعطى بالمطلوب؟ (مثلاً: "gcd يقسم أي تركيب خطي"، "ويلسون"، "<span class="m" dir="ltr">\(\sigma\)</span> ضربية").</li>
+<li><strong>الشروط:</strong> بيّن لماذا تنطبق (مثلاً <span class="m" dir="ltr">\(\gcd(2^{k-1},2^k-1)=1\)</span>).</li>
+<li><strong>الخطوات:</strong> ابدأ من المعطى، وكل خطوة في سطر مع سببها.</li>
+<li><strong>الخاتمة:</strong> جملة تعيد المطلوب، مثل: "Hence, <span class="m" dir="ltr">\(n\)</span> is a perfect number. <span class="m" dir="ltr">\(\blacksquare\)</span>"</li>
+<li><strong>في "Prove or disprove":</strong> جرّب أمثلة صغيرة أولاً. مثال مضاد واحد يكفي للنفي.</li>
+</ol>
+</div></section><section class="box warn"><div class="lab">أخطاء شائعة <b>شروط المبرهنات (أكثر سبب لخسارة الدرجات)</b></div><div class="in"><ul>
+<li><strong><bdi dir="ltr">CRT:</bdi></strong> المقاييس أولية فيما بينها <strong>مثنى مثنى</strong>.</li>
+<li><strong>فيرما:</strong> المقياس أولي، و <span class="m" dir="ltr">\(p\nmid a\)</span> (للصيغة <span class="m" dir="ltr">\(a^{p-1}\equiv1\)</span>).</li>
+<li><strong>أويلر:</strong> <span class="m" dir="ltr">\(\gcd(a,m)=1\)</span>.</li>
+<li><strong>ويلسون:</strong> المقياس أولي.</li>
+<li><strong>الحذف في التطابق:</strong> <span class="m" dir="ltr">\(\gcd(a,m)=1\)</span>، وإلا يتغير المقياس إلى <span class="m" dir="ltr">\(\frac m{\gcd}\)</span>.</li>
+<li><strong>الضربية (<span class="m" dir="ltr">\(d\)</span>، <span class="m" dir="ltr">\(\sigma\)</span>، <span class="m" dir="ltr">\(\phi\)</span>):</strong> <span class="m" dir="ltr">\(\gcd(m,n)=1\)</span>.</li>
+<li><strong>رمز ليجندر:</strong> المقام عدد أولي <strong>فردي</strong>.</li>
+<li><strong>التبادل التربيعي:</strong> عددان أوليان فرديان <strong>مختلفان</strong>.</li>
+</ul>
+</div></section><h2 id="i8"><span class="n">8</span>مقدمة: نظرية الأعداد، بدايتها وتطورها وأهميتها اليوم</h2>
+<section class="box idea"><div class="lab">الفكرة ببساطة <b>ما نظرية الأعداد؟</b></div><div class="in"><ul>
+<li>نظرية الأعداد هي فرع الرياضيات الذي يدرس <strong>الأعداد الصحيحة</strong> <span class="m" dir="ltr">\(\dots,-2,-1,0,1,2,\dots\)</span> وخصائصها: القسمة والبواقي، والأعداد الأولية، والمعادلات التي حلولها أعداد صحيحة.</li>
+<li>أسئلتها سهلة الفهم وقد يكون حلها صعباً جداً. مثلاً: هل الأعداد الأولية لا تنتهي؟ متى يكون للمعادلة <span class="m" dir="ltr">\(ax+by=c\)</span> حل صحيح؟ ما باقي <span class="m" dir="ltr">\(7^{1000}\)</span> عند القسمة على 100؟</li>
+<li>سمّاها غاوس <strong>«ملكة الرياضيات»</strong>، لأنها من أقدم فروع الرياضيات وأجملها.</li>
+</ul>
+</div></section><figure class="fig"><svg font-family="'IBM Plex Sans Arabic','IBM Plex Sans',Tahoma,sans-serif" role="img" viewbox="0 0 760 828" width="760" xmlns="http://www.w3.org/2000/svg"><rect fill="#fdefd6" height="218.0" opacity=".55" rx="10" stroke="none" stroke-width="0" width="740.0" x="10.0" y="50.0"></rect><rect fill="#d5f0ec" height="218.0" opacity=".55" rx="10" stroke="none" stroke-width="0" width="740.0" x="10.0" y="270.0"></rect><rect fill="#e3ecff" height="174.0" opacity=".55" rx="10" stroke="none" stroke-width="0" width="740.0" x="10.0" y="490.0"></rect><rect fill="#fde2e8" height="130.0" opacity=".55" rx="10" stroke="none" stroke-width="0" width="740.0" x="10.0" y="666.0"></rect><line stroke="#c9ced6" stroke-width="3" x1="640.0" x2="640.0" y1="46.0" y2="818.0"></line><rect fill="#fdefd6" height="18.0" rx="4" stroke="#b45309" stroke-width="1.6" width="18.0" x="727.0" y="12.0"></rect><text direction="rtl" fill="#1b1f24" font-size="14" font-weight="400" text-anchor="start" x="719.0" y="26.0">الحضارات القديمة</text><rect fill="#d5f0ec" height="18.0" rx="4" stroke="#0f766e" stroke-width="1.6" width="18.0" x="547.0" y="12.0"></rect><text direction="rtl" fill="#1b1f24" font-size="14" font-weight="400" text-anchor="start" x="539.0" y="26.0">آسيا والحضارة الإسلامية</text><rect fill="#e3ecff" height="18.0" rx="4" stroke="#1d4ed8" stroke-width="1.6" width="18.0" x="327.0" y="12.0"></rect><text direction="rtl" fill="#1b1f24" font-size="14" font-weight="400" text-anchor="start" x="319.0" y="26.0">أوروبا: النظرية الحديثة</text><rect fill="#fde2e8" height="18.0" rx="4" stroke="#be123c" stroke-width="1.6" width="18.0" x="132.0" y="12.0"></rect><text direction="rtl" fill="#1b1f24" font-size="14" font-weight="400" text-anchor="start" x="124.0" y="26.0">عصر الحاسوب</text><circle cx="640.0" cy="70.0" fill="#b45309" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#b45309" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="76.0">1800 ق.م</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="76.0">لوح بلمبتون 322 في بابل: جدول لثلاثيات فيثاغورس</text><circle cx="640.0" cy="114.0" fill="#b45309" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#b45309" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="120.0">500 ق.م</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="120.0">الفيثاغوريون: الأعداد التامة والأعداد المتحابة</text><circle cx="640.0" cy="158.0" fill="#b45309" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#b45309" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="164.0">300 ق.م</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="164.0">إقليدس، «الأصول»: خوارزمية القاسم المشترك ولانهائية الأعداد الأولية</text><circle cx="640.0" cy="202.0" fill="#b45309" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#b45309" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="208.0">240 ق.م</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="208.0">إراتوستينس: الغربال لاستخراج الأعداد الأولية</text><circle cx="640.0" cy="246.0" fill="#b45309" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#b45309" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="252.0">250 م</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="252.0">ديوفانتوس، «الأرثماطيقا»: معادلات حلولها أعداد</text><circle cx="640.0" cy="290.0" fill="#0f766e" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#0f766e" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="296.0">القرن 4 م</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="296.0">الصين، كتاب سون تزو: مسألة البواقي (أصل المبرهنة الصينية)</text><circle cx="640.0" cy="334.0" fill="#0f766e" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#0f766e" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="340.0">628</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="340.0">الهند، براهماغوبتا: حلول المعادلات بالأعداد الصحيحة</text><circle cx="640.0" cy="378.0" fill="#0f766e" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#0f766e" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="384.0">القرن 9</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="384.0">ثابت بن قرة: قاعدة لتوليد الأعداد المتحابة</text><circle cx="640.0" cy="422.0" fill="#0f766e" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#0f766e" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="428.0">1000</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="428.0">ابن الهيثم: خاصية ويلسون ومسائل البواقي</text><circle cx="640.0" cy="466.0" fill="#0f766e" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#0f766e" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="472.0">1300</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="472.0">كمال الدين الفارسي: الزوج المتحاب 17296 و 18416</text><circle cx="640.0" cy="510.0" fill="#1d4ed8" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#1d4ed8" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="516.0">1640</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="516.0">فيرما: مبرهنة فيرما الصغرى، ومسألته الأخيرة الشهيرة</text><circle cx="640.0" cy="554.0" fill="#1d4ed8" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#1d4ed8" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="560.0">1736</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="560.0">أويلر: أول برهان لمبرهنة فيرما الصغرى، ثم الدالة φ</text><circle cx="640.0" cy="598.0" fill="#1d4ed8" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#1d4ed8" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="604.0">1801</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="604.0">غاوس، «بحوث حسابية»: رمز التطابق ≡ وقانون التبادل التربيعي</text><circle cx="640.0" cy="642.0" fill="#1d4ed8" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#1d4ed8" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="648.0">1896</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="648.0">مبرهنة الأعداد الأولية: كم عدداً أولياً حتى n تقريباً</text><circle cx="640.0" cy="686.0" fill="#be123c" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#be123c" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="692.0">1977</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="692.0">نظام RSA: الأعداد الأولية تحمي الاتصالات والإنترنت</text><circle cx="640.0" cy="730.0" fill="#be123c" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#be123c" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="736.0">1994</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="736.0">وايلز يبرهن مبرهنة فيرما الأخيرة بعد أكثر من 350 سنة</text><circle cx="640.0" cy="774.0" fill="#be123c" r="8" stroke="#fff" stroke-width="2.5"></circle><text direction="rtl" fill="#be123c" font-size="15" font-weight="700" text-anchor="end" x="658.0" y="780.0">2024</text><text direction="rtl" fill="#1b1f24" font-size="15" font-weight="400" text-anchor="start" x="622.0" y="780.0">أكبر عدد أولي معروف بأكثر من 41 مليون رقم، ومعايير تشفير ما بعد الحاسوب الكمي</text></svg><figcaption><strong>شكل 0.1.</strong> محطات من تاريخ نظرية الأعداد: من جداول بابل الطينية قبل نحو 3800 سنة، إلى الحضارة الإسلامية، ثم أوروبا الحديثة، وحتى عصر الحاسوب الذي جعلها أساس أمن المعلومات.</figcaption></figure>
+<section class="box idea"><div class="lab">الفكرة ببساطة <b>كيف بدأت؟</b></div><div class="in"><ul>
+<li>بدأت من <strong>العدّ والحساب العملي</strong>: التجارة والتقويم وتقسيم الأراضي. ثم انتقل الناس من «كم؟» إلى «لماذا؟»: لماذا تعمل هذه الأعداد ولا تعمل غيرها؟</li>
+<li><strong>بابل (نحو 1800 ق.م):</strong> لوح طيني يُعرف اليوم باسم <strong>بلمبتون 322</strong> يسجّل أعداداً صحيحة كبيرة تصنع مثلثات قائمة، أي ثلاثيات من نوع <span class="m" dir="ltr">\(a^2+b^2=c^2\)</span>، قبل فيثاغورس بأكثر من ألف سنة.</li>
+<li><strong>اليونان:</strong> درس الفيثاغوريون (نحو 500 ق.م) <strong>الأعداد التامة</strong> مثل 6 و 28، و<strong>الأعداد المتحابة</strong> مثل 220 و 284. ثم جمع <strong>إقليدس</strong> (نحو 300 ق.م) في كتابه <strong>«الأصول»</strong> أول نظرية منظمة: خوارزمية القاسم المشترك الأكبر، وبرهان أن الأعداد الأولية لا تنتهي، وصيغة الأعداد التامة الزوجية. وكلها في الوحدتين الأولى والرابعة من هذا الكتاب.</li>
+<li><strong>إراتوستينس</strong> (القرن الثالث ق.م) وضع <strong>الغربال</strong> لاستخراج الأعداد الأولية، و<strong>ديوفانتوس</strong> (نحو 250 م) درس المعادلات التي نبحث لها عن حلول عددية، ولذلك نسميها اليوم <strong>المعادلات الديوفانتية</strong>.</li>
+</ul>
+</div></section><figure class="fig"><svg font-family="'IBM Plex Sans Arabic','IBM Plex Sans',Tahoma,sans-serif" role="img" viewbox="0 0 760 380" width="760" xmlns="http://www.w3.org/2000/svg"><rect fill="#e3ecff" height="26.0" rx="0" stroke="#1d4ed8" stroke-width="1" width="26.0" x="160.0" y="200.0"></rect><rect fill="#e3ecff" height="26.0" rx="0" stroke="#1d4ed8" stroke-width="1" width="26.0" x="160.0" y="226.0"></rect><rect fill="#e3ecff" height="26.0" rx="0" stroke="#1d4ed8" stroke-width="1" width="26.0" x="160.0" y="252.0"></rect><rect fill="#e3ecff" height="26.0" rx="0" stroke="#1d4ed8" stroke-width="1" width="26.0" x="160.0" y="278.0"></rect><rect fill="#e3ecff" height="26.0" rx="0" stroke="#1d4ed8" stroke-width="1" width="26.0" x="186.0" y="200.0"></rect><rect fill="#e3ecff" height="26.0" rx="0" stroke="#1d4ed8" stroke-width="1" width="26.0" x="186.0" y="226.0"></rect><rect fill="#e3ecff" height="26.0" rx="0" stroke="#1d4ed8" stroke-width="1" width="26.0" x="186.0" y="252.0"></rect><rect fill="#e3ecff" height="26.0" rx="0" stroke="#1d4ed8" stroke-width="1" width="26.0" x="186.0" y="278.0"></rect><rect fill="#e3ecff" height="26.0" rx="0" stroke="#1d4ed8" stroke-width="1" width="26.0" x="212.0" y="200.0"></rect><rect fill="#e3ecff" height="26.0" rx="0" stroke="#1d4ed8" stroke-width="1" width="26.0" x="212.0" y="226.0"></rect><rect fill="#e3ecff" height="26.0" rx="0" stroke="#1d4ed8" stroke-width="1" width="26.0" x="212.0" y="252.0"></rect><rect fill="#e3ecff" height="26.0" rx="0" stroke="#1d4ed8" stroke-width="1" width="26.0" x="212.0" y="278.0"></rect><rect fill="#e3ecff" height="26.0" rx="0" stroke="#1d4ed8" stroke-width="1" width="26.0" x="238.0" y="200.0"></rect><rect fill="#e3ecff" height="26.0" rx="0" stroke="#1d4ed8" stroke-width="1" width="26.0" x="238.0" y="226.0"></rect><rect fill="#e3ecff" height="26.0" rx="0" stroke="#1d4ed8" stroke-width="1" width="26.0" x="238.0" y="252.0"></rect><rect fill="#e3ecff" height="26.0" rx="0" stroke="#1d4ed8" stroke-width="1" width="26.0" x="238.0" y="278.0"></rect><rect fill="#fdefd6" height="26.0" rx="0" stroke="#b45309" stroke-width="1" width="26.0" x="134.0" y="174.0"></rect><rect fill="#fdefd6" height="26.0" rx="0" stroke="#b45309" stroke-width="1" width="26.0" x="134.0" y="148.0"></rect><rect fill="#fdefd6" height="26.0" rx="0" stroke="#b45309" stroke-width="1" width="26.0" x="134.0" y="122.0"></rect><rect fill="#fdefd6" height="26.0" rx="0" stroke="#b45309" stroke-width="1" width="26.0" x="108.0" y="174.0"></rect><rect fill="#fdefd6" height="26.0" rx="0" stroke="#b45309" stroke-width="1" width="26.0" x="108.0" y="148.0"></rect><rect fill="#fdefd6" height="26.0" rx="0" stroke="#b45309" stroke-width="1" width="26.0" x="108.0" y="122.0"></rect><rect fill="#fdefd6" height="26.0" rx="0" stroke="#b45309" stroke-width="1" width="26.0" x="82.0" y="174.0"></rect><rect fill="#fdefd6" height="26.0" rx="0" stroke="#b45309" stroke-width="1" width="26.0" x="82.0" y="148.0"></rect><rect fill="#fdefd6" height="26.0" rx="0" stroke="#b45309" stroke-width="1" width="26.0" x="82.0" y="122.0"></rect><polygon fill="#fff" points="160,200 264,200 160,122" stroke="#1b1f24" stroke-width="2.5"></polygon><rect fill="none" height="12.0" rx="0" stroke="#1b1f24" stroke-width="1.4" width="12.0" x="160.0" y="188.0"></rect><text direction="ltr" fill="#1d4ed8" font-family="'KaTeX_Main','Times New Roman',serif" font-size="22" font-weight="700" text-anchor="middle" x="212.0" y="259.0">16</text><text direction="ltr" fill="#b45309" font-family="'KaTeX_Main','Times New Roman',serif" font-size="22" font-weight="700" text-anchor="middle" x="121.0" y="168.0">9</text><text direction="ltr" fill="#0f766e" font-family="'KaTeX_Main','Times New Roman',serif" font-size="20" font-weight="700" text-anchor="middle" x="230.0" y="151.0">5</text><text direction="ltr" fill="#0f766e" font-family="'KaTeX_Main','Times New Roman',serif" font-size="21" font-weight="700" text-anchor="middle" x="200.0" y="50.0">3<tspan baseline-shift="super" font-size="68%">2</tspan> + 4<tspan baseline-shift="super" font-size="68%">2</tspan> = 5<tspan baseline-shift="super" font-size="68%">2</tspan></text><text direction="ltr" fill="#5b6470" font-family="'KaTeX_Main','Times New Roman',serif" font-size="17" font-weight="400" text-anchor="middle" x="200.0" y="78.0">9 + 16 = 25</text><rect fill="#e8d3ad" height="260.0" rx="26" stroke="#a8865a" stroke-width="2" width="350.0" x="380.0" y="40.0"></rect><rect fill="none" height="236.0" rx="18" stroke="#bf9d6c" stroke-dasharray="2 5" stroke-width="1" width="326.0" x="392.0" y="52.0"></rect><text direction="rtl" fill="#6b4f2a" font-size="15" font-weight="700" text-anchor="middle" x="490.0" y="86.0">الضلع القصير</text><text direction="rtl" fill="#6b4f2a" font-size="15" font-weight="700" text-anchor="middle" x="630.0" y="86.0">الوتر</text><line stroke="#c9a877" stroke-width="1" x1="410.0" x2="700.0" y1="146.0" y2="146.0"></line><text direction="ltr" fill="#5a3d1a" font-family="'KaTeX_Main','Times New Roman',serif" font-size="20" font-weight="700" text-anchor="middle" x="490.0" y="136.0">119</text><text direction="ltr" fill="#5a3d1a" font-family="'KaTeX_Main','Times New Roman',serif" font-size="20" font-weight="700" text-anchor="middle" x="630.0" y="136.0">169</text><line stroke="#c9a877" stroke-width="1" x1="410.0" x2="700.0" y1="186.0" y2="186.0"></line><text direction="ltr" fill="#5a3d1a" font-family="'KaTeX_Main','Times New Roman',serif" font-size="20" font-weight="700" text-anchor="middle" x="490.0" y="176.0">3367</text><text direction="ltr" fill="#5a3d1a" font-family="'KaTeX_Main','Times New Roman',serif" font-size="20" font-weight="700" text-anchor="middle" x="630.0" y="176.0">4825</text><line stroke="#c9a877" stroke-width="1" x1="410.0" x2="700.0" y1="226.0" y2="226.0"></line><text direction="ltr" fill="#5a3d1a" font-family="'KaTeX_Main','Times New Roman',serif" font-size="20" font-weight="700" text-anchor="middle" x="490.0" y="216.0">4601</text><text direction="ltr" fill="#5a3d1a" font-family="'KaTeX_Main','Times New Roman',serif" font-size="20" font-weight="700" text-anchor="middle" x="630.0" y="216.0">6649</text><line stroke="#c9a877" stroke-width="1" x1="410.0" x2="700.0" y1="266.0" y2="266.0"></line><text direction="ltr" fill="#5a3d1a" font-family="'KaTeX_Main','Times New Roman',serif" font-size="20" font-weight="700" text-anchor="middle" x="490.0" y="256.0">12709</text><text direction="ltr" fill="#5a3d1a" font-family="'KaTeX_Main','Times New Roman',serif" font-size="20" font-weight="700" text-anchor="middle" x="630.0" y="256.0">18541</text><text direction="ltr" fill="#0f766e" font-family="'KaTeX_Main','Times New Roman',serif" font-size="19" font-weight="700" text-anchor="middle" x="555.0" y="334.0">119<tspan baseline-shift="super" font-size="68%">2</tspan> + 120<tspan baseline-shift="super" font-size="68%">2</tspan> = 169<tspan baseline-shift="super" font-size="68%">2</tspan></text><text direction="rtl" fill="#5b6470" font-size="15" font-weight="600" text-anchor="middle" x="200.0" y="340.0">المثلث القائم الذي أضلاعه 3 و 4 و 5</text></svg><figcaption><strong>شكل 0.2.</strong> البداية: البحث عن أعداد صحيحة تصنع مثلثاً قائماً. على يسار الصورة المثلث 3، 4، 5، وعلى يمينها صفوف تشبه ما في لوح بلمبتون 322 البابلي (نحو 1800 ق.م)، الذي يسجّل ثلاثيات كبيرة مثل <span class="m" dir="ltr">\(119^2+120^2=169^2\)</span>، قبل فيثاغورس بأكثر من ألف سنة.</figcaption></figure>
+<figure class="fig"><svg font-family="'IBM Plex Sans Arabic','IBM Plex Sans',Tahoma,sans-serif" role="img" viewbox="0 0 760 330" width="760" xmlns="http://www.w3.org/2000/svg"><text direction="rtl" fill="#1b1f24" font-size="16" font-weight="700" text-anchor="middle" x="380.0" y="26.0">افترض أن هذه كل الأعداد الأولية:</text><circle cx="260.0" cy="66.0" fill="#fff" r="24" stroke="#1d4ed8" stroke-width="2"></circle><text direction="ltr" fill="#1d4ed8" font-family="'KaTeX_Main','Times New Roman',serif" font-size="21" font-weight="700" text-anchor="middle" x="260.0" y="73.6">2</text><circle cx="340.0" cy="66.0" fill="#fff" r="24" stroke="#1d4ed8" stroke-width="2"></circle><text direction="ltr" fill="#1d4ed8" font-family="'KaTeX_Main','Times New Roman',serif" font-size="21" font-weight="700" text-anchor="middle" x="340.0" y="73.6">3</text><circle cx="420.0" cy="66.0" fill="#fff" r="24" stroke="#1d4ed8" stroke-width="2"></circle><text direction="ltr" fill="#1d4ed8" font-family="'KaTeX_Main','Times New Roman',serif" font-size="21" font-weight="700" text-anchor="middle" x="420.0" y="73.6">5</text><circle cx="500.0" cy="66.0" fill="#fff" r="24" stroke="#1d4ed8" stroke-width="2"></circle><text direction="ltr" fill="#1d4ed8" font-family="'KaTeX_Main','Times New Roman',serif" font-size="21" font-weight="700" text-anchor="middle" x="500.0" y="73.6">7</text><path d="M380.0 94.0 L380.0 126.0" fill="none" stroke="#5b6470" stroke-width="2"></path><path d="M380.0 126.0 L375.5 117.0 L384.5 117.0 Z" fill="#5b6470"></path><rect fill="#fdefd6" height="50.0" rx="12" stroke="#b45309" stroke-width="2" width="340.0" x="210.0" y="130.0"></rect><text direction="ltr" fill="#b45309" font-family="'KaTeX_Main','Times New Roman',serif" font-size="21" font-weight="700" text-anchor="middle" x="380.0" y="163.0">N = 2 · 3 · 5 · 7 + 1 = 211</text><text direction="ltr" fill="#1b1f24" font-family="'KaTeX_Main','Times New Roman',serif" font-size="16" font-weight="400" text-anchor="middle" x="110.0" y="222.0">211 = 105·2 + 1</text><text direction="ltr" fill="#1b1f24" font-family="'KaTeX_Main','Times New Roman',serif" font-size="16" font-weight="400" text-anchor="middle" x="290.0" y="222.0">211 = 70·3 + 1</text><text direction="ltr" fill="#1b1f24" font-family="'KaTeX_Main','Times New Roman',serif" font-size="16" font-weight="400" text-anchor="middle" x="470.0" y="222.0">211 = 42·5 + 1</text><text direction="ltr" fill="#1b1f24" font-family="'KaTeX_Main','Times New Roman',serif" font-size="16" font-weight="400" text-anchor="middle" x="650.0" y="222.0">211 = 30·7 + 1</text><text direction="rtl" fill="#b91c1c" font-size="15" font-weight="700" text-anchor="middle" x="380.0" y="252.0">الباقي 1 عند القسمة على كل عدد في القائمة</text><path d="M380.0 262.0 L380.0 280.0" fill="none" stroke="#5b6470" stroke-width="2"></path><path d="M380.0 280.0 L375.5 271.0 L384.5 271.0 Z" fill="#5b6470"></path><rect fill="#0f766e" height="40.0" rx="12" stroke="#0f766e" stroke-width="2" width="500.0" x="130.0" y="284.0"></rect><text direction="rtl" fill="#fff" font-size="16" font-weight="700" text-anchor="middle" x="380.0" y="310.0">إذن لـ N عامل أولي ليس في القائمة: لا توجد قائمة كاملة</text></svg><figcaption><strong>شكل 0.3.</strong> برهان إقليدس (نحو 300 ق.م) على أن الأعداد الأولية لا تنتهي: نضرب أي قائمة منها ونضيف 1. الناتج لا يقبل القسمة على أي عدد في القائمة. قد يكون الناتج أولياً (211)، أو يتحلل إلى أعداد أولية جديدة: <span class="m" dir="ltr">\(2\cdot3\cdot5\cdot7\cdot11\cdot13+1=30031=59\cdot509\)</span>.</figcaption></figure>
+<section class="box idea"><div class="lab">الفكرة ببساطة <b>من آسيا إلى الحضارة الإسلامية</b></div><div class="in"><ul>
+<li><strong>الصين:</strong> في كتاب <strong>سون تزو</strong> (نحو القرن الرابع الميلادي) مسألة: «عدد باقيه 2 على 3، و 3 على 5، و 2 على 7، فما هو؟». هذه بداية <strong>مبرهنة الباقي الصينية</strong> (الوحدة الثانية).</li>
+<li><strong>الهند:</strong> <strong>براهماغوبتا</strong> (628 م) طوّر طرقاً لحل معادلات بأعداد صحيحة، منها معادلات من الدرجة الثانية.</li>
+<li><strong>في الحضارة الإسلامية:</strong> وجد <strong>ثابت بن قرة</strong> (القرن التاسع) قاعدة تولّد أزواجاً من الأعداد المتحابة.</li>
+<li><strong>ابن الهيثم</strong> (نحو 1000 م) لاحظ أن <span class="m" dir="ltr">\((p-1)!+1\)</span> يقبل القسمة على <span class="m" dir="ltr">\(p\)</span> عندما يكون <span class="m" dir="ltr">\(p\)</span> أولياً، وهي الخاصية المعروفة اليوم بمبرهنة ويلسون (الوحدة الثالثة). وحلّ مسائل بواقٍ من نوع المبرهنة الصينية.</li>
+<li><strong>كمال الدين الفارسي</strong> (نحو 1300 م) وجد الزوج المتحاب 17296 و 18416، واستخدم تحليل الأعداد إلى عوامل أولية لحساب مجموع القواسم.</li>
+<li>وصلت هذه المعارف، مع الأرقام الهندية العربية، إلى أوروبا عبر كتب مثل كتاب <strong>فيبوناتشي</strong> (1202).</li>
+</ul>
+</div></section><section class="box idea"><div class="lab">الفكرة ببساطة <b>العصر الحديث: من فيرما إلى غاوس</b></div><div class="in"><ul>
+<li><strong>فيرما</strong> (القرن السابع عشر) أعاد الحياة لنظرية الأعداد. ذكر سنة 1640 المبرهنة التي تحمل اسمه <span class="m" dir="ltr">\(a^{p-1}\equiv1\pmod p\)</span> (الوحدة الثالثة)، وكتب في هامش كتاب أن المعادلة <span class="m" dir="ltr">\(x^n+y^n=z^n\)</span> ليس لها حل صحيح موجب عندما <span class="m" dir="ltr">\(n&gt;2\)</span>، دون برهان.</li>
+<li><strong>أويلر</strong> (القرن الثامن عشر) قدّم أول برهان لمبرهنة فيرما الصغرى (1736)، ثم عمّمها بالدالة <span class="m" dir="ltr">\(\phi\)</span> (الوحدة الرابعة)، وبيّن أن <span class="m" dir="ltr">\(2^{32}+1=641\times6700417\)</span> ليس أولياً، خلافاً لتخمين فيرما.</li>
+<li><strong>ويلسون ولاغرانج</strong> (سبعينيات القرن الثامن عشر): نُشرت خاصية <span class="m" dir="ltr">\((p-1)!\equiv-1\)</span> وبرهنها لاغرانج. و<strong>ليجندر</strong> (1798) قدّم الرمز <span class="m" dir="ltr">\((a|p)\)</span> (الوحدة الخامسة).</li>
+<li><strong>غاوس</strong> (1801) نشر كتاب <strong>«بحوث حسابية»</strong> وهو في الرابعة والعشرين. فيه رمز التطابق <span class="m" dir="ltr">\(\equiv\)</span> الذي نستخدمه في كل صفحة من هذا الكتاب، وأول برهان كامل لـ <strong>قانون التبادل التربيعي</strong> الذي سمّاه «المبرهنة الذهبية».</li>
+<li><strong>القرن التاسع عشر:</strong> دخلت أدوات التحليل الرياضي. برهن <strong>ديريكليه</strong> (1837) أن المتتاليات الحسابية مثل <span class="m" dir="ltr">\(4k+1\)</span> فيها عدد لا نهائي من الأعداد الأولية، وربط <strong>ريمان</strong> (1859) توزيع الأعداد الأولية بدالة تحمل اسمه، ثم بُرهنت <strong>مبرهنة الأعداد الأولية</strong> (1896): عدد الأعداد الأولية حتى <span class="m" dir="ltr">\(n\)</span> يقارب <span class="m" dir="ltr">\(\frac{n}{\ln n}\)</span>.</li>
+</ul>
+</div></section><figure class="fig"><svg font-family="'IBM Plex Sans Arabic','IBM Plex Sans',Tahoma,sans-serif" role="img" viewbox="0 0 760 560" width="760" xmlns="http://www.w3.org/2000/svg"><rect fill="#f4f5f7" height="512.0" rx="10" stroke="#c9ced6" stroke-width="1" width="512.0" x="124.0" y="14.0"></rect><polyline fill="none" opacity=".7" points="380.0,270.0 400.0,270.0 400.0,250.0 380.0,250.0 360.0,250.0 360.0,270.0 360.0,290.0 380.0,290.0 400.0,290.0 420.0,290.0 420.0,270.0 420.0,250.0 420.0,230.0 400.0,230.0 380.0,230.0 360.0,230.0 340.0,230.0 340.0,250.0 340.0,270.0 340.0,290.0 340.0,310.0 360.0,310.0 380.0,310.0 400.0,310.0 420.0,310.0" stroke="#b45309" stroke-width="1.6"></polyline><circle cx="380.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="270.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="250.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="250.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="290.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="270.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="230.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="230.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="270.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="310.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="250.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="210.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="210.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="290.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="330.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="330.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="270.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="190.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="190.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="230.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="310.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="350.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="350.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="330.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="210.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="170.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="170.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="210.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="290.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="330.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="370.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="270.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="190.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="150.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="150.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="230.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="270.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="390.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="390.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="390.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="330.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="210.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="170.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="130.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="130.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="130.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="170.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="410.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="410.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="390.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="350.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="270.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="150.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="110.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="110.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="110.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="230.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="350.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="390.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="430.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="430.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="430.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="370.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="90.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="90.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="90.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="90.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="210.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="330.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="450.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="450.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="450.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="450.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="350.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="230.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="110.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="70.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="70.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="70.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="70.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="230.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="430.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="470.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="470.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="470.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="470.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="450.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="330.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="170.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="90.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="50.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="50.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="50.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="90.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="170.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="330.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="410.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="490.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="490.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="490.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="470.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="350.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="270.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="230.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="150.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="30.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="30.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="30.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="30.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="30.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="30.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="50.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="70.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="90.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="110.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="130.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="150.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="170.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="190.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="210.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="230.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="250.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="270.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="290.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="310.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="330.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="350.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="370.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="390.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="410.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="430.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="450.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="470.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="490.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="140.0" cy="510.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="160.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="180.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="200.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="220.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="240.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="260.0" cy="510.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="280.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="300.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="320.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="340.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="360.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="510.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="400.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="420.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="440.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="460.0" cy="510.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="480.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="500.0" cy="510.0" fill="#0f766e" r="6.5" stroke="none" stroke-width="0"></circle><circle cx="520.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="540.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="560.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="580.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="600.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="620.0" cy="510.0" fill="#b8bec7" r="1.6" stroke="none" stroke-width="0"></circle><circle cx="380.0" cy="270.0" fill="#b45309" r="7" stroke="#fff" stroke-width="2"></circle><text direction="rtl" fill="#5b6470" font-size="14" font-weight="400" text-anchor="middle" x="380.0" y="542.0">نكتب الأعداد 1، 2، 3، … في حلزون يبدأ من المركز، ونلوّن الأعداد الأولية</text></svg><figcaption><strong>شكل 0.4.</strong> حلزون أولام للأعداد من 1 إلى 625: الأعداد الأولية (النقاط الخضراء) تبدو موزعة بلا قاعدة، لكنها تتجمع على خطوط مائلة واضحة. هذا المزيج بين الفوضى والنظام هو ما يجعل الأعداد الأولية لغزاً حتى اليوم.</figcaption></figure>
+<section class="box idea"><div class="lab">الفكرة ببساطة <b>القرن العشرون: من «رياضيات بلا فائدة» إلى حماية العالم الرقمي</b></div><div class="in"><ul>
+<li>كتب الرياضي الإنجليزي <strong>هاردي</strong> سنة 1940 أن نظرية الأعداد بعيدة عن أي استخدام عملي، واعتبر ذلك من جمالها.</li>
+<li>بعد أقل من أربعين سنة انقلبت الصورة. في <strong>1976</strong> قدّم ديفي وهيلمان طريقة لتبادل مفتاح سري عبر قناة مكشوفة، تقوم على القوى بمقياس عدد أولي (الجذور الأولية، الوحدة الخامسة). وفي <strong>1977</strong> ظهر نظام <strong><bdi dir="ltr">RSA</bdi></strong> القائم على مبرهنة أويلر وصعوبة تحليل عدد كبير إلى عوامله الأولية.</li>
+<li>في <strong>1994</strong> أكمل <strong>أندرو وايلز</strong> برهان مبرهنة فيرما الأخيرة، بعد أكثر من 350 سنة من كتابتها.</li>
+<li>في السنة نفسها بيّن <strong>شور</strong> أن الحاسوب الكمي، إذا بُني بحجم كافٍ، يستطيع تحليل الأعداد الكبيرة بسرعة، فيكسر RSA. لذلك نشرت الهيئة الأمريكية للمعايير (NIST) في <strong>أغسطس 2024</strong> أول معايير <strong>للتشفير المقاوم للحاسوب الكمي</strong>.</li>
+<li>في <strong>أكتوبر 2024</strong> اكتُشف أكبر عدد أولي معروف حتى اليوم: <span class="m" dir="ltr">\(2^{136279841}-1\)</span>، وعدد أرقامه 41,024,320 رقماً. وهو من أعداد ميرسين <span class="m" dir="ltr">\(2^k-1\)</span> التي تدرسها في الوحدة الرابعة.</li>
+</ul>
+</div></section><figure class="fig"><svg font-family="'IBM Plex Sans Arabic','IBM Plex Sans',Tahoma,sans-serif" role="img" viewbox="0 0 760 450" width="760" xmlns="http://www.w3.org/2000/svg"><rect fill="#d5f0ec" height="168.0" rx="14" stroke="#0f766e" stroke-width="2" width="720.0" x="20.0" y="20.0"></rect><text direction="rtl" fill="#0f766e" font-size="16" font-weight="700" text-anchor="middle" x="380.0" y="48.0">المستقبِل يصنع مفتاحين</text><text direction="ltr" fill="#1b1f24" font-family="'KaTeX_Main','Times New Roman',serif" font-size="17" font-weight="400" text-anchor="middle" x="380.0" y="82.0">p = 61 ,  q = 53  ⇒  n = p·q = 3233</text><text direction="ltr" fill="#1b1f24" font-family="'KaTeX_Main','Times New Roman',serif" font-size="17" font-weight="400" text-anchor="middle" x="380.0" y="112.0">φ(n) = 60 · 52 = 3120</text><text direction="ltr" fill="#1b1f24" font-family="'KaTeX_Main','Times New Roman',serif" font-size="17" font-weight="400" text-anchor="middle" x="380.0" y="142.0">e = 17 ,  d = 2753   (17 · 2753 ≡ 1 mod 3120)</text><text direction="rtl" fill="#0f766e" font-size="13" font-weight="600" text-anchor="middle" x="380.0" y="174.0">المفتاح العام (n, e) يُنشر للجميع، والمفتاح d سري</text><rect fill="#e3ecff" height="170.0" rx="14" stroke="#1d4ed8" stroke-width="2" width="340.0" x="400.0" y="218.0"></rect><text direction="rtl" fill="#1d4ed8" font-size="16" font-weight="700" text-anchor="middle" x="570.0" y="246.0">المرسِل يشفّر</text><text direction="ltr" fill="#1b1f24" font-family="'KaTeX_Main','Times New Roman',serif" font-size="17" font-weight="400" text-anchor="middle" x="570.0" y="280.0">m = 65</text><text direction="ltr" fill="#1b1f24" font-family="'KaTeX_Main','Times New Roman',serif" font-size="17" font-weight="400" text-anchor="middle" x="570.0" y="310.0">c = 65<tspan baseline-shift="super" font-size="68%">17</tspan> mod 3233</text><text direction="ltr" fill="#1b1f24" font-family="'KaTeX_Main','Times New Roman',serif" font-size="17" font-weight="400" text-anchor="middle" x="570.0" y="340.0">c = 2790</text><text direction="rtl" fill="#1d4ed8" font-size="13" font-weight="600" text-anchor="middle" x="570.0" y="374.0">يكفي المفتاح العام</text><rect fill="#fdefd6" height="170.0" rx="14" stroke="#b45309" stroke-width="2" width="340.0" x="20.0" y="218.0"></rect><text direction="rtl" fill="#b45309" font-size="16" font-weight="700" text-anchor="middle" x="190.0" y="246.0">المستقبِل يفك التشفير</text><text direction="ltr" fill="#1b1f24" font-family="'KaTeX_Main','Times New Roman',serif" font-size="17" font-weight="400" text-anchor="middle" x="190.0" y="280.0">c = 2790</text><text direction="ltr" fill="#1b1f24" font-family="'KaTeX_Main','Times New Roman',serif" font-size="17" font-weight="400" text-anchor="middle" x="190.0" y="310.0">m = 2790<tspan baseline-shift="super" font-size="68%">2753</tspan> mod 3233</text><text direction="ltr" fill="#1b1f24" font-family="'KaTeX_Main','Times New Roman',serif" font-size="17" font-weight="400" text-anchor="middle" x="190.0" y="340.0">m = 65  ✓</text><text direction="rtl" fill="#b45309" font-size="13" font-weight="600" text-anchor="middle" x="190.0" y="374.0">لماذا تعود الرسالة؟ مبرهنة أويلر</text><path d="M398.0 303.0 L364.0 303.0" fill="none" stroke="#1b1f24" stroke-width="2.4"></path><path d="M364.0 303.0 L374.0 298.0 L374.0 308.0 Z" fill="#1b1f24"></path><text direction="rtl" fill="#5b6470" font-size="14" font-weight="400" text-anchor="middle" x="380.0" y="424.0">لكسر النظام يجب تحليل n إلى p و q: سهل هنا، ومستحيل عملياً عندما يكون n بمئات الأرقام</text></svg><figcaption><strong>شكل 0.5.</strong> فكرة نظام RSA بأعداد صغيرة. كل خطوة فيه من هذا الكتاب: الأعداد الأولية (الوحدة 1)، المعكوس بمقياس (الوحدة 2)، ودالة أويلر ومبرهنته (الوحدة 4). في الواقع يكون <span class="m" dir="ltr">\(n\)</span> بطول مئات الأرقام.</figcaption></figure>
+<section class="box idea"><div class="lab">الفكرة ببساطة <b>أهميتها واستخداماتها اليوم</b></div><div class="in"><ul>
+<li><strong>أمن الإنترنت:</strong> كل مرة تفتح فيها موقعاً يبدأ عنوانه بـ https، أو تدفع ببطاقة، أو تستخدم تطبيق بنك، يعمل في الخلفية تشفير يقوم على الأعداد الأولية والحساب بمقياس.</li>
+<li><strong>التوقيع الرقمي والعملات الرقمية:</strong> إثبات أن الرسالة أو التحويل صادر منك فعلاً يعتمد على الحساب بمقياس عدد أولي كبير.</li>
+<li><strong>أرقام التحقق:</strong> آخر رقم في رقم الكتاب الدولي (ISBN) المكوّن من 10 أرقام يُختار بحيث يقبل مجموع معيّن القسمة على 11، ورقم الحساب البنكي الدولي (IBAN) يُفحص بباقي القسمة على 97، وأرقام بطاقات الدفع بخوارزمية تعتمد على باقي القسمة على 10. هذه تطابقات من الوحدة الثانية.</li>
+<li><strong>تصحيح الأخطاء:</strong> رموز QR تبقى مقروءة حتى لو تلف جزء منها، لأنها تستخدم رموزاً مبنية على الحساب في الحقول المنتهية، وهو تعميم للحساب بمقياس عدد أولي.</li>
+<li><strong>الحاسوب:</strong> جداول التجزئة (hashing) ومولدات الأعداد العشوائية مثل <span class="m" dir="ltr">\(x_{n+1}=(ax_n+c)\bmod m\)</span>، وطول دورتها يُحسب بأدوات الوحدتين الثانية والخامسة.</li>
+<li><strong>مسائل ما زالت مفتوحة:</strong> هل كل عدد زوجي أكبر من 2 مجموع عددين أوليين (حدسية غولدباخ)؟ هل الأعداد الأولية التوأم مثل 11 و 13 لا تنتهي؟ هل يوجد عدد تام فردي؟ لم يجب عنها أحد حتى الآن.</li>
+</ul>
+</div></section><figure class="fig"><svg font-family="'IBM Plex Sans Arabic','IBM Plex Sans',Tahoma,sans-serif" role="img" viewbox="0 0 760 470" width="760" xmlns="http://www.w3.org/2000/svg"><line stroke="#1d4ed8" stroke-dasharray="5 4" stroke-width="1.8" x1="250.0" x2="310.0" y1="72.0" y2="235.0"></line><rect fill="#e3ecff" height="104.0" rx="14" stroke="#1d4ed8" stroke-width="2" width="230.0" x="20.0" y="20.0"></rect><text direction="rtl" fill="#1d4ed8" font-size="16" font-weight="700" text-anchor="middle" x="135.0" y="52.0">تشفير الإنترنت والبنوك</text><text direction="rtl" fill="#1b1f24" font-size="14" font-weight="400" text-anchor="middle" x="135.0" y="80.0">RSA وتبادل المفاتيح</text><text direction="rtl" fill="#1d4ed8" font-size="13" font-weight="600" text-anchor="middle" x="135.0" y="108.0">الوحدتان 4 و 5</text><line stroke="#6d28d9" stroke-dasharray="5 4" stroke-width="1.8" x1="250.0" x2="310.0" y1="235.0" y2="235.0"></line><rect fill="#ece4fd" height="104.0" rx="14" stroke="#6d28d9" stroke-width="2" width="230.0" x="20.0" y="183.0"></rect><text direction="rtl" fill="#6d28d9" font-size="16" font-weight="700" text-anchor="middle" x="135.0" y="215.0">التوقيع الرقمي</text><text direction="rtl" fill="#1b1f24" font-size="14" font-weight="400" text-anchor="middle" x="135.0" y="243.0">الحساب بمقياس عدد أولي كبير</text><text direction="rtl" fill="#6d28d9" font-size="13" font-weight="600" text-anchor="middle" x="135.0" y="271.0">الوحدتان 2 و 5</text><line stroke="#b45309" stroke-dasharray="5 4" stroke-width="1.8" x1="250.0" x2="310.0" y1="398.0" y2="235.0"></line><rect fill="#fdefd6" height="104.0" rx="14" stroke="#b45309" stroke-width="2" width="230.0" x="20.0" y="346.0"></rect><text direction="rtl" fill="#b45309" font-size="16" font-weight="700" text-anchor="middle" x="135.0" y="378.0">أرقام التحقق</text><text direction="rtl" fill="#1b1f24" font-size="14" font-weight="400" text-anchor="middle" x="135.0" y="406.0">ISBN و IBAN وبطاقات الدفع</text><text direction="rtl" fill="#b45309" font-size="13" font-weight="600" text-anchor="middle" x="135.0" y="434.0">الوحدة 2</text><line stroke="#b91c1c" stroke-dasharray="5 4" stroke-width="1.8" x1="510.0" x2="450.0" y1="72.0" y2="235.0"></line><rect fill="#fde4e4" height="104.0" rx="14" stroke="#b91c1c" stroke-width="2" width="230.0" x="510.0" y="20.0"></rect><text direction="rtl" fill="#b91c1c" font-size="16" font-weight="700" text-anchor="middle" x="625.0" y="52.0">تصحيح الأخطاء</text><text direction="rtl" fill="#1b1f24" font-size="14" font-weight="400" text-anchor="middle" x="625.0" y="80.0">رموز QR والأقراص والاتصالات</text><text direction="rtl" fill="#b91c1c" font-size="13" font-weight="600" text-anchor="middle" x="625.0" y="108.0">الوحدة 2</text><line stroke="#0f766e" stroke-dasharray="5 4" stroke-width="1.8" x1="510.0" x2="450.0" y1="235.0" y2="235.0"></line><rect fill="#d5f0ec" height="104.0" rx="14" stroke="#0f766e" stroke-width="2" width="230.0" x="510.0" y="183.0"></rect><text direction="rtl" fill="#0f766e" font-size="16" font-weight="700" text-anchor="middle" x="625.0" y="215.0">الحاسوب والبرمجة</text><text direction="rtl" fill="#1b1f24" font-size="14" font-weight="400" text-anchor="middle" x="625.0" y="243.0">التجزئة والأعداد العشوائية</text><text direction="rtl" fill="#0f766e" font-size="13" font-weight="600" text-anchor="middle" x="625.0" y="271.0">الوحدتان 2 و 5</text><line stroke="#be123c" stroke-dasharray="5 4" stroke-width="1.8" x1="510.0" x2="450.0" y1="398.0" y2="235.0"></line><rect fill="#fde2e8" height="104.0" rx="14" stroke="#be123c" stroke-width="2" width="230.0" x="510.0" y="346.0"></rect><text direction="rtl" fill="#be123c" font-size="16" font-weight="700" text-anchor="middle" x="625.0" y="378.0">تشفير المستقبل</text><text direction="rtl" fill="#1b1f24" font-size="14" font-weight="400" text-anchor="middle" x="625.0" y="406.0">مقاوم للحاسوب الكمي</text><text direction="rtl" fill="#be123c" font-size="13" font-weight="600" text-anchor="middle" x="625.0" y="434.0">يتجاوز هذا الكتاب</text><circle cx="380.0" cy="235.0" fill="#0f766e" r="84" stroke="#fff" stroke-width="4"></circle><text direction="rtl" fill="#fff" font-size="22" font-weight="700" text-anchor="middle" x="380.0" y="231.0">نظرية</text><text direction="rtl" fill="#fff" font-size="22" font-weight="700" text-anchor="middle" x="380.0" y="259.0">الأعداد</text></svg><figcaption><strong>شكل 0.6.</strong> أين تُستخدم نظرية الأعداد اليوم؟ تحت كل استخدام الفكرة الرياضية التي يقوم عليها، والوحدة التي تدرسها في هذا الكتاب.</figcaption></figure>
+<section class="box idea"><div class="lab">الفكرة ببساطة <b>لماذا تدرس هذا الكتاب؟</b></div><div class="in"><ul>
+<li>لأن نظرية الأعداد أفضل مكان لتتعلم <strong>كتابة البرهان</strong>: الأدوات قليلة وواضحة (القسمة والبواقي والأعداد الأولية)، والنتائج عميقة.</li>
+<li>ولأن ما تدرسه هنا ليس تاريخاً فقط: مبرهنة فيرما، ودالة أويلر، والجذور الأولية، هي نفسها الأدوات التي تحمي معلوماتك اليوم.</li>
+</ul>
+</div></section></main>
+<script>(function(){var r=document.documentElement,b=document.querySelector('.theme');
+function cur(){return r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+function lab(){b.textContent=cur()==='dark'?'☀ الوضع النهاري':'☾ الوضع الليلي'}
+b.onclick=function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('nt-theme',n)}catch(e){}lab()};
+lab();try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',lab)}catch(e){}})();</script>
+<script>(function(){
+var LV=[[90,'ممتاز','مستواك متقن. انتقل إلى الدرس التالي.'],[70,'جيد جداً','راجع الأسئلة التي أخطأت فيها فقط، ثم انتقل.'],[50,'مقبول','أعد قراءة الشرح والأمثلة، ثم أعد الاختبار.'],[0,'يحتاج مراجعة','أعد الدرس كاملاً، وحل «ثبّت المعلومة»، ثم أعد الاختبار.']];
+document.querySelectorAll('[data-quiz]').forEach(function(z){
+ var qs=z.querySelectorAll('.qq'),chk=z.querySelector('.qcheck'),rst=z.querySelector('.qreset'),res=z.querySelector('.qres');
+ chk.onclick=function(){var c=0;qs.forEach(function(q){var s=q.querySelector('input:checked'),a=q.dataset.a;q.classList.remove('ok','bad');
+  var good=s&&s.value===a;if(good)c++;q.classList.add(good?'ok':'bad');q.querySelector('.qe').hidden=false;
+  q.querySelectorAll('.qopt').forEach(function(l,j){l.classList.toggle('right',String(j)===a);l.classList.toggle('wrong',!!s&&s.value===String(j)&&!good)});});
+  var p=Math.round(100*c/qs.length),L=LV.find(function(x){return p>=x[0]});
+  res.hidden=false;res.className='qres lv'+LV.indexOf(L);res.innerHTML='<div class="qscore">'+c+' / '+qs.length+' <small>('+p+'%)</small></div><div class="qlv">المستوى: <b>'+L[1]+'</b></div><div>'+L[2]+'</div>';
+  chk.hidden=true;rst.hidden=false;res.scrollIntoView({block:'nearest',behavior:'smooth'});};
+ rst.onclick=function(){qs.forEach(function(q){q.classList.remove('ok','bad');q.querySelector('.qe').hidden=true;q.querySelectorAll('input').forEach(function(i){i.checked=false});q.querySelectorAll('.qopt').forEach(function(l){l.classList.remove('right','wrong')});});res.hidden=true;chk.hidden=false;rst.hidden=true;};
+});
+document.querySelectorAll('.mindw').forEach(function(w){var inp=w.querySelector('.msearch'),none=w.querySelector('.mnone');
+ var norm=function(s){return (s||'').toLowerCase().replace(/[ً-ْ]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي')};
+ inp.oninput=function(){var q=norm(inp.value.trim()),any=false;
+  w.querySelectorAll('.mind li').forEach(function(li){li.classList.remove('hit','dim')});
+  if(!q){none.hidden=true;return}
+  w.querySelectorAll('.mind li').forEach(function(li){var own=li.cloneNode(true);own.querySelectorAll('ul').forEach(function(u){u.remove()});
+   if(norm(own.textContent).indexOf(q)>-1){li.classList.add('hit');any=true}});
+  w.querySelectorAll('.mind li').forEach(function(li){if(!li.classList.contains('hit')&&!li.querySelector('.hit')&&!li.closest('.hit'))li.classList.add('dim')});
+  none.hidden=any;};});
+})();</script>
+</body></html>

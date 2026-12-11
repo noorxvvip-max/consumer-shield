@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>ورقة القوانين</title>
+<link rel="stylesheet" href="../../fonts/fonts.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/covers.css">
+
+
+<script>try{var t=localStorage.getItem('nt-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head><body>
+<header class="top"><div class="wrap"><h1>ورقة القوانين</h1><p class="sub">كل القوانين والطرق في مكان واحد</p></div></header>
+<nav class="toc"><div class="wrap tbar"><div class="scroll"><a href="#i1">الوحدة الأولى · القسمة و gcd والأعداد ال</a><a href="#i2">الوحدة الثانية · التطابقات و CRT</a><a href="#i3">الوحدة الثالثة · فيرما وويلسون و d(n) و </a><a href="#i4">الوحدة الرابعة · الأعداد التامة و φ ومبر</a><a href="#i5">الوحدة الخامسة · الرتبة والجذور الأولية </a><a href="#i6">أي نظرية أستخدم؟</a><a href="#i7">أخطاء تضيع الدرجات</a></div><button aria-label="تبديل الوضع" class="theme" type="button"></button></div></nav>
+<main class="wrap"><section class="box idea"><div class="lab">الفكرة ببساطة <b>كيف تستخدم هذه الصفحة ليلة الاختبار</b></div><div class="in"><ul>
+<li>النص الإنجليزي هو الصيغة والرموز المعتادة، <strong>اكتبه هكذا في الاختبار</strong>. السطر العربي تحته يقول لك <strong>متى تستخدمه</strong>.</li>
+<li>كل رقم في الأمثلة الصغيرة تم التحقق منه بالحاسوب.</li>
+<li>إذا نسيت برهان نظرية، ارجع إلى صفحة الجزء الخاص بها، ففيها البرهان كاملاً.</li>
+</ul>
+</div></section><h2 id="i1"><span class="n">1</span>الوحدة الأولى · القسمة و gcd والأعداد الأولية</h2>
+<section class="box def"><div class="lab">تعريف <b>القسمة والرموز</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(a\mid b\)</span> means <span class="m" dir="ltr">\(b=ak\)</span> for some integer <span class="m" dir="ltr">\(k\)</span>.</p>
+<p><strong>Rules.</strong> (a) <span class="m" dir="ltr">\(a\mid b\Rightarrow ka\mid kb\)</span>. (b) <span class="m" dir="ltr">\(a\mid b\Rightarrow a\mid kb\)</span>. (c) <span class="m" dir="ltr">\(a\mid b\)</span> and <span class="m" dir="ltr">\(b\mid a\)</span> <span class="m" dir="ltr">\(\Rightarrow a=\pm b\)</span>. (d) <span class="m" dir="ltr">\(a\mid b,\ b\mid c\Rightarrow a\mid c\)</span>. (e) <span class="m" dir="ltr">\(a\mid b,\ a\mid c\Rightarrow a\mid xb+yc\)</span>.</p>
+<p><strong>Remark.</strong> Every nonzero integer divides <span class="m" dir="ltr">\(0\)</span>.</p>
+</div><ul>
+<li><strong>(e) أهم خاصية في المادة:</strong> إذا قسم <span class="m" dir="ltr">\(a\)</span> عددين فإنه يقسم أي تركيب خطي منهما. تستخدمها في نصف البراهين.</li>
+<li><strong>طريقة أي برهان قسمة:</strong> حوّل <span class="m" dir="ltr">\(a\mid b\)</span> إلى <span class="m" dir="ltr">\(b=aq\)</span>، ثم اعمل جبر، ثم انتهِ بـ <span class="m" dir="ltr">\((\dots)=a\times\)</span>(عدد صحيح) <strong>واذكر أنه صحيح</strong>.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">نظرية <b>مبدأ أصغر عدد صحيح وخوارزمية القسمة</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Well-ordering.</strong> A nonempty set of integers with a lower bound has a least element (and one with an upper bound has a largest element).</p>
+<p><strong>Division Algorithm.</strong> For <span class="m" dir="ltr">\(a,b&gt;0\)</span> there is exactly one pair <span class="m" dir="ltr">\(q,r\)</span> with <span class="m" dir="ltr">\(a=bq+r\)</span> and <span class="m" dir="ltr">\(0\le r&lt;b\)</span>.</p>
+<p><strong>Consequence.</strong> For <span class="m" dir="ltr">\(m&gt;0\)</span> every integer has exactly one of the forms <span class="m" dir="ltr">\(mk,\ mk+1,\ \dots,\ mk+(m-1)\)</span>.</p>
+</div><ul>
+<li><strong><bdi dir="ltr">Fact</bdi></strong> هو أساس <strong>البرهان بالحالات</strong>: مثلاً كل عدد على صورة <span class="m" dir="ltr">\(3k\)</span> أو <span class="m" dir="ltr">\(3k+1\)</span> أو <span class="m" dir="ltr">\(3k+2\)</span>.</li>
+<li><strong>حقائق جاهزة:</strong> المربع الكامل على صورة <span class="m" dir="ltr">\(4k\)</span> أو <span class="m" dir="ltr">\(4k+1\)</span>. وإذا كان <span class="m" dir="ltr">\(p&gt;3\)</span> أولياً فإن <span class="m" dir="ltr">\(24\mid p^2-1\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">تعريف <b>القاسم المشترك الأكبر gcd</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(\gcd(a,b)\)</span> is the positive common divisor <span class="m" dir="ltr">\(d\)</span> of <span class="m" dir="ltr">\(a,b\)</span> that is at least as large as every common divisor.</p>
+<p><strong>Facts.</strong> <span class="m" dir="ltr">\(\gcd(a,b)\ge1\)</span>; signs do not matter; <span class="m" dir="ltr">\(\gcd(a,0)=a\)</span> for <span class="m" dir="ltr">\(a&gt;0\)</span>; <span class="m" dir="ltr">\(a\mid b\Rightarrow\gcd(a,b)=a\)</span> for <span class="m" dir="ltr">\(a&gt;0\)</span>.</p>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\(\gcd\!\left(\frac a{\gcd(a,b)},\frac b{\gcd(a,b)}\right)=1\)</span>.</p>
+<p><strong>Lemma.</strong> <span class="m" dir="ltr">\(a=bq+r\Rightarrow\gcd(a,b)=\gcd(b,r)\)</span>.</p>
+<p><strong>Euclidean Algorithm.</strong> The gcd is the <strong>last nonzero remainder</strong>.</p>
+</div><ul>
+<li><strong>مثال:</strong> <span class="m" dir="ltr">\(\gcd(238,574)=14\)</span> و <span class="m" dir="ltr">\(\operatorname{lcm}(238,574)=9758\)</span>.</li>
+<li>لبرهان أن <span class="m" dir="ltr">\(\gcd(\dots)=d\)</span> أثبت الشرطين (i) و (ii)، أو أثبت أن <span class="m" dir="ltr">\(d\)</span> يقسم الطرفين وأن كل قاسم مشترك يقسم <span class="m" dir="ltr">\(d\)</span>.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">نظرية <b>gcd كتركيب خطي ونتائجه</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Bézout.</strong> <span class="m" dir="ltr">\(\gcd(a,b)=ax+by\)</span> for suitable integers <span class="m" dir="ltr">\(x,y\)</span> (run Euclid backwards).</p>
+<p><strong>Corollary 1.</strong> <span class="m" dir="ltr">\(d\mid ab\)</span> and <span class="m" dir="ltr">\(\gcd(d,a)=1\)</span> <span class="m" dir="ltr">\(\Rightarrow d\mid b\)</span>.<br/><strong>Corollary 2.</strong> Every common divisor of <span class="m" dir="ltr">\(a,b\)</span> divides <span class="m" dir="ltr">\(\gcd(a,b)\)</span>.<br/><strong>Corollary 3.</strong> Coprime <span class="m" dir="ltr">\(a,b\)</span> that both divide <span class="m" dir="ltr">\(m\)</span> <span class="m" dir="ltr">\(\Rightarrow ab\mid m\)</span>.</p>
+<p><strong>Theorem.</strong> If <span class="m" dir="ltr">\(ax+by=1\)</span> for some <span class="m" dir="ltr">\(x,y\)</span>, then <span class="m" dir="ltr">\(\gcd(a,b)=1\)</span>.<br/><strong>Theorem.</strong> <span class="m" dir="ltr">\(\gcd(a,b)\)</span> is the <strong>least positive</strong> value of <span class="m" dir="ltr">\(ax+by\)</span>.</p>
+</div><ul>
+<li>لإثبات أن <span class="m" dir="ltr">\(\gcd=1\)</span>: اكتب <strong>تركيباً خطياً يساوي 1</strong>. مثلاً <span class="m" dir="ltr">\((n+1)-n=1\)</span> إذن <span class="m" dir="ltr">\(\gcd(n,n+1)=1\)</span>.</li>
+<li><strong>تحذير:</strong> إذا كان <span class="m" dir="ltr">\(ax+by=d\)</span> فهذا <strong>لا</strong> يعني أن <span class="m" dir="ltr">\(\gcd(a,b)=d\)</span>، إلا إذا كان <span class="m" dir="ltr">\(d=1\)</span>.</li>
+<li><strong><bdi dir="ltr">Corollary 3</bdi></strong> تستخدمها لإثبات القسمة على عدد مركب، مثلاً <span class="m" dir="ltr">\(6\mid m\)</span> يكفي <span class="m" dir="ltr">\(2\mid m\)</span> و <span class="m" dir="ltr">\(3\mid m\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">تعريف <b>lcm والأعداد الأولية فيما بينها</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(\operatorname{lcm}(a,b)=[a,b]\)</span> is the least positive common multiple of <span class="m" dir="ltr">\(a\)</span> and <span class="m" dir="ltr">\(b\)</span>.</p>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\(\gcd(a,b)\cdot\operatorname{lcm}(a,b)=ab\)</span> for <span class="m" dir="ltr">\(a,b&gt;0\)</span>.</p>
+<p><strong>Facts.</strong> A common divisor of <span class="m" dir="ltr">\(a,b\)</span> divides <span class="m" dir="ltr">\(\gcd(a,b)\)</span>; <span class="m" dir="ltr">\(\gcd(ka,kb)=k\gcd(a,b)\)</span> for <span class="m" dir="ltr">\(k&gt;0\)</span>.</p>
+<p><strong>Definition.</strong> <span class="m" dir="ltr">\(a,b\)</span> are <strong>coprime</strong> when <span class="m" dir="ltr">\(\gcd(a,b)=1\)</span>.</p>
+</div><ul>
+<li>الأوليان فيما بينهما لا يُشترط أن يكون أيٌّ منهما أولياً: <span class="m" dir="ltr">\(\gcd(8,9)=1\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">تعريف <b>الأعداد الأولية</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> A <strong>prime</strong> is an integer <span class="m" dir="ltr">\(p&gt;1\)</span> with no positive divisors except <span class="m" dir="ltr">\(1\)</span> and <span class="m" dir="ltr">\(p\)</span>; an integer <span class="m" dir="ltr">\(&gt;1\)</span> that is not prime is <strong>composite</strong>; <span class="m" dir="ltr">\(1\)</span> is neither. <span class="m" dir="ltr">\(2\)</span> is the only even prime.</p>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\((n+1)!+2,\ \dots,\ (n+1)!+(n+1)\)</span> are <span class="m" dir="ltr">\(n\)</span> consecutive composite numbers.</p>
+<p><strong>Lemma.</strong> Every <span class="m" dir="ltr">\(n&gt;1\)</span> has a prime divisor, and is a prime or a product of primes.</p>
+<p><strong>Theorem (Euclid).</strong> There are infinitely many primes (look at <span class="m" dir="ltr">\(p_1p_2\cdots p_r+1\)</span>).</p>
+<p><strong>Theorem.</strong> There are infinitely many primes <span class="m" dir="ltr">\(4n+3\)</span> (look at <span class="m" dir="ltr">\(4p_1\cdots p_r+3\)</span>).</p>
+<p><strong>Trial division.</strong> A composite <span class="m" dir="ltr">\(n\)</span> has a prime divisor <span class="m" dir="ltr">\(p\le\sqrt n\)</span>.</p>
+</div><ul>
+<li><strong>اختبار الأولية:</strong> جرّب القسمة على الأعداد الأولية <span class="m" dir="ltr">\(\le\sqrt n\)</span> فقط.</li>
+<li><strong>حدسيتان (غير مبرهنتين):</strong> Goldbach: كل عدد زوجي <span class="m" dir="ltr">\(&gt;2\)</span> مجموع عددين أوليين. وهل يوجد عدد لا نهائي من الأعداد الأولية على صورة <span class="m" dir="ltr">\(n^2+1\)</span>؟</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">نظرية <b>المبرهنة الأساسية للتحليل</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Euclid's lemma.</strong> A prime dividing <span class="m" dir="ltr">\(ab\)</span> divides <span class="m" dir="ltr">\(a\)</span> or <span class="m" dir="ltr">\(b\)</span> (and a prime dividing <span class="m" dir="ltr">\(a_1\cdots a_n\)</span> divides some <span class="m" dir="ltr">\(a_i\)</span>).</p>
+<p><strong>Prime Lemma.</strong> A prime dividing <span class="m" dir="ltr">\(q_1\cdots q_n\)</span> (all <span class="m" dir="ltr">\(q_i\)</span> prime) equals one of the <span class="m" dir="ltr">\(q_i\)</span>.</p>
+<p><strong>Fundamental Theorem of Arithmetic.</strong> Every <span class="m" dir="ltr">\(n\ge2\)</span> is a product of primes in exactly one way up to order: <span class="m" dir="ltr">\(n=\prod p_i^{\alpha_i}\)</span>.</p>
+<p><strong>Theorem.</strong> With <span class="m" dir="ltr">\(m=\prod p_i^{e_i}\)</span> and <span class="m" dir="ltr">\(n=\prod p_i^{f_i}\)</span>:</p>
+<p></p><div class="dm" dir="ltr">\[\gcd(m,n)=\prod p_i^{\min(e_i,f_i)},\qquad\operatorname{lcm}(m,n)=\prod p_i^{\max(e_i,f_i)}.\]</div>
+<p><strong>Remark.</strong> <span class="m" dir="ltr">\(\gcd(a^k,b^k)=\gcd(a,b)^k\)</span>.</p>
+</div><ul>
+<li><strong><bdi dir="ltr">Lemma</bdi></strong> <span class="m" dir="ltr">\(p\mid ab\)</span> صحيحة <strong>فقط</strong> إذا كان <span class="m" dir="ltr">\(p\)</span> أولياً: <span class="m" dir="ltr">\(6\mid(4)(9)\)</span> لكن <span class="m" dir="ltr">\(6\nmid4\)</span> و <span class="m" dir="ltr">\(6\nmid9\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">تعريف <b>المربع الكامل وحيل التحليل</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(a\)</span> is a <strong>perfect square</strong> when <span class="m" dir="ltr">\(a=x^2\)</span> for an integer <span class="m" dir="ltr">\(x\)</span>.</p>
+</div><ul>
+<li><strong>فرق مربعين:</strong> <span class="m" dir="ltr">\(x^2-y^2=(x-y)(x+y)\)</span>. <strong>فرق مكعبين:</strong> <span class="m" dir="ltr">\(n^3-1=(n-1)(n^2+n+1)\)</span>.</li>
+<li><strong>إكمال المربع:</strong> <span class="m" dir="ltr">\(m^2-2m=(m-1)^2-1\)</span>.</li>
+<li><strong>الحيلة:</strong> إذا كان (صحيح)<span class="m" dir="ltr">\(\times\)</span>(صحيح) <span class="m" dir="ltr">\(=p\)</span> أولي، فالاحتمالات أربعة فقط: <span class="m" dir="ltr">\((1,p),(p,1),(-1,-p),(-p,-1)\)</span>.</li>
+<li><strong>مثال كلاسيكي:</strong> إذا كان <span class="m" dir="ltr">\(13p+1=n^2\)</span> فإن <span class="m" dir="ltr">\(13p=(n-1)(n+1)\)</span>، ومنها تجرّب الحالات.</li>
+<li><strong>للأسئلة النظرية:</strong> المربع الكامل <span class="m" dir="ltr">\(\equiv0,1\pmod4\)</span> وعدد قواسمه <strong>فردي</strong>.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">نظرية <b>المعادلات الديوفانتية</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(ax+by=c\)</span> with integers <span class="m" dir="ltr">\(a,b,c\)</span>, solved in integers, is a <strong>linear Diophantine equation</strong>.</p>
+<p><strong>Theorem.</strong> Let <span class="m" dir="ltr">\(d=\gcd(a,b)\)</span>. If <span class="m" dir="ltr">\(d\nmid c\)</span>: <strong>no</strong> solutions. If <span class="m" dir="ltr">\(d\mid c\)</span>: infinitely many, namely (from one solution <span class="m" dir="ltr">\((x_0,y_0)\)</span>)</p>
+<p></p><div class="dm" dir="ltr">\[x=x_0+\frac bd\,t,\qquad y=y_0-\frac ad\,t,\qquad t\in\mathbb{Z}.\]</div>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\(\gcd(a_1,\dots,a_n)=\gcd(\gcd(a_1,a_2),a_3,\dots,a_n)\)</span>.</p>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\(a_1x_1+\dots+a_nx_n=c\)</span> is solvable exactly when <span class="m" dir="ltr">\(\gcd(a_1,\dots,a_n)\mid c\)</span>, and then infinitely often.</p>
+</div><section class="box steps"><div class="lab">خطوات الفهم <b>خطوات الحل (بمتغيرين)</b></div><div class="in"><ol>
+<li><span class="m" dir="ltr">\(d=\gcd(a,b)\)</span> بإقليدس. إذا <span class="m" dir="ltr">\(d\nmid c\)</span> ← لا يوجد حل.</li>
+<li>اكتب <span class="m" dir="ltr">\(d=ax'+by'\)</span> بالرجوع العكسي، ثم اضرب في <span class="m" dir="ltr">\(\frac cd\)</span>: <span class="m" dir="ltr">\(x_0=x'\frac cd\)</span>، <span class="m" dir="ltr">\(y_0=y'\frac cd\)</span>.</li>
+<li>اكتب الحل العام. <strong>لاحظ:</strong> القسمة على <span class="m" dir="ltr">\(d\)</span>، والإشارتان متعاكستان.</li>
+<li><strong>حلول موجبة:</strong> حل المتباينتين <span class="m" dir="ltr">\(x&gt;0\)</span> و <span class="m" dir="ltr">\(y&gt;0\)</span> لإيجاد قيم <span class="m" dir="ltr">\(n\)</span>.</li>
+</ol>
+</div></section><section class="box steps"><div class="lab">خطوات الفهم <b>بثلاثة متغيرين <span class="m" dir="ltr">\(ax+by+cz=e\)</span></b></div><div class="in"><ol>
+<li>ضع <span class="m" dir="ltr">\(ax+by=\gcd(a,b)\,w\)</span> (متغير مساعد).</li>
+<li>حل <span class="m" dir="ltr">\(\gcd(a,b)\,w+cz=e\)</span> ← تحصل على <span class="m" dir="ltr">\(w,z\)</span> بدلالة <span class="m" dir="ltr">\(t\)</span>.</li>
+<li>حل <span class="m" dir="ltr">\(ax+by=\gcd(a,b)\,w\)</span> ← تحصل على <span class="m" dir="ltr">\(x,y\)</span> بدلالة <span class="m" dir="ltr">\(t,s\)</span>.</li>
+</ol>
+</div></section><ul>
+<li><strong>مثال :</strong> <span class="m" dir="ltr">\(15x+6y=7\)</span> لا حل لها لأن <span class="m" dir="ltr">\(\gcd(15,6)=3\nmid7\)</span>.</li>
+</ul>
+</div></section><h2 id="i2"><span class="n">2</span>الوحدة الثانية · التطابقات و CRT</h2>
+<section class="box def"><div class="lab">تعريف <b>التطابق</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(a\equiv b\pmod m\)</span> means <span class="m" dir="ltr">\(m\mid a-b\)</span> (<span class="m" dir="ltr">\(m&gt;0\)</span>).</p>
+<p><strong>Theorem 1.</strong> <span class="m" dir="ltr">\(a\equiv b\pmod m\iff a=b+km\)</span> for some integer <span class="m" dir="ltr">\(k\)</span>.<br/><strong>Theorem 2.</strong> Each integer is congruent mod <span class="m" dir="ltr">\(m\)</span> to exactly one of <span class="m" dir="ltr">\(0,1,\dots,m-1\)</span>.<br/><strong>Theorem 3.</strong> <span class="m" dir="ltr">\(a\equiv b\pmod m\iff a,b\)</span> leave the same remainder on division by <span class="m" dir="ltr">\(m\)</span>.</p>
+<p><strong>Definition.</strong> If <span class="m" dir="ltr">\(a=mq+r\)</span> with <span class="m" dir="ltr">\(0\le r&lt;m\)</span>, <span class="m" dir="ltr">\(r\)</span> is the (least) <strong>residue</strong> of <span class="m" dir="ltr">\(a\)</span>, and <span class="m" dir="ltr">\(a\equiv r\pmod m\)</span>.</p>
+<p><strong>Example.</strong> <span class="m" dir="ltr">\(m\mid a\iff a\equiv0\pmod m\)</span>.</p>
+</div></div></section><section class="box lem"><div class="lab">تمهيدية <b>خواص التطابق (1)–(8)</b></div><div class="in"><div class="en" dir="ltr"><p>(1) <span class="m" dir="ltr">\(a\equiv a\)</span>. (2) <span class="m" dir="ltr">\(a\equiv b\Rightarrow b\equiv a\)</span>. (3) <span class="m" dir="ltr">\(a\equiv b,\ b\equiv c\Rightarrow a\equiv c\)</span>.<br/>(4) <span class="m" dir="ltr">\(a\equiv b,\ c\equiv d\Rightarrow a\pm c\equiv b\pm d\)</span>. (5) and <span class="m" dir="ltr">\(ac\equiv bd\)</span>.<br/>(6) <span class="m" dir="ltr">\(a\equiv b\Rightarrow ka\equiv kb\)</span>. (7) <span class="m" dir="ltr">\(a\equiv b\Rightarrow a^n\equiv b^n\)</span>. (8) <span class="m" dir="ltr">\(a\equiv b\Rightarrow f(a)\equiv f(b)\)</span> for integer polynomials <span class="m" dir="ltr">\(f\)</span>.</p>
+</div><ul>
+<li><strong>الجمع والطرح والضرب والقوى مسموحة دائماً. القسمة ليست مسموحة</strong> إلا بنظرية الاختصار (تحت).</li>
+</ul>
+</div></section><section class="box concept"><div class="lab">مفهوم <b>حساب الباقي والبرهان بالحالات</b></div><div class="in"><ul>
+<li><strong>باقي قوة كبيرة:</strong> ابحث عن قوة صغيرة تعطي <span class="m" dir="ltr">\(\pm1\)</span>، ثم اكتب الأس الكبير بدلالتها. مثال: <span class="m" dir="ltr">\(2^3\equiv1\pmod7\)</span>.</li>
+<li><strong>استخدم البواقي السالبة</strong> لتسهيل الحساب: <span class="m" dir="ltr">\(6\equiv-1\pmod7\)</span>.</li>
+<li><strong>جداول احفظها:</strong><ul>
+<li>المربعات <span class="m" dir="ltr">\(\pmod3\)</span>: <span class="m" dir="ltr">\(0,1\)</span>. المربعات <span class="m" dir="ltr">\(\pmod4\)</span>: <span class="m" dir="ltr">\(0,1\)</span>. المربعات <span class="m" dir="ltr">\(\pmod8\)</span>: <span class="m" dir="ltr">\(0,1,4\)</span>.</li>
+<li><strong>مربع العدد الفردي <span class="m" dir="ltr">\(\equiv1\pmod8\)</span></strong>. المكعبات <span class="m" dir="ltr">\(\pmod9\)</span>: <span class="m" dir="ltr">\(0,1,8\)</span>.</li>
+</ul>
+</li>
+<li><strong>إثبات <span class="m" dir="ltr">\(m\mid f(n)\)</span> لكل <span class="m" dir="ltr">\(n\)</span>:</strong> إما بالاستقراء، أو بتجربة كل البواقي <span class="m" dir="ltr">\(n\equiv0,1,\dots,m-1\pmod m\)</span>.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">نظرية <b>قابلية القسمة على 9</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Theorem.</strong> A number is congruent mod <span class="m" dir="ltr">\(9\)</span> to the sum of its digits (since <span class="m" dir="ltr">\(10\equiv1\pmod9\)</span>).</p>
+</div></div></section><section class="box thm"><div class="lab">نظرية <b>الاختصار والتطابق بمقياس lcm</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Cancellation.</strong> If <span class="m" dir="ltr">\(ka\equiv kb\pmod m\)</span> and <span class="m" dir="ltr">\(d=\gcd(k,m)\)</span>, then <span class="m" dir="ltr">\(a\equiv b\pmod{m/d}\)</span>.</p>
+<p><strong>Special case.</strong> If <span class="m" dir="ltr">\(\gcd(k,m)=1\)</span>, cancel <span class="m" dir="ltr">\(k\)</span> and keep the modulus <span class="m" dir="ltr">\(m\)</span>.</p>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\(a\equiv b\)</span> modulo <span class="m" dir="ltr">\(m_1\)</span> and modulo <span class="m" dir="ltr">\(m_2\)</span> <span class="m" dir="ltr">\(\Rightarrow a\equiv b\pmod{[m_1,m_2]}\)</span>.</p>
+</div><ul>
+<li><strong>عند الاختصار على عامل ليس أولياً مع <span class="m" dir="ltr">\(m\)</span> يتغير المقياس إلى <span class="m" dir="ltr">\(\frac md\)</span>.</strong></li>
+</ul>
+</div></section><section class="box thm"><div class="lab">نظرية <b>التطابق الخطي <span class="m" dir="ltr">\(ax\equiv b\pmod m\)</span></b></div><div class="in"><div class="en" dir="ltr"><p><strong>Theorem.</strong> With <span class="m" dir="ltr">\(d=\gcd(a,m)\)</span>, <span class="m" dir="ltr">\(ax\equiv b\pmod m\)</span> is solvable <strong>exactly when <span class="m" dir="ltr">\(d\mid b\)</span></strong>, and then it has <strong><span class="m" dir="ltr">\(d\)</span></strong> solutions mod <span class="m" dir="ltr">\(m\)</span>:</p>
+<p></p><div class="dm" dir="ltr">\[x\equiv x_0+\frac md\,t\pmod m,\qquad t=0,1,\dots,d-1.\]</div>
+</div><section class="box steps"><div class="lab">خطوات الفهم <b>الخطوات</b></div><div class="in"><ol>
+<li><span class="m" dir="ltr">\(d=\gcd(a,m)\)</span>. إذا <span class="m" dir="ltr">\(d\nmid b\)</span> ← لا حل.</li>
+<li>اقسم الكل على <span class="m" dir="ltr">\(d\)</span>: <span class="m" dir="ltr">\(\frac ad x\equiv\frac bd\pmod{\frac md}\)</span>، وحلها لتحصل على <span class="m" dir="ltr">\(x_0\)</span>.</li>
+<li>اكتب الحلول الـ <span class="m" dir="ltr">\(d\)</span> كلها بمقياس <span class="m" dir="ltr">\(m\)</span>.</li>
+</ol>
+</div></section><ul>
+<li><strong>مثال:</strong> <span class="m" dir="ltr">\(6x\equiv4\pmod{10}\)</span>: <span class="m" dir="ltr">\(d=2\)</span> ← <span class="m" dir="ltr">\(3x\equiv2\pmod5\)</span> ← <span class="m" dir="ltr">\(x_0=4\)</span> ← الحلان <span class="m" dir="ltr">\(x\equiv4,9\pmod{10}\)</span>.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">نظرية <b>مبرهنة الباقي الصينية (CRT)</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Chinese Remainder Theorem.</strong> For pairwise coprime <span class="m" dir="ltr">\(m_1,\dots,m_r\)</span>, the system <span class="m" dir="ltr">\(x\equiv a_i\pmod{m_i}\)</span> has a solution, unique mod <span class="m" dir="ltr">\(M=m_1\cdots m_r\)</span>:</p>
+<p></p><div class="dm" dir="ltr">\[x_0=\sum_i M_ib_ia_i,\qquad M_i=\frac M{m_i},\qquad M_ib_i\equiv1\pmod{m_i}.\]</div>
+</div><section class="box steps"><div class="lab">خطوات الفهم <b>الخطوات</b></div><div class="in"><ol>
+<li>تأكد أن المقاييس أولية فيما بينها <strong>مثنى مثنى</strong>.</li>
+<li>احسب <span class="m" dir="ltr">\(M\)</span> وكل <span class="m" dir="ltr">\(M_i=\frac M{m_i}\)</span>.</li>
+<li>حل <span class="m" dir="ltr">\(M_ib_i\equiv1\pmod{m_i}\)</span> لكل <span class="m" dir="ltr">\(i\)</span>.</li>
+<li><span class="m" dir="ltr">\(x_0=\sum M_ib_ia_i\)</span>، ثم خذ الباقي <span class="m" dir="ltr">\(\pmod M\)</span>، <strong>وتحقق بالتعويض</strong>.</li>
+</ol>
+</div></section><ul>
+<li><strong>مثال:</strong> <span class="m" dir="ltr">\(x\equiv2\pmod3\)</span>، <span class="m" dir="ltr">\(x\equiv3\pmod5\)</span>، <span class="m" dir="ltr">\(x\equiv2\pmod7\)</span> ← <span class="m" dir="ltr">\(x\equiv23\pmod{105}\)</span>.</li>
+<li><strong>إذا كان التطابق <span class="m" dir="ltr">\(ax\equiv b\)</span> داخل النظام</strong>، حله أولاً ليصبح على صورة <span class="m" dir="ltr">\(x\equiv\dots\)</span>.</li>
+</ul>
+</div></section><h2 id="i3"><span class="n">3</span>الوحدة الثالثة · فيرما وويلسون و d(n) و σ(n)</h2>
+<section class="box lem"><div class="lab">تمهيدية <b>Lemma 1 و gcd(p,(p−1)!)</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Lemma 1.</strong> If <span class="m" dir="ltr">\(\gcd(a,m)=1\)</span>, then <span class="m" dir="ltr">\(a,2a,\dots,(m-1)a\)</span> leave the remainders <span class="m" dir="ltr">\(1,2,\dots,m-1\)</span> mod <span class="m" dir="ltr">\(m\)</span>, each once.</p>
+<p><strong>Fact.</strong> For a prime <span class="m" dir="ltr">\(p\)</span>, <span class="m" dir="ltr">\(\gcd(p,(p-1)!)=1\)</span>.</p>
+</div><ul>
+<li>هذه أدوات برهان فيرما: نضرب الأعداد <span class="m" dir="ltr">\(a,2a,\dots,(p-1)a\)</span> معاً ونختصر <span class="m" dir="ltr">\((p-1)!\)</span>.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">نظرية <b>مبرهنة فيرما الصغرى</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Fermat's Little Theorem.</strong> <span class="m" dir="ltr">\(p\)</span> prime, <span class="m" dir="ltr">\(p\nmid a\)</span> <span class="m" dir="ltr">\(\Rightarrow a^{p-1}\equiv1\pmod p\)</span>.</p>
+<p><strong>Corollary.</strong> <span class="m" dir="ltr">\(p\)</span> prime <span class="m" dir="ltr">\(\Rightarrow a^p\equiv a\pmod p\)</span> for <strong>every</strong> <span class="m" dir="ltr">\(a\)</span>.</p>
+</div><ul>
+<li><strong>باقي <span class="m" dir="ltr">\(a^k\pmod p\)</span>:</strong> اقسم الأس <span class="m" dir="ltr">\(k\)</span> على <span class="m" dir="ltr">\(p-1\)</span> وخذ الباقي: <span class="m" dir="ltr">\(a^k\equiv a^{k\bmod(p-1)}\)</span>.</li>
+<li><strong>مثال:</strong> <span class="m" dir="ltr">\(3^{100}\pmod7\)</span>: <span class="m" dir="ltr">\(100=6\cdot16+4\)</span> ← <span class="m" dir="ltr">\(3^{100}\equiv3^4=81\equiv4\pmod7\)</span>.</li>
+<li><strong>في البراهين:</strong> لإثبات <span class="m" dir="ltr">\(n\mid a^k-a\)</span> حلّل <span class="m" dir="ltr">\(n\)</span> إلى أعداد أولية، وطبّق <strong><bdi dir="ltr">Corollary</bdi></strong> على كل عدد أولي، ثم استخدم Corollary 3 من الوحدة الأولى.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">نظرية <b>x² ≡ 1، الزمرة U(p)، ومبرهنة ويلسون</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Example.</strong> Modulo a prime <span class="m" dir="ltr">\(p\)</span>, <span class="m" dir="ltr">\(x^2\equiv1\)</span> only for <span class="m" dir="ltr">\(x\equiv\pm1\)</span> (i.e. <span class="m" dir="ltr">\(1\)</span> and <span class="m" dir="ltr">\(p-1\)</span>).</p>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\(U(p)=\{1,\dots,p-1\}\)</span> is a group under multiplication mod <span class="m" dir="ltr">\(p\)</span>.</p>
+<p><strong>Wilson's Theorem.</strong> <span class="m" dir="ltr">\(p&gt;1\)</span> is prime <strong>exactly when</strong> <span class="m" dir="ltr">\((p-1)!\equiv-1\pmod p\)</span>.</p>
+</div><ul>
+<li><strong>فكرة البرهان:</strong> في <span class="m" dir="ltr">\((p-1)!\)</span> كل عدد يُقرن بمعكوسه فيعطي <span class="m" dir="ltr">\(1\)</span>، إلا <span class="m" dir="ltr">\(1\)</span> و <span class="m" dir="ltr">\(p-1\)</span> لأن كلاً منهما معكوس نفسه، فيبقى <span class="m" dir="ltr">\(1\cdot(p-1)\equiv-1\)</span>.</li>
+<li><strong>نتيجة مفيدة:</strong> <span class="m" dir="ltr">\((p-2)!\equiv1\pmod p\)</span>، لأن <span class="m" dir="ltr">\((p-1)!=(p-1)(p-2)!\equiv-(p-2)!\)</span>.</li>
+<li><strong>مثال:</strong> <span class="m" dir="ltr">\(16!\equiv-1\equiv16\pmod{17}\)</span> و <span class="m" dir="ltr">\(15!\equiv1\pmod{17}\)</span>.</li>
+<li><strong>مضروب ناقص أكثر:</strong> اكتب <span class="m" dir="ltr">\((p-1)!=(p-1)(p-2)\cdots(k+1)\cdot k!\)</span>، ثم حوّل <span class="m" dir="ltr">\(p-j\equiv-j\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">تعريف <b>d(n) و σ(n)</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(d(n)\)</span> = <strong>how many</strong> positive divisors <span class="m" dir="ltr">\(n\)</span> has; <span class="m" dir="ltr">\(\sigma(n)\)</span> = their <strong>sum</strong> (both count <span class="m" dir="ltr">\(1\)</span> and <span class="m" dir="ltr">\(n\)</span>).</p>
+<p><strong>Lemma.</strong> <span class="m" dir="ltr">\(d(p^\alpha)=\alpha+1\)</span>.</p>
+<p><strong>Theorem.</strong> For <span class="m" dir="ltr">\(n=p_1^{\alpha_1}\cdots p_k^{\alpha_k}\)</span>:</p>
+<p></p><div class="dm" dir="ltr">\[d(n)=(\alpha_1+1)\cdots(\alpha_k+1),\qquad\sigma(n)=\frac{p_1^{\alpha_1+1}-1}{p_1-1}\cdots\frac{p_k^{\alpha_k+1}-1}{p_k-1}.\]</div>
+<p><strong>Geometric sum.</strong> <span class="m" dir="ltr">\(1+p+\dots+p^k=\dfrac{p^{k+1}-1}{p-1}\)</span>.</p>
+</div><ul>
+<li><strong>مثال:</strong> <span class="m" dir="ltr">\(360=2^3\cdot3^2\cdot5\)</span> ← <span class="m" dir="ltr">\(d=4\cdot3\cdot2=24\)</span>، <span class="m" dir="ltr">\(\sigma=15\cdot13\cdot6=1170\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">تعريف <b>الدوال الضربية</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(f\)</span> is <strong>multiplicative</strong> if <span class="m" dir="ltr">\(f(mn)=f(m)f(n)\)</span> for all <strong>coprime</strong> <span class="m" dir="ltr">\(m,n\)</span>.</p>
+<p><strong>Theorems.</strong> <span class="m" dir="ltr">\(d\)</span> and <span class="m" dir="ltr">\(\sigma\)</span> are multiplicative; a multiplicative <span class="m" dir="ltr">\(f\)</span> satisfies <span class="m" dir="ltr">\(f\big(\prod p_i^{e_i}\big)=\prod f(p_i^{e_i})\)</span>.</p>
+<p><strong>Without coprimality it fails:</strong> <span class="m" dir="ltr">\(m=n=10\)</span> gives <span class="m" dir="ltr">\(d(100)=9\ne16\)</span> and <span class="m" dir="ltr">\(\sigma(100)=217\ne324\)</span>.</p>
+</div></div></section><section class="box concept"><div class="lab">مفهوم <b>نتائج d و σ الجاهزة</b></div><div class="in"><div class="en" dir="ltr"><ul>
+<li><span class="m" dir="ltr">\(d(n)=2\iff n\)</span> prime <span class="m" dir="ltr">\(\iff\sigma(n)=n+1\)</span>.</li>
+<li><span class="m" dir="ltr">\(d(n)=3\iff n=p^2\)</span>; <span class="m" dir="ltr">\(\ d(n)=4\iff n=p^3\)</span> or <span class="m" dir="ltr">\(p_1p_2\)</span>.</li>
+<li><span class="m" dir="ltr">\(d(n)=12\iff n=p^{11},\ p_1^2p_2^3,\ p_1^2p_2p_3,\ p_1^5p_2\)</span>.</li>
+<li><span class="m" dir="ltr">\(d(n)\)</span> odd <span class="m" dir="ltr">\(\iff n\)</span> is a perfect square.</li>
+<li><span class="m" dir="ltr">\(n=2^\alpha m\)</span>, <span class="m" dir="ltr">\(m\)</span> odd: <span class="m" dir="ltr">\(d(m)\)</span> odd divisors and <span class="m" dir="ltr">\(\alpha\,d(m)\)</span> even divisors.</li>
+<li>Product of all divisors of <span class="m" dir="ltr">\(n\)</span> <span class="m" dir="ltr">\(=n^{d(n)/2}\)</span>.</li>
+</ul>
+</div><ul>
+<li><strong>إيجاد أصغر <span class="m" dir="ltr">\(n\)</span> حيث <span class="m" dir="ltr">\(d(n)=k\)</span>:</strong> حلّل <span class="m" dir="ltr">\(k\)</span> إلى حواصل ضرب <span class="m" dir="ltr">\((\alpha_i+1)\)</span>، وضع <strong>الأسس الأكبر على الأعداد الأولية الأصغر</strong>، ثم قارن.</li>
+<li><strong>أمثلة:</strong> <span class="m" dir="ltr">\(d(36)=9\)</span> (فردي لأن 36 مربع). حاصل ضرب قواسم 12 <span class="m" dir="ltr">\(=12^{3}=1728\)</span>.</li>
+</ul>
+</div></section><h2 id="i4"><span class="n">4</span>الوحدة الرابعة · الأعداد التامة و φ ومبرهنة أويلر</h2>
+<section class="box def"><div class="lab">تعريف <b>الأعداد التامة</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(n\)</span> is <strong>perfect</strong> when its divisors below <span class="m" dir="ltr">\(n\)</span> add up to <span class="m" dir="ltr">\(n\)</span>, i.e. <span class="m" dir="ltr">\(\sigma(n)=2n\)</span>.</p>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\(n\)</span> perfect <span class="m" dir="ltr">\(\iff\displaystyle\sum_{k\mid n}\frac1k=2\)</span>.</p>
+<p><strong>Corollary.</strong> No proper divisor of a perfect number is perfect.</p>
+<p><strong>Lemma.</strong> <span class="m" dir="ltr">\(\gcd(p^{k-1},p^k-1)=1\)</span>.</p>
+<p><strong>Euclid.</strong> <span class="m" dir="ltr">\(2^k-1\)</span> prime <span class="m" dir="ltr">\(\Rightarrow2^{k-1}(2^k-1)\)</span> perfect.</p>
+<p><strong>Proposition.</strong> <span class="m" dir="ltr">\(k\)</span> composite <span class="m" dir="ltr">\(\Rightarrow2^k-1\)</span> composite.</p>
+<p><strong>Euler.</strong> Every even perfect number is <span class="m" dir="ltr">\(2^{k-1}(2^k-1)\)</span> with <span class="m" dir="ltr">\(2^k-1\)</span> prime.</p>
+<p><strong>Lemma.</strong> <span class="m" dir="ltr">\(6^n\equiv6\pmod{10}\)</span>. <strong>Theorem.</strong> Even perfect numbers end in <span class="m" dir="ltr">\(6\)</span> or <span class="m" dir="ltr">\(8\)</span>.</p>
+</div><ul>
+<li><strong>أمثلة:</strong> <span class="m" dir="ltr">\(6=2(3)\)</span>، <span class="m" dir="ltr">\(28=2^2(7)\)</span>، <span class="m" dir="ltr">\(496=2^4(31)\)</span>، <span class="m" dir="ltr">\(8128=2^6(127)\)</span>.</li>
+<li>لكي يكون <span class="m" dir="ltr">\(2^k-1\)</span> أولياً <strong>يجب</strong> أن يكون <span class="m" dir="ltr">\(k\)</span> أولياً، لكن العكس غير صحيح: <span class="m" dir="ltr">\(2^{11}-1=2047=23\cdot89\)</span>.</li>
+<li><strong>العكس غير صحيح:</strong> ليس كل عدد ينتهي بـ 6 أو 8 تاماً، مثل <span class="m" dir="ltr">\(16\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">تعريف <b>دالة أويلر φ</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(U(n)=\{x:1\le x\le n-1,\ \gcd(x,n)=1\}\)</span>, <span class="m" dir="ltr">\(\phi(n)=|U(n)|\)</span>.</p>
+<p><strong>Theorems.</strong> <span class="m" dir="ltr">\(\phi(n)=n-1\iff n\)</span> prime. <span class="m" dir="ltr">\(\qquad\phi(p^k)=p^k-p^{k-1}\)</span>.</p>
+<p><strong>Lemma 1.</strong> For coprime <span class="m" dir="ltr">\(a,b\)</span>: <span class="m" dir="ltr">\(r\)</span> is coprime to <span class="m" dir="ltr">\(ab\iff r\)</span> is coprime to <span class="m" dir="ltr">\(a\)</span> and to <span class="m" dir="ltr">\(b\)</span>.<br/><strong>Lemma 2.</strong> <span class="m" dir="ltr">\(a\equiv b\pmod m\Rightarrow\gcd(a,m)=\gcd(b,m)\)</span>.</p>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\(\phi\)</span> is multiplicative, so for <span class="m" dir="ltr">\(n=\prod p_i^{k_i}\)</span>:</p>
+<p></p><div class="dm" dir="ltr">\[\phi(n)=\prod p_i^{k_i-1}(p_i-1)=n\prod_{p\mid n}\Big(1-\frac1p\Big).\]</div>
+<p><strong>Gauss.</strong> <span class="m" dir="ltr">\(\displaystyle\sum_{d\mid n}\phi(d)=n\)</span>.</p>
+</div><ul>
+<li><strong>مثال:</strong> <span class="m" dir="ltr">\(\phi(360)=360\cdot\frac12\cdot\frac23\cdot\frac45=96\)</span>.</li>
+<li><strong>خواص :</strong> <span class="m" dir="ltr">\(\phi(n)\)</span> زوجي لكل <span class="m" dir="ltr">\(n\ge3\)</span>. و <span class="m" dir="ltr">\(\phi(2n)=\phi(n)\)</span> إذا <span class="m" dir="ltr">\(n\)</span> فردي، و <span class="m" dir="ltr">\(\phi(2n)=2\phi(n)\)</span> إذا <span class="m" dir="ltr">\(n\)</span> زوجي. و <span class="m" dir="ltr">\(\sigma(p)+\phi(p)=p\,d(p)\)</span> للعدد الأولي <span class="m" dir="ltr">\(p\)</span>.</li>
+<li><strong>إيجاد كل <span class="m" dir="ltr">\(n\)</span> حيث <span class="m" dir="ltr">\(\phi(n)=k\)</span>:</strong> كل <span class="m" dir="ltr">\(p\mid n\)</span> يحقق <span class="m" dir="ltr">\((p-1)\mid k\)</span>. اجمع الأعداد الأولية الممكنة وجرّب.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">نظرية <b>لاغرانج ومبرهنة أويلر</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Lagrange.</strong> In a finite group <span class="m" dir="ltr">\(G\)</span>, <span class="m" dir="ltr">\(|H|\)</span> divides <span class="m" dir="ltr">\(|G|\)</span> for every subgroup <span class="m" dir="ltr">\(H\)</span>.<br/><strong>Corollary 1.</strong> <span class="m" dir="ltr">\(|a|\)</span> divides <span class="m" dir="ltr">\(|G|\)</span>. <span class="m" dir="ltr">\(\quad\)</span> <strong>Corollary 2.</strong> <span class="m" dir="ltr">\(a^{|G|}=e\)</span>.</p>
+<p><strong>Definitions.</strong> <strong>Canonical reduced residues</strong> mod <span class="m" dir="ltr">\(n\)</span>: the elements of <span class="m" dir="ltr">\(U(n)\)</span>. <strong>Reduced residue system</strong>: <span class="m" dir="ltr">\(\phi(n)\)</span> pairwise incongruent integers, each coprime to <span class="m" dir="ltr">\(n\)</span>.</p>
+<p><strong>Theorem.</strong> If <span class="m" dir="ltr">\(\gcd(a,n)=1\)</span> and <span class="m" dir="ltr">\(\{r_i\}\)</span> is a reduced residue system, so is <span class="m" dir="ltr">\(\{ar_i\}\)</span>.</p>
+<p><strong>Euler's Theorem.</strong> <span class="m" dir="ltr">\(\gcd(a,n)=1\Rightarrow a^{\phi(n)}\equiv1\pmod n\)</span>.</p>
+</div><ul>
+<li><strong>برهانان:</strong> (1) بالزمر: <span class="m" dir="ltr">\(|U(n)|=\phi(n)\)</span> ثم Corollary 2. (2) بضرب البواقي المختزلة <span class="m" dir="ltr">\(ar_1\cdots ar_{\phi(n)}\equiv r_1\cdots r_{\phi(n)}\)</span> ثم الاختصار.</li>
+<li><strong>فيرما حالة خاصة من أويلر:</strong> <span class="m" dir="ltr">\(\phi(p)=p-1\)</span>.</li>
+<li><strong>آخر رقمين = الباقي <span class="m" dir="ltr">\(\pmod{100}\)</span></strong>، و <span class="m" dir="ltr">\(\phi(100)=40\)</span>. مثال: <span class="m" dir="ltr">\(7^{2026}\equiv49\pmod{100}\)</span>.</li>
+<li><strong>لإثبات <span class="m" dir="ltr">\(a^k\equiv1\pmod n\)</span> لكل <span class="m" dir="ltr">\(a\)</span> أولي مع <span class="m" dir="ltr">\(n\)</span>:</strong> حلّل <span class="m" dir="ltr">\(n\)</span> إلى عوامل أولية فيما بينها، وتحقق أن <span class="m" dir="ltr">\(\phi\)</span> لكل عامل يقسم <span class="m" dir="ltr">\(k\)</span>.</li>
+</ul>
+</div></section><h2 id="i5"><span class="n">5</span>الوحدة الخامسة · الرتبة والجذور الأولية ورمز ليجندر</h2>
+<section class="box def"><div class="lab">تعريف <b>الرتبة ord</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> For <span class="m" dir="ltr">\(\gcd(a,m)=1\)</span>, <span class="m" dir="ltr">\(\mathrm{ord}_m(a)\)</span> is the least <span class="m" dir="ltr">\(h\ge1\)</span> with <span class="m" dir="ltr">\(a^h\equiv1\pmod m\)</span>.</p>
+<p><strong>Theorem 1.</strong> <span class="m" dir="ltr">\(a^S\equiv1\iff\mathrm{ord}_m(a)\mid S\)</span>.<br/><strong>Theorem 2.</strong> <span class="m" dir="ltr">\(a^s\equiv a^t\iff s\equiv t\pmod{\mathrm{ord}_m(a)}\)</span>.<br/><strong>Note.</strong> <span class="m" dir="ltr">\(\mathrm{ord}_m(a)\mid\phi(m)\)</span>; <span class="m" dir="ltr">\(\mathrm{ord}_m(1)=1\)</span>; <span class="m" dir="ltr">\(\mathrm{ord}_m(-1)=2\)</span> for <span class="m" dir="ltr">\(m&gt;2\)</span>.</p>
+</div><ul>
+<li><strong>لحساب الرتبة:</strong> جرّب <strong>قواسم <span class="m" dir="ltr">\(\phi(m)\)</span> فقط</strong> من الأصغر للأكبر. مثال: <span class="m" dir="ltr">\(\mathrm{ord}_7(2)=3\)</span> لأن <span class="m" dir="ltr">\(2^3=8\equiv1\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">تعريف <b>الجذور الأولية</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(a\)</span> is a <strong>primitive root</strong> mod <span class="m" dir="ltr">\(m\)</span> when <span class="m" dir="ltr">\(\mathrm{ord}_m(a)=\phi(m)\)</span>; then its powers run through all classes coprime to <span class="m" dir="ltr">\(m\)</span>.</p>
+<p></p><div class="dm" dir="ltr">\[\mathrm{ord}_m(a^k)=\frac{\mathrm{ord}_m(a)}{\gcd(\mathrm{ord}_m(a),k)}.\]</div>
+<p><strong>Result.</strong> For a primitive root <span class="m" dir="ltr">\(a\)</span>: <span class="m" dir="ltr">\(a^k\)</span> is a primitive root <span class="m" dir="ltr">\(\iff\gcd(k,\phi(m))=1\)</span>.</p>
+<p><strong>Fact.</strong> A prime <span class="m" dir="ltr">\(p\)</span> has exactly <span class="m" dir="ltr">\(\phi(p-1)\)</span> primitive roots.</p>
+<p><strong>Primitive-root test.</strong> <span class="m" dir="ltr">\(a\)</span> is a primitive root mod <span class="m" dir="ltr">\(m\)</span> <span class="m" dir="ltr">\(\iff a^{\phi(m)/q}\not\equiv1\pmod m\)</span> for <strong>every prime</strong> <span class="m" dir="ltr">\(q\mid\phi(m)\)</span>.</p>
+</div><ul>
+<li><strong>مثال:</strong> <span class="m" dir="ltr">\(\mathrm{ord}_7(3)=6=\phi(7)\)</span> إذن <span class="m" dir="ltr">\(3\)</span> جذر أولي لـ 7.</li>
+<li><strong>انتبه:</strong> هذا الاختبار <strong>غير</strong> معيار أويلر للرواسب التربيعية تحت، رغم أن بعض المراجع تسمي الاثنين باسم أويلر.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">نظرية <b>التطابقات التربيعية ومعيار أويلر</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Note.</strong> <span class="m" dir="ltr">\(x^2\equiv0\pmod p\iff x\equiv0\)</span>.</p>
+<p><strong>Remark.</strong> Solutions of <span class="m" dir="ltr">\(x^2\equiv a\pmod p\)</span> come in pairs <span class="m" dir="ltr">\(r,\ p-r\)</span>.</p>
+<p><strong>Theorem.</strong> For an odd prime <span class="m" dir="ltr">\(p\nmid a\)</span>, <span class="m" dir="ltr">\(x^2\equiv a\pmod p\)</span> has <strong>two</strong> solutions or <strong>none</strong>.<br/>(<strong>Not</strong> for composite moduli: <span class="m" dir="ltr">\(x^2\equiv1\pmod8\)</span> has 4 solutions.)</p>
+<p><strong>Euler's Criterion.</strong> For an odd prime <span class="m" dir="ltr">\(p\nmid a\)</span>: solvable <span class="m" dir="ltr">\(\iff a^{\frac{p-1}2}\equiv1\)</span>; not solvable <span class="m" dir="ltr">\(\iff a^{\frac{p-1}2}\equiv-1\pmod p\)</span>.</p>
+</div><ul>
+<li><strong><span class="m" dir="ltr">\(Ax^2+Bx+C\equiv0\pmod p\)</span>:</strong> اضرب في معكوس <span class="m" dir="ltr">\(A\)</span>، ثم أكمل المربع (اجعل معامل <span class="m" dir="ltr">\(x\)</span> زوجياً بإضافة <span class="m" dir="ltr">\(p\)</span> إذا لزم)، فتصبح <span class="m" dir="ltr">\((x+h)^2\equiv k\)</span>.</li>
+<li><strong>مثال:</strong> <span class="m" dir="ltr">\(x^2\equiv2\pmod7\)</span> حلاه <span class="m" dir="ltr">\(x\equiv3,4\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">تعريف <b>رمز ليجندر والتبادل التربيعي</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> For an odd prime <span class="m" dir="ltr">\(p\nmid a\)</span>: <span class="m" dir="ltr">\((a|p)=+1\)</span> if <span class="m" dir="ltr">\(a\)</span> is a quadratic residue mod <span class="m" dir="ltr">\(p\)</span>, and <span class="m" dir="ltr">\(-1\)</span> otherwise.</p>
+<p><strong>Rules.</strong> (A) <span class="m" dir="ltr">\(a\equiv b\Rightarrow(a|p)=(b|p)\)</span>. (B) <span class="m" dir="ltr">\((a^2|p)=1\)</span>. (C) <span class="m" dir="ltr">\((ab|p)=(a|p)(b|p)\)</span>.</p>
+<p><span class="m" dir="ltr">\((-1|p)=+1\)</span> for <span class="m" dir="ltr">\(p\equiv1\pmod4\)</span>; <span class="m" dir="ltr">\(\ -1\)</span> for <span class="m" dir="ltr">\(p\equiv3\pmod4\)</span>.</p>
+<p><span class="m" dir="ltr">\((2|p)=+1\)</span> for <span class="m" dir="ltr">\(p\equiv\pm1\pmod8\)</span>; <span class="m" dir="ltr">\(\ -1\)</span> for <span class="m" dir="ltr">\(p\equiv\pm3\pmod8\)</span>.</p>
+<p><strong>Quadratic Reciprocity.</strong> For odd primes <span class="m" dir="ltr">\(p\ne q\)</span>: <span class="m" dir="ltr">\((p|q)=-(q|p)\)</span> if <span class="m" dir="ltr">\(p\equiv q\equiv3\pmod4\)</span>, and <span class="m" dir="ltr">\((p|q)=(q|p)\)</span> otherwise.</p>
+</div><section class="box steps"><div class="lab">خطوات الفهم <b>خطوات حساب <span class="m" dir="ltr">\((a|p)\)</span></b></div><div class="in"><ol>
+<li>اختصر <span class="m" dir="ltr">\(a\)</span> بمقياس <span class="m" dir="ltr">\(p\)</span> (خاصية A). يمكنك استخدام باقٍ سالب.</li>
+<li>حلّل <span class="m" dir="ltr">\(a\)</span> إلى <span class="m" dir="ltr">\((-1)\)</span> و <span class="m" dir="ltr">\(2\)</span> وأعداد أولية فردية (خاصية C)، واحذف المربعات (خاصية B).</li>
+<li>احسب <span class="m" dir="ltr">\((-1|p)\)</span> و <span class="m" dir="ltr">\((2|p)\)</span> بالقاعدتين.</li>
+<li>اقلب كل <span class="m" dir="ltr">\((q|p)\)</span> بالتبادل التربيعي، ثم كرر من الخطوة 1.</li>
+</ol>
+</div></section><ul>
+<li><strong>مثال:</strong> <span class="m" dir="ltr">\((3|7)\)</span>: <span class="m" dir="ltr">\(3\equiv7\equiv3\pmod4\)</span> ← <span class="m" dir="ltr">\((3|7)=-(7|3)=-(1|3)=-1\)</span>. و <span class="m" dir="ltr">\((2|7)=1\)</span> لأن <span class="m" dir="ltr">\(7\equiv7\pmod8\)</span>.</li>
+</ul>
+</div></section><h2 id="i6"><span class="n">6</span>أي نظرية أستخدم؟</h2>
+<section class="box concept"><div class="lab">مفهوم <b>نوع السؤال ← الأداة</b></div><div class="in"><ul>
+<li><strong>أوجد <span class="m" dir="ltr">\(\gcd\)</span> واكتبه كـ <span class="m" dir="ltr">\(ax+by\)</span></strong> ← خوارزمية إقليدس + الرجوع العكسي.</li>
+<li><strong>حل <span class="m" dir="ltr">\(ax+by=c\)</span> أو أوجد الحلول الموجبة</strong> ← <span class="m" dir="ltr">\(d\mid c\)</span>؟ ثم الحل العام ثم المتباينات.</li>
+<li><strong><span class="m" dir="ltr">\(ax\equiv b\pmod m\)</span></strong> ← <span class="m" dir="ltr">\(d=\gcd(a,m)\)</span>، و <span class="m" dir="ltr">\(d\mid b\)</span>؟ ثم <span class="m" dir="ltr">\(d\)</span> حلول.</li>
+<li><strong>نظام تطابقات</strong> ← CRT.</li>
+<li><strong>باقي <span class="m" dir="ltr">\(a^k\)</span> بمقياس عدد أولي</strong> ← فيرما: الأس بمقياس <span class="m" dir="ltr">\(p-1\)</span>.</li>
+<li><strong>باقي <span class="m" dir="ltr">\(a^k\)</span> بمقياس عدد مركب أو آخر رقمين</strong> ← أويلر: الأس بمقياس <span class="m" dir="ltr">\(\phi(n)\)</span>، أو جزّئ المقياس و CRT.</li>
+<li><strong>باقي <span class="m" dir="ltr">\(a^{b^c}\)</span> (برج أسس)</strong> ← اختصر الأس العلوي أولاً: <span class="m" dir="ltr">\(b^c\pmod{p-1}\)</span> أو <span class="m" dir="ltr">\(\pmod{\phi(n)}\)</span>.</li>
+<li><strong><span class="m" dir="ltr">\((p-1)!\)</span> أو <span class="m" dir="ltr">\((p-2)!\)</span> أو أي مضروب قريب من <span class="m" dir="ltr">\(p\)</span></strong> ← ويلسون.</li>
+<li><strong><span class="m" dir="ltr">\(d(n)\)</span> أو <span class="m" dir="ltr">\(\sigma(n)\)</span> أو <span class="m" dir="ltr">\(\phi(n)\)</span></strong> ← حلّل <span class="m" dir="ltr">\(n\)</span> أولاً ثم الصيغة.</li>
+<li><strong>أوجد <span class="m" dir="ltr">\(n\)</span> حيث <span class="m" dir="ltr">\(d(n)=k\)</span> أو <span class="m" dir="ltr">\(\phi(n)=k\)</span></strong> ← حلّل <span class="m" dir="ltr">\(k\)</span> وجرّب الحالات.</li>
+<li><strong>هل <span class="m" dir="ltr">\(n\)</span> عدد تام؟</strong> ← <span class="m" dir="ltr">\(\sigma(n)=2n\)</span>، أو شكل إقليدس-أويلر للزوجي.</li>
+<li><strong><span class="m" dir="ltr">\(\mathrm{ord}_m(a)\)</span></strong> ← قواسم <span class="m" dir="ltr">\(\phi(m)\)</span> فقط.</li>
+<li><strong>هل <span class="m" dir="ltr">\(a\)</span> جذر أولي؟ أو كم جذراً أولياً؟</strong> ← الاختبار <span class="m" dir="ltr">\(a^{\phi(m)/q}\)</span>، والعدد <span class="m" dir="ltr">\(\phi(p-1)\)</span>.</li>
+<li><strong>هل <span class="m" dir="ltr">\(x^2\equiv a\pmod p\)</span> له حل؟</strong> ← رمز ليجندر (أو معيار أويلر)، ثم أوجد الحلين <span class="m" dir="ltr">\(r\)</span> و <span class="m" dir="ltr">\(p-r\)</span>.</li>
+<li><strong>أثبت <span class="m" dir="ltr">\(m\mid f(n)\)</span> لكل <span class="m" dir="ltr">\(n\)</span></strong> ← الحالات بمقياس <span class="m" dir="ltr">\(m\)</span>، أو الاستقراء، أو فيرما.</li>
+<li><strong>أثبت <span class="m" dir="ltr">\(\gcd=1\)</span></strong> ← تركيب خطي يساوي 1.</li>
+</ul>
+</div></section><h2 id="i7"><span class="n">7</span>أخطاء تضيع الدرجات</h2>
+<section class="box warn"><div class="lab">أخطاء شائعة</div><div class="in"><ul>
+<li><strong>فيرما يحتاج <span class="m" dir="ltr">\(p\nmid a\)</span>، وأويلر يحتاج <span class="m" dir="ltr">\(\gcd(a,n)=1\)</span>.</strong> اكتب الشرط في الحل، فعليه درجة.</li>
+<li><strong>الأس يُختصر بمقياس <span class="m" dir="ltr">\(p-1\)</span> (أو <span class="m" dir="ltr">\(\phi(n)\)</span>)، وليس بمقياس <span class="m" dir="ltr">\(p\)</span>.</strong></li>
+<li><strong>الاختصار في التطابق يغيّر المقياس إلى <span class="m" dir="ltr">\(\frac md\)</span></strong> إلا إذا كان العامل أولياً مع <span class="m" dir="ltr">\(m\)</span>.</li>
+<li><strong>التطابق الخطي له <span class="m" dir="ltr">\(d\)</span> حلول بمقياس <span class="m" dir="ltr">\(m\)</span>:</strong> اكتبها كلها، لا تكتفِ بحل واحد بمقياس <span class="m" dir="ltr">\(\frac md\)</span>.</li>
+<li><strong>الحل العام للديوفانتية:</strong> المعاملات <span class="m" dir="ltr">\(\frac bd\)</span> و <span class="m" dir="ltr">\(\frac ad\)</span> (مقسومة على <span class="m" dir="ltr">\(d\)</span>)، والإشارتان متعاكستان.</li>
+<li><strong>CRT تحتاج مقاييس أولية فيما بينها مثنى مثنى، والجواب بمقياس <span class="m" dir="ltr">\(M\)</span>.</strong> تحقق بالتعويض.</li>
+<li><strong><span class="m" dir="ltr">\(d(n)\)</span> يعد 1 و <span class="m" dir="ltr">\(n\)</span>، و <span class="m" dir="ltr">\(\sigma(n)\)</span> تشمل <span class="m" dir="ltr">\(n\)</span>.</strong> لذلك العدد التام هو <span class="m" dir="ltr">\(\sigma(n)=2n\)</span> وليس <span class="m" dir="ltr">\(\sigma(n)=n\)</span>.</li>
+<li><strong>الدوال الضربية:</strong> <span class="m" dir="ltr">\(f(mn)=f(m)f(n)\)</span> <strong>فقط</strong> إذا <span class="m" dir="ltr">\(\gcd(m,n)=1\)</span>.</li>
+<li><strong><span class="m" dir="ltr">\(\phi(p^k)=p^k-p^{k-1}\)</span></strong> وليس <span class="m" dir="ltr">\(p^k-1\)</span>.</li>
+<li><strong>1 ليس أولياً.</strong> و <span class="m" dir="ltr">\(p\mid ab\Rightarrow p\mid a\)</span> أو <span class="m" dir="ltr">\(p\mid b\)</span> صحيحة للعدد الأولي فقط.</li>
+<li><strong>ويلسون:</strong> <span class="m" dir="ltr">\((p-1)!\equiv-1\)</span>، أي الباقي <span class="m" dir="ltr">\(p-1\)</span> وليس <span class="m" dir="ltr">\(1\)</span>.</li>
+<li><strong>رمز ليجندر معرّف فقط لعدد أولي فردي <span class="m" dir="ltr">\(p\)</span> و <span class="m" dir="ltr">\(p\nmid a\)</span>.</strong> والإشارة تنقلب بالتبادل <strong>فقط</strong> إذا كان الاثنان <span class="m" dir="ltr">\(\equiv3\pmod4\)</span>.</li>
+<li><strong>الرتبة أصغر أس موجب:</strong> لا تتوقف عند أول أس يعطي 1 إلا إذا جربت كل القواسم الأصغر.</li>
+<li><strong>الباقي دائماً بين <span class="m" dir="ltr">\(0\)</span> و <span class="m" dir="ltr">\(m-1\)</span>:</strong> حوّل الباقي السالب في الجواب النهائي.</li>
+<li><strong>في البراهين:</strong> عندما تكتب <span class="m" dir="ltr">\(b=a(\dots)\)</span> اذكر أن ما بين القوسين <strong>عدد صحيح</strong>، واختم بـ <span class="m" dir="ltr">\(\blacksquare\)</span>.</li>
+</ul>
+</div></section></main>
+<script>(function(){var r=document.documentElement,b=document.querySelector('.theme');
+function cur(){return r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+function lab(){b.textContent=cur()==='dark'?'☀ الوضع النهاري':'☾ الوضع الليلي'}
+b.onclick=function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('nt-theme',n)}catch(e){}lab()};
+lab();try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',lab)}catch(e){}})();</script>
+<script>(function(){
+var LV=[[90,'ممتاز','مستواك متقن. انتقل إلى الدرس التالي.'],[70,'جيد جداً','راجع الأسئلة التي أخطأت فيها فقط، ثم انتقل.'],[50,'مقبول','أعد قراءة الشرح والأمثلة، ثم أعد الاختبار.'],[0,'يحتاج مراجعة','أعد الدرس كاملاً، وحل «ثبّت المعلومة»، ثم أعد الاختبار.']];
+document.querySelectorAll('[data-quiz]').forEach(function(z){
+ var qs=z.querySelectorAll('.qq'),chk=z.querySelector('.qcheck'),rst=z.querySelector('.qreset'),res=z.querySelector('.qres');
+ chk.onclick=function(){var c=0;qs.forEach(function(q){var s=q.querySelector('input:checked'),a=q.dataset.a;q.classList.remove('ok','bad');
+  var good=s&&s.value===a;if(good)c++;q.classList.add(good?'ok':'bad');q.querySelector('.qe').hidden=false;
+  q.querySelectorAll('.qopt').forEach(function(l,j){l.classList.toggle('right',String(j)===a);l.classList.toggle('wrong',!!s&&s.value===String(j)&&!good)});});
+  var p=Math.round(100*c/qs.length),L=LV.find(function(x){return p>=x[0]});
+  res.hidden=false;res.className='qres lv'+LV.indexOf(L);res.innerHTML='<div class="qscore">'+c+' / '+qs.length+' <small>('+p+'%)</small></div><div class="qlv">المستوى: <b>'+L[1]+'</b></div><div>'+L[2]+'</div>';
+  chk.hidden=true;rst.hidden=false;res.scrollIntoView({block:'nearest',behavior:'smooth'});};
+ rst.onclick=function(){qs.forEach(function(q){q.classList.remove('ok','bad');q.querySelector('.qe').hidden=true;q.querySelectorAll('input').forEach(function(i){i.checked=false});q.querySelectorAll('.qopt').forEach(function(l){l.classList.remove('right','wrong')});});res.hidden=true;chk.hidden=false;rst.hidden=true;};
+});
+document.querySelectorAll('.mindw').forEach(function(w){var inp=w.querySelector('.msearch'),none=w.querySelector('.mnone');
+ var norm=function(s){return (s||'').toLowerCase().replace(/[ً-ْ]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي')};
+ inp.oninput=function(){var q=norm(inp.value.trim()),any=false;
+  w.querySelectorAll('.mind li').forEach(function(li){li.classList.remove('hit','dim')});
+  if(!q){none.hidden=true;return}
+  w.querySelectorAll('.mind li').forEach(function(li){var own=li.cloneNode(true);own.querySelectorAll('ul').forEach(function(u){u.remove()});
+   if(norm(own.textContent).indexOf(q)>-1){li.classList.add('hit');any=true}});
+  w.querySelectorAll('.mind li').forEach(function(li){if(!li.classList.contains('hit')&&!li.querySelector('.hit')&&!li.closest('.hit'))li.classList.add('dim')});
+  none.hidden=any;};});
+})();</script>
+</body></html>

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Formula Sheet</title>
+<link rel="stylesheet" href="../../fonts/fonts.css"><link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/covers.css">
+
+
+<script>try{var t=localStorage.getItem('nt-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head><body>
+<header class="top"><div class="wrap"><h1>Formula Sheet</h1><p class="sub">All the formulas and methods in one place</p></div></header>
+<nav class="toc"><div class="wrap tbar"><div class="scroll"><a href="#i1">Unit 1 · Divisibility, gcd and Primes</a><a href="#i2">Unit 2 · Congruences and CRT</a><a href="#i3">Unit 3 · Fermat, Wilson, d(n) and σ(n)</a><a href="#i4">Unit 4 · Perfect Numbers, φ and Euler</a><a href="#i5">Unit 5 · Order, Primitive Roots and the </a><a href="#i6">Which Theorem Do I Use?</a><a href="#i7">Mistakes That Cost Marks</a></div><button aria-label="Toggle theme" class="theme" type="button"></button></div></nav>
+<main class="wrap"><section class="box idea"><div class="lab">In simple terms <b>How to use this page the night before the exam</b></div><div class="in"><ul>
+<li>The formal statement is the standard wording and notation; <strong>write it this way in the exam</strong>. The line below it tells you <strong>when to use it</strong>.</li>
+<li>Every number in the small examples has been checked by computer.</li>
+<li>If you forget the proof of a theorem, go back to its unit, where the proof is given in full.</li>
+</ul>
+</div></section><h2 id="i1"><span class="n">1</span>Unit 1 · Divisibility, gcd and Primes</h2>
+<section class="box def"><div class="lab">Definition <b>Divisibility and notation</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(a\mid b\)</span> means <span class="m" dir="ltr">\(b=ak\)</span> for some integer <span class="m" dir="ltr">\(k\)</span>.</p>
+<p><strong>Rules.</strong> (a) <span class="m" dir="ltr">\(a\mid b\Rightarrow ka\mid kb\)</span>. (b) <span class="m" dir="ltr">\(a\mid b\Rightarrow a\mid kb\)</span>. (c) <span class="m" dir="ltr">\(a\mid b\)</span> and <span class="m" dir="ltr">\(b\mid a\)</span> <span class="m" dir="ltr">\(\Rightarrow a=\pm b\)</span>. (d) <span class="m" dir="ltr">\(a\mid b,\ b\mid c\Rightarrow a\mid c\)</span>. (e) <span class="m" dir="ltr">\(a\mid b,\ a\mid c\Rightarrow a\mid xb+yc\)</span>.</p>
+<p><strong>Remark.</strong> Every nonzero integer divides <span class="m" dir="ltr">\(0\)</span>.</p>
+</div><ul>
+<li><strong>(e) The most important property in the subject:</strong> if <span class="m" dir="ltr">\(a\)</span> divides two numbers, it divides any linear combination of them. You use it in half the proofs.</li>
+<li><strong>The method for any divisibility proof:</strong> turn <span class="m" dir="ltr">\(a\mid b\)</span> into <span class="m" dir="ltr">\(b=aq\)</span>, then do algebra, then finish with <span class="m" dir="ltr">\((\dots)=a\times\)</span>(an integer) <strong>and state that it is an integer</strong>.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">Theorem <b>The well-ordering principle and the division algorithm</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Well-ordering.</strong> A nonempty set of integers with a lower bound has a least element (and one with an upper bound has a largest element).</p>
+<p><strong>Division Algorithm.</strong> For <span class="m" dir="ltr">\(a,b&gt;0\)</span> there is exactly one pair <span class="m" dir="ltr">\(q,r\)</span> with <span class="m" dir="ltr">\(a=bq+r\)</span> and <span class="m" dir="ltr">\(0\le r&lt;b\)</span>.</p>
+<p><strong>Consequence.</strong> For <span class="m" dir="ltr">\(m&gt;0\)</span> every integer has exactly one of the forms <span class="m" dir="ltr">\(mk,\ mk+1,\ \dots,\ mk+(m-1)\)</span>.</p>
+</div><ul>
+<li><strong>The Fact</strong> is the basis of <strong>proof by cases</strong>: for example every number has the form <span class="m" dir="ltr">\(3k\)</span>, <span class="m" dir="ltr">\(3k+1\)</span> or <span class="m" dir="ltr">\(3k+2\)</span>.</li>
+<li><strong>Ready-made facts:</strong> a perfect square has the form <span class="m" dir="ltr">\(4k\)</span> or <span class="m" dir="ltr">\(4k+1\)</span>. And if <span class="m" dir="ltr">\(p&gt;3\)</span> is prime then <span class="m" dir="ltr">\(24\mid p^2-1\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">Definition <b>The greatest common divisor (gcd)</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(\gcd(a,b)\)</span> is the positive common divisor <span class="m" dir="ltr">\(d\)</span> of <span class="m" dir="ltr">\(a,b\)</span> that is at least as large as every common divisor.</p>
+<p><strong>Facts.</strong> <span class="m" dir="ltr">\(\gcd(a,b)\ge1\)</span>; signs do not matter; <span class="m" dir="ltr">\(\gcd(a,0)=a\)</span> for <span class="m" dir="ltr">\(a&gt;0\)</span>; <span class="m" dir="ltr">\(a\mid b\Rightarrow\gcd(a,b)=a\)</span> for <span class="m" dir="ltr">\(a&gt;0\)</span>.</p>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\(\gcd\!\left(\frac a{\gcd(a,b)},\frac b{\gcd(a,b)}\right)=1\)</span>.</p>
+<p><strong>Lemma.</strong> <span class="m" dir="ltr">\(a=bq+r\Rightarrow\gcd(a,b)=\gcd(b,r)\)</span>.</p>
+<p><strong>Euclidean Algorithm.</strong> The gcd is the <strong>last nonzero remainder</strong>.</p>
+</div><ul>
+<li><strong>Example:</strong> <span class="m" dir="ltr">\(\gcd(238,574)=14\)</span> and <span class="m" dir="ltr">\(\operatorname{lcm}(238,574)=9758\)</span>.</li>
+<li>To prove that <span class="m" dir="ltr">\(\gcd(\dots)=d\)</span>, prove conditions (i) and (ii), or prove that <span class="m" dir="ltr">\(d\)</span> divides both and that every common divisor divides <span class="m" dir="ltr">\(d\)</span>.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">Theorem <b>The gcd as a linear combination, and its consequences</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Bézout.</strong> <span class="m" dir="ltr">\(\gcd(a,b)=ax+by\)</span> for suitable integers <span class="m" dir="ltr">\(x,y\)</span> (run Euclid backwards).</p>
+<p><strong>Corollary 1.</strong> <span class="m" dir="ltr">\(d\mid ab\)</span> and <span class="m" dir="ltr">\(\gcd(d,a)=1\)</span> <span class="m" dir="ltr">\(\Rightarrow d\mid b\)</span>.<br/><strong>Corollary 2.</strong> Every common divisor of <span class="m" dir="ltr">\(a,b\)</span> divides <span class="m" dir="ltr">\(\gcd(a,b)\)</span>.<br/><strong>Corollary 3.</strong> Coprime <span class="m" dir="ltr">\(a,b\)</span> that both divide <span class="m" dir="ltr">\(m\)</span> <span class="m" dir="ltr">\(\Rightarrow ab\mid m\)</span>.</p>
+<p><strong>Theorem.</strong> If <span class="m" dir="ltr">\(ax+by=1\)</span> for some <span class="m" dir="ltr">\(x,y\)</span>, then <span class="m" dir="ltr">\(\gcd(a,b)=1\)</span>.<br/><strong>Theorem.</strong> <span class="m" dir="ltr">\(\gcd(a,b)\)</span> is the <strong>least positive</strong> value of <span class="m" dir="ltr">\(ax+by\)</span>.</p>
+</div><ul>
+<li>To prove that <span class="m" dir="ltr">\(\gcd=1\)</span>: write <strong>a linear combination equal to 1</strong>. For example <span class="m" dir="ltr">\((n+1)-n=1\)</span>, so <span class="m" dir="ltr">\(\gcd(n,n+1)=1\)</span>.</li>
+<li><strong>Warning:</strong> <span class="m" dir="ltr">\(ax+by=d\)</span> does <strong>not</strong> mean <span class="m" dir="ltr">\(\gcd(a,b)=d\)</span>, unless <span class="m" dir="ltr">\(d=1\)</span>.</li>
+<li><strong>Corollary 3</strong> is used to prove divisibility by a composite number; for example for <span class="m" dir="ltr">\(6\mid m\)</span>, <span class="m" dir="ltr">\(2\mid m\)</span> and <span class="m" dir="ltr">\(3\mid m\)</span> are enough.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">Definition <b>lcm and relatively prime numbers</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(\operatorname{lcm}(a,b)=[a,b]\)</span> is the least positive common multiple of <span class="m" dir="ltr">\(a\)</span> and <span class="m" dir="ltr">\(b\)</span>.</p>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\(\gcd(a,b)\cdot\operatorname{lcm}(a,b)=ab\)</span> for <span class="m" dir="ltr">\(a,b&gt;0\)</span>.</p>
+<p><strong>Facts.</strong> A common divisor of <span class="m" dir="ltr">\(a,b\)</span> divides <span class="m" dir="ltr">\(\gcd(a,b)\)</span>; <span class="m" dir="ltr">\(\gcd(ka,kb)=k\gcd(a,b)\)</span> for <span class="m" dir="ltr">\(k&gt;0\)</span>.</p>
+<p><strong>Definition.</strong> <span class="m" dir="ltr">\(a,b\)</span> are <strong>coprime</strong> when <span class="m" dir="ltr">\(\gcd(a,b)=1\)</span>.</p>
+</div><ul>
+<li>Relatively prime numbers need not be prime themselves: <span class="m" dir="ltr">\(\gcd(8,9)=1\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">Definition <b>Primes</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> A <strong>prime</strong> is an integer <span class="m" dir="ltr">\(p&gt;1\)</span> with no positive divisors except <span class="m" dir="ltr">\(1\)</span> and <span class="m" dir="ltr">\(p\)</span>; an integer <span class="m" dir="ltr">\(&gt;1\)</span> that is not prime is <strong>composite</strong>; <span class="m" dir="ltr">\(1\)</span> is neither. <span class="m" dir="ltr">\(2\)</span> is the only even prime.</p>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\((n+1)!+2,\ \dots,\ (n+1)!+(n+1)\)</span> are <span class="m" dir="ltr">\(n\)</span> consecutive composite numbers.</p>
+<p><strong>Lemma.</strong> Every <span class="m" dir="ltr">\(n&gt;1\)</span> has a prime divisor, and is a prime or a product of primes.</p>
+<p><strong>Theorem (Euclid).</strong> There are infinitely many primes (look at <span class="m" dir="ltr">\(p_1p_2\cdots p_r+1\)</span>).</p>
+<p><strong>Theorem.</strong> There are infinitely many primes <span class="m" dir="ltr">\(4n+3\)</span> (look at <span class="m" dir="ltr">\(4p_1\cdots p_r+3\)</span>).</p>
+<p><strong>Trial division.</strong> A composite <span class="m" dir="ltr">\(n\)</span> has a prime divisor <span class="m" dir="ltr">\(p\le\sqrt n\)</span>.</p>
+</div><ul>
+<li><strong>The primality test:</strong> try dividing only by the primes <span class="m" dir="ltr">\(\le\sqrt n\)</span>.</li>
+<li><strong>Two conjectures (unproved):</strong> Goldbach: every even number <span class="m" dir="ltr">\(&gt;2\)</span> is a sum of two primes. And are there infinitely many primes of the form <span class="m" dir="ltr">\(n^2+1\)</span>?</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">Theorem <b>The Fundamental Theorem of Arithmetic</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Euclid's lemma.</strong> A prime dividing <span class="m" dir="ltr">\(ab\)</span> divides <span class="m" dir="ltr">\(a\)</span> or <span class="m" dir="ltr">\(b\)</span> (and a prime dividing <span class="m" dir="ltr">\(a_1\cdots a_n\)</span> divides some <span class="m" dir="ltr">\(a_i\)</span>).</p>
+<p><strong>Prime Lemma.</strong> A prime dividing <span class="m" dir="ltr">\(q_1\cdots q_n\)</span> (all <span class="m" dir="ltr">\(q_i\)</span> prime) equals one of the <span class="m" dir="ltr">\(q_i\)</span>.</p>
+<p><strong>Fundamental Theorem of Arithmetic.</strong> Every <span class="m" dir="ltr">\(n\ge2\)</span> is a product of primes in exactly one way up to order: <span class="m" dir="ltr">\(n=\prod p_i^{\alpha_i}\)</span>.</p>
+<p><strong>Theorem.</strong> With <span class="m" dir="ltr">\(m=\prod p_i^{e_i}\)</span> and <span class="m" dir="ltr">\(n=\prod p_i^{f_i}\)</span>:</p>
+<p></p><div class="dm" dir="ltr">\[\gcd(m,n)=\prod p_i^{\min(e_i,f_i)},\qquad\operatorname{lcm}(m,n)=\prod p_i^{\max(e_i,f_i)}.\]</div>
+<p><strong>Remark.</strong> <span class="m" dir="ltr">\(\gcd(a^k,b^k)=\gcd(a,b)^k\)</span>.</p>
+</div><ul>
+<li><strong>The Lemma</strong> <span class="m" dir="ltr">\(p\mid ab\)</span> holds <strong>only</strong> if <span class="m" dir="ltr">\(p\)</span> is prime: <span class="m" dir="ltr">\(6\mid(4)(9)\)</span> but <span class="m" dir="ltr">\(6\nmid4\)</span> and <span class="m" dir="ltr">\(6\nmid9\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">Definition <b>Perfect squares and factoring tricks</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(a\)</span> is a <strong>perfect square</strong> when <span class="m" dir="ltr">\(a=x^2\)</span> for an integer <span class="m" dir="ltr">\(x\)</span>.</p>
+</div><ul>
+<li><strong>Difference of squares:</strong> <span class="m" dir="ltr">\(x^2-y^2=(x-y)(x+y)\)</span>. <strong>Difference of cubes:</strong> <span class="m" dir="ltr">\(n^3-1=(n-1)(n^2+n+1)\)</span>.</li>
+<li><strong>Completing the square:</strong> <span class="m" dir="ltr">\(m^2-2m=(m-1)^2-1\)</span>.</li>
+<li><strong>The trick:</strong> if (integer)<span class="m" dir="ltr">\(\times\)</span>(integer) <span class="m" dir="ltr">\(=p\)</span> a prime, there are only four possibilities: <span class="m" dir="ltr">\((1,p),(p,1),(-1,-p),(-p,-1)\)</span>.</li>
+<li><strong>A classic example:</strong> if <span class="m" dir="ltr">\(13p+1=n^2\)</span> then <span class="m" dir="ltr">\(13p=(n-1)(n+1)\)</span>, and from it you try the cases.</li>
+<li><strong>For theory questions:</strong> a perfect square <span class="m" dir="ltr">\(\equiv0,1\pmod4\)</span> and its number of divisors is <strong>odd</strong>.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">Theorem <b>Diophantine equations</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(ax+by=c\)</span> with integers <span class="m" dir="ltr">\(a,b,c\)</span>, solved in integers, is a <strong>linear Diophantine equation</strong>.</p>
+<p><strong>Theorem.</strong> Let <span class="m" dir="ltr">\(d=\gcd(a,b)\)</span>. If <span class="m" dir="ltr">\(d\nmid c\)</span>: <strong>no</strong> solutions. If <span class="m" dir="ltr">\(d\mid c\)</span>: infinitely many, namely (from one solution <span class="m" dir="ltr">\((x_0,y_0)\)</span>)</p>
+<p></p><div class="dm" dir="ltr">\[x=x_0+\frac bd\,t,\qquad y=y_0-\frac ad\,t,\qquad t\in\mathbb{Z}.\]</div>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\(\gcd(a_1,\dots,a_n)=\gcd(\gcd(a_1,a_2),a_3,\dots,a_n)\)</span>.</p>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\(a_1x_1+\dots+a_nx_n=c\)</span> is solvable exactly when <span class="m" dir="ltr">\(\gcd(a_1,\dots,a_n)\mid c\)</span>, and then infinitely often.</p>
+</div><section class="box steps"><div class="lab">Steps to understand <b>The solution steps (two variables)</b></div><div class="in"><ol>
+<li><span class="m" dir="ltr">\(d=\gcd(a,b)\)</span> by Euclid. If <span class="m" dir="ltr">\(d\nmid c\)</span> ⇒ there is no solution.</li>
+<li>Write <span class="m" dir="ltr">\(d=ax'+by'\)</span> by back substitution, then multiply by <span class="m" dir="ltr">\(\frac cd\)</span>: <span class="m" dir="ltr">\(x_0=x'\frac cd\)</span>, <span class="m" dir="ltr">\(y_0=y'\frac cd\)</span>.</li>
+<li>Write the general solution. <strong>Note:</strong> division by <span class="m" dir="ltr">\(d\)</span>, and the two signs are opposite.</li>
+<li><strong>Positive solutions:</strong> solve the inequalities <span class="m" dir="ltr">\(x&gt;0\)</span> and <span class="m" dir="ltr">\(y&gt;0\)</span> to find the values of <span class="m" dir="ltr">\(n\)</span>.</li>
+</ol>
+</div></section><section class="box steps"><div class="lab">Steps to understand <b>With three variables <span class="m" dir="ltr">\(ax+by+cz=e\)</span></b></div><div class="in"><ol>
+<li>Let <span class="m" dir="ltr">\(ax+by=\gcd(a,b)\,w\)</span> (an auxiliary variable).</li>
+<li>Solve <span class="m" dir="ltr">\(\gcd(a,b)\,w+cz=e\)</span> ⇒ you get <span class="m" dir="ltr">\(w,z\)</span> in terms of <span class="m" dir="ltr">\(t\)</span>.</li>
+<li>Solve <span class="m" dir="ltr">\(ax+by=\gcd(a,b)\,w\)</span> ⇒ you get <span class="m" dir="ltr">\(x,y\)</span> in terms of <span class="m" dir="ltr">\(t,s\)</span>.</li>
+</ol>
+</div></section><ul>
+<li><strong>Example:</strong> <span class="m" dir="ltr">\(15x+6y=7\)</span> has no solution because <span class="m" dir="ltr">\(\gcd(15,6)=3\nmid7\)</span>.</li>
+</ul>
+</div></section><h2 id="i2"><span class="n">2</span>Unit 2 · Congruences and CRT</h2>
+<section class="box def"><div class="lab">Definition <b>Congruence</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(a\equiv b\pmod m\)</span> means <span class="m" dir="ltr">\(m\mid a-b\)</span> (<span class="m" dir="ltr">\(m&gt;0\)</span>).</p>
+<p><strong>Theorem 1.</strong> <span class="m" dir="ltr">\(a\equiv b\pmod m\iff a=b+km\)</span> for some integer <span class="m" dir="ltr">\(k\)</span>.<br/><strong>Theorem 2.</strong> Each integer is congruent mod <span class="m" dir="ltr">\(m\)</span> to exactly one of <span class="m" dir="ltr">\(0,1,\dots,m-1\)</span>.<br/><strong>Theorem 3.</strong> <span class="m" dir="ltr">\(a\equiv b\pmod m\iff a,b\)</span> leave the same remainder on division by <span class="m" dir="ltr">\(m\)</span>.</p>
+<p><strong>Definition.</strong> If <span class="m" dir="ltr">\(a=mq+r\)</span> with <span class="m" dir="ltr">\(0\le r&lt;m\)</span>, <span class="m" dir="ltr">\(r\)</span> is the (least) <strong>residue</strong> of <span class="m" dir="ltr">\(a\)</span>, and <span class="m" dir="ltr">\(a\equiv r\pmod m\)</span>.</p>
+<p><strong>Example.</strong> <span class="m" dir="ltr">\(m\mid a\iff a\equiv0\pmod m\)</span>.</p>
+</div></div></section><section class="box lem"><div class="lab">Lemma <b>Properties of congruence (1)–(8)</b></div><div class="in"><div class="en" dir="ltr"><p>(1) <span class="m" dir="ltr">\(a\equiv a\)</span>. (2) <span class="m" dir="ltr">\(a\equiv b\Rightarrow b\equiv a\)</span>. (3) <span class="m" dir="ltr">\(a\equiv b,\ b\equiv c\Rightarrow a\equiv c\)</span>.<br/>(4) <span class="m" dir="ltr">\(a\equiv b,\ c\equiv d\Rightarrow a\pm c\equiv b\pm d\)</span>. (5) and <span class="m" dir="ltr">\(ac\equiv bd\)</span>.<br/>(6) <span class="m" dir="ltr">\(a\equiv b\Rightarrow ka\equiv kb\)</span>. (7) <span class="m" dir="ltr">\(a\equiv b\Rightarrow a^n\equiv b^n\)</span>. (8) <span class="m" dir="ltr">\(a\equiv b\Rightarrow f(a)\equiv f(b)\)</span> for integer polynomials <span class="m" dir="ltr">\(f\)</span>.</p>
+</div><ul>
+<li><strong>Addition, subtraction, multiplication and powers are always allowed. Division is not</strong>, except through the cancellation theorem (below).</li>
+</ul>
+</div></section><section class="box concept"><div class="lab">Concept <b>Computing remainders and proof by cases</b></div><div class="in"><ul>
+<li><strong>The remainder of a large power:</strong> look for a small power that gives <span class="m" dir="ltr">\(\pm1\)</span>, then write the large exponent in terms of it. Example: <span class="m" dir="ltr">\(2^3\equiv1\pmod7\)</span>.</li>
+<li><strong>Use negative remainders</strong> to make the calculation easier: <span class="m" dir="ltr">\(6\equiv-1\pmod7\)</span>.</li>
+<li><strong>Tables to memorize:</strong><ul>
+<li>Squares <span class="m" dir="ltr">\(\pmod3\)</span>: <span class="m" dir="ltr">\(0,1\)</span>. Squares <span class="m" dir="ltr">\(\pmod4\)</span>: <span class="m" dir="ltr">\(0,1\)</span>. Squares <span class="m" dir="ltr">\(\pmod8\)</span>: <span class="m" dir="ltr">\(0,1,4\)</span>.</li>
+<li><strong>The square of an odd number <span class="m" dir="ltr">\(\equiv1\pmod8\)</span></strong>. Cubes <span class="m" dir="ltr">\(\pmod9\)</span>: <span class="m" dir="ltr">\(0,1,8\)</span>.</li>
+</ul>
+</li>
+<li><strong>Proving <span class="m" dir="ltr">\(m\mid f(n)\)</span> for every <span class="m" dir="ltr">\(n\)</span>:</strong> either by induction, or by trying all the remainders <span class="m" dir="ltr">\(n\equiv0,1,\dots,m-1\pmod m\)</span>.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">Theorem <b>Divisibility by 9</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Theorem.</strong> A number is congruent mod <span class="m" dir="ltr">\(9\)</span> to the sum of its digits (since <span class="m" dir="ltr">\(10\equiv1\pmod9\)</span>).</p>
+</div></div></section><section class="box thm"><div class="lab">Theorem <b>Cancellation and congruence modulo an lcm</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Cancellation.</strong> If <span class="m" dir="ltr">\(ka\equiv kb\pmod m\)</span> and <span class="m" dir="ltr">\(d=\gcd(k,m)\)</span>, then <span class="m" dir="ltr">\(a\equiv b\pmod{m/d}\)</span>.</p>
+<p><strong>Special case.</strong> If <span class="m" dir="ltr">\(\gcd(k,m)=1\)</span>, cancel <span class="m" dir="ltr">\(k\)</span> and keep the modulus <span class="m" dir="ltr">\(m\)</span>.</p>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\(a\equiv b\)</span> modulo <span class="m" dir="ltr">\(m_1\)</span> and modulo <span class="m" dir="ltr">\(m_2\)</span> <span class="m" dir="ltr">\(\Rightarrow a\equiv b\pmod{[m_1,m_2]}\)</span>.</p>
+</div><ul>
+<li><strong>When cancelling a factor that is not relatively prime to <span class="m" dir="ltr">\(m\)</span>, the modulus changes to <span class="m" dir="ltr">\(\frac md\)</span>.</strong></li>
+</ul>
+</div></section><section class="box thm"><div class="lab">Theorem <b>The linear congruence <span class="m" dir="ltr">\(ax\equiv b\pmod m\)</span></b></div><div class="in"><div class="en" dir="ltr"><p><strong>Theorem.</strong> With <span class="m" dir="ltr">\(d=\gcd(a,m)\)</span>, <span class="m" dir="ltr">\(ax\equiv b\pmod m\)</span> is solvable <strong>exactly when <span class="m" dir="ltr">\(d\mid b\)</span></strong>, and then it has <strong><span class="m" dir="ltr">\(d\)</span></strong> solutions mod <span class="m" dir="ltr">\(m\)</span>:</p>
+<p></p><div class="dm" dir="ltr">\[x\equiv x_0+\frac md\,t\pmod m,\qquad t=0,1,\dots,d-1.\]</div>
+</div><section class="box steps"><div class="lab">Steps to understand <b>The steps</b></div><div class="in"><ol>
+<li><span class="m" dir="ltr">\(d=\gcd(a,m)\)</span>. If <span class="m" dir="ltr">\(d\nmid b\)</span> ⇒ no solution.</li>
+<li>Divide everything by <span class="m" dir="ltr">\(d\)</span>: <span class="m" dir="ltr">\(\frac ad x\equiv\frac bd\pmod{\frac md}\)</span>, and solve it to get <span class="m" dir="ltr">\(x_0\)</span>.</li>
+<li>Write all <span class="m" dir="ltr">\(d\)</span> solutions modulo <span class="m" dir="ltr">\(m\)</span>.</li>
+</ol>
+</div></section><ul>
+<li><strong>Example:</strong> <span class="m" dir="ltr">\(6x\equiv4\pmod{10}\)</span>: <span class="m" dir="ltr">\(d=2\)</span> ⇒ <span class="m" dir="ltr">\(3x\equiv2\pmod5\)</span> ⇒ <span class="m" dir="ltr">\(x_0=4\)</span> ⇒ the two solutions <span class="m" dir="ltr">\(x\equiv4,9\pmod{10}\)</span>.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">Theorem <b>The Chinese Remainder Theorem (CRT)</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Chinese Remainder Theorem.</strong> For pairwise coprime <span class="m" dir="ltr">\(m_1,\dots,m_r\)</span>, the system <span class="m" dir="ltr">\(x\equiv a_i\pmod{m_i}\)</span> has a solution, unique mod <span class="m" dir="ltr">\(M=m_1\cdots m_r\)</span>:</p>
+<p></p><div class="dm" dir="ltr">\[x_0=\sum_i M_ib_ia_i,\qquad M_i=\frac M{m_i},\qquad M_ib_i\equiv1\pmod{m_i}.\]</div>
+</div><section class="box steps"><div class="lab">Steps to understand <b>The steps</b></div><div class="in"><ol>
+<li>Make sure the moduli are <strong>pairwise</strong> relatively prime.</li>
+<li>Compute <span class="m" dir="ltr">\(M\)</span> and each <span class="m" dir="ltr">\(M_i=\frac M{m_i}\)</span>.</li>
+<li>Solve <span class="m" dir="ltr">\(M_ib_i\equiv1\pmod{m_i}\)</span> for each <span class="m" dir="ltr">\(i\)</span>.</li>
+<li><span class="m" dir="ltr">\(x_0=\sum M_ib_ia_i\)</span>, then take the remainder <span class="m" dir="ltr">\(\pmod M\)</span>, <strong>and check by substitution</strong>.</li>
+</ol>
+</div></section><ul>
+<li><strong>Example:</strong> <span class="m" dir="ltr">\(x\equiv2\pmod3\)</span>, <span class="m" dir="ltr">\(x\equiv3\pmod5\)</span>, <span class="m" dir="ltr">\(x\equiv2\pmod7\)</span> ⇒ <span class="m" dir="ltr">\(x\equiv23\pmod{105}\)</span>.</li>
+<li><strong>If the congruence <span class="m" dir="ltr">\(ax\equiv b\)</span> is inside the system</strong>, solve it first to put it in the form <span class="m" dir="ltr">\(x\equiv\dots\)</span>.</li>
+</ul>
+</div></section><h2 id="i3"><span class="n">3</span>Unit 3 · Fermat, Wilson, d(n) and σ(n)</h2>
+<section class="box lem"><div class="lab">Lemma <b>Lemma 1 and gcd(p,(p−1)!)</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Lemma 1.</strong> If <span class="m" dir="ltr">\(\gcd(a,m)=1\)</span>, then <span class="m" dir="ltr">\(a,2a,\dots,(m-1)a\)</span> leave the remainders <span class="m" dir="ltr">\(1,2,\dots,m-1\)</span> mod <span class="m" dir="ltr">\(m\)</span>, each once.</p>
+<p><strong>Fact.</strong> For a prime <span class="m" dir="ltr">\(p\)</span>, <span class="m" dir="ltr">\(\gcd(p,(p-1)!)=1\)</span>.</p>
+</div><ul>
+<li>These are the tools of the proof of Fermat: multiply the numbers <span class="m" dir="ltr">\(a,2a,\dots,(p-1)a\)</span> together and cancel <span class="m" dir="ltr">\((p-1)!\)</span>.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">Theorem <b>Fermat's little theorem</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Fermat's Little Theorem.</strong> <span class="m" dir="ltr">\(p\)</span> prime, <span class="m" dir="ltr">\(p\nmid a\)</span> <span class="m" dir="ltr">\(\Rightarrow a^{p-1}\equiv1\pmod p\)</span>.</p>
+<p><strong>Corollary.</strong> <span class="m" dir="ltr">\(p\)</span> prime <span class="m" dir="ltr">\(\Rightarrow a^p\equiv a\pmod p\)</span> for <strong>every</strong> <span class="m" dir="ltr">\(a\)</span>.</p>
+</div><ul>
+<li><strong>The remainder of <span class="m" dir="ltr">\(a^k\pmod p\)</span>:</strong> divide the exponent <span class="m" dir="ltr">\(k\)</span> by <span class="m" dir="ltr">\(p-1\)</span> and take the remainder: <span class="m" dir="ltr">\(a^k\equiv a^{k\bmod(p-1)}\)</span>.</li>
+<li><strong>Example:</strong> <span class="m" dir="ltr">\(3^{100}\pmod7\)</span>: <span class="m" dir="ltr">\(100=6\cdot16+4\)</span> ⇒ <span class="m" dir="ltr">\(3^{100}\equiv3^4=81\equiv4\pmod7\)</span>.</li>
+<li><strong>In proofs:</strong> to prove <span class="m" dir="ltr">\(n\mid a^k-a\)</span>, factor <span class="m" dir="ltr">\(n\)</span> into primes, apply the <strong>Corollary</strong> to each prime, then use Corollary 3 from Unit 1.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">Theorem <b>x² ≡ 1, the group U(p), and Wilson's theorem</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Example.</strong> Modulo a prime <span class="m" dir="ltr">\(p\)</span>, <span class="m" dir="ltr">\(x^2\equiv1\)</span> only for <span class="m" dir="ltr">\(x\equiv\pm1\)</span> (i.e. <span class="m" dir="ltr">\(1\)</span> and <span class="m" dir="ltr">\(p-1\)</span>).</p>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\(U(p)=\{1,\dots,p-1\}\)</span> is a group under multiplication mod <span class="m" dir="ltr">\(p\)</span>.</p>
+<p><strong>Wilson's Theorem.</strong> <span class="m" dir="ltr">\(p&gt;1\)</span> is prime <strong>exactly when</strong> <span class="m" dir="ltr">\((p-1)!\equiv-1\pmod p\)</span>.</p>
+</div><ul>
+<li><strong>The idea of the proof:</strong> in <span class="m" dir="ltr">\((p-1)!\)</span> each number pairs with its inverse to give <span class="m" dir="ltr">\(1\)</span>, except <span class="m" dir="ltr">\(1\)</span> and <span class="m" dir="ltr">\(p-1\)</span> because each is its own inverse, leaving <span class="m" dir="ltr">\(1\cdot(p-1)\equiv-1\)</span>.</li>
+<li><strong>A useful consequence:</strong> <span class="m" dir="ltr">\((p-2)!\equiv1\pmod p\)</span>, because <span class="m" dir="ltr">\((p-1)!=(p-1)(p-2)!\equiv-(p-2)!\)</span>.</li>
+<li><strong>Example:</strong> <span class="m" dir="ltr">\(16!\equiv-1\equiv16\pmod{17}\)</span> and <span class="m" dir="ltr">\(15!\equiv1\pmod{17}\)</span>.</li>
+<li><strong>A factorial missing more terms:</strong> write <span class="m" dir="ltr">\((p-1)!=(p-1)(p-2)\cdots(k+1)\cdot k!\)</span>, then convert <span class="m" dir="ltr">\(p-j\equiv-j\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">Definition <b>d(n) and σ(n)</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(d(n)\)</span> = <strong>how many</strong> positive divisors <span class="m" dir="ltr">\(n\)</span> has; <span class="m" dir="ltr">\(\sigma(n)\)</span> = their <strong>sum</strong> (both count <span class="m" dir="ltr">\(1\)</span> and <span class="m" dir="ltr">\(n\)</span>).</p>
+<p><strong>Lemma.</strong> <span class="m" dir="ltr">\(d(p^\alpha)=\alpha+1\)</span>.</p>
+<p><strong>Theorem.</strong> For <span class="m" dir="ltr">\(n=p_1^{\alpha_1}\cdots p_k^{\alpha_k}\)</span>:</p>
+<p></p><div class="dm" dir="ltr">\[d(n)=(\alpha_1+1)\cdots(\alpha_k+1),\qquad\sigma(n)=\frac{p_1^{\alpha_1+1}-1}{p_1-1}\cdots\frac{p_k^{\alpha_k+1}-1}{p_k-1}.\]</div>
+<p><strong>Geometric sum.</strong> <span class="m" dir="ltr">\(1+p+\dots+p^k=\dfrac{p^{k+1}-1}{p-1}\)</span>.</p>
+</div><ul>
+<li><strong>Example:</strong> <span class="m" dir="ltr">\(360=2^3\cdot3^2\cdot5\)</span> ⇒ <span class="m" dir="ltr">\(d=4\cdot3\cdot2=24\)</span>, <span class="m" dir="ltr">\(\sigma=15\cdot13\cdot6=1170\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">Definition <b>Multiplicative functions</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(f\)</span> is <strong>multiplicative</strong> if <span class="m" dir="ltr">\(f(mn)=f(m)f(n)\)</span> for all <strong>coprime</strong> <span class="m" dir="ltr">\(m,n\)</span>.</p>
+<p><strong>Theorems.</strong> <span class="m" dir="ltr">\(d\)</span> and <span class="m" dir="ltr">\(\sigma\)</span> are multiplicative; a multiplicative <span class="m" dir="ltr">\(f\)</span> satisfies <span class="m" dir="ltr">\(f\big(\prod p_i^{e_i}\big)=\prod f(p_i^{e_i})\)</span>.</p>
+<p><strong>Without coprimality it fails:</strong> <span class="m" dir="ltr">\(m=n=10\)</span> gives <span class="m" dir="ltr">\(d(100)=9\ne16\)</span> and <span class="m" dir="ltr">\(\sigma(100)=217\ne324\)</span>.</p>
+</div></div></section><section class="box concept"><div class="lab">Concept <b>Ready-made results on d and σ</b></div><div class="in"><div class="en" dir="ltr"><ul>
+<li><span class="m" dir="ltr">\(d(n)=2\iff n\)</span> prime <span class="m" dir="ltr">\(\iff\sigma(n)=n+1\)</span>.</li>
+<li><span class="m" dir="ltr">\(d(n)=3\iff n=p^2\)</span>; <span class="m" dir="ltr">\(\ d(n)=4\iff n=p^3\)</span> or <span class="m" dir="ltr">\(p_1p_2\)</span>.</li>
+<li><span class="m" dir="ltr">\(d(n)=12\iff n=p^{11},\ p_1^2p_2^3,\ p_1^2p_2p_3,\ p_1^5p_2\)</span>.</li>
+<li><span class="m" dir="ltr">\(d(n)\)</span> odd <span class="m" dir="ltr">\(\iff n\)</span> is a perfect square.</li>
+<li><span class="m" dir="ltr">\(n=2^\alpha m\)</span>, <span class="m" dir="ltr">\(m\)</span> odd: <span class="m" dir="ltr">\(d(m)\)</span> odd divisors and <span class="m" dir="ltr">\(\alpha\,d(m)\)</span> even divisors.</li>
+<li>Product of all divisors of <span class="m" dir="ltr">\(n\)</span> <span class="m" dir="ltr">\(=n^{d(n)/2}\)</span>.</li>
+</ul>
+</div><ul>
+<li><strong>Finding the smallest <span class="m" dir="ltr">\(n\)</span> with <span class="m" dir="ltr">\(d(n)=k\)</span>:</strong> factor <span class="m" dir="ltr">\(k\)</span> into products <span class="m" dir="ltr">\((\alpha_i+1)\)</span>, put <strong>the larger exponents on the smaller primes</strong>, then compare.</li>
+<li><strong>Examples:</strong> <span class="m" dir="ltr">\(d(36)=9\)</span> (odd because 36 is a square). The product of the divisors of 12 is <span class="m" dir="ltr">\(=12^{3}=1728\)</span>.</li>
+</ul>
+</div></section><h2 id="i4"><span class="n">4</span>Unit 4 · Perfect Numbers, φ and Euler's Theorem</h2>
+<section class="box def"><div class="lab">Definition <b>Perfect numbers</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(n\)</span> is <strong>perfect</strong> when its divisors below <span class="m" dir="ltr">\(n\)</span> add up to <span class="m" dir="ltr">\(n\)</span>, i.e. <span class="m" dir="ltr">\(\sigma(n)=2n\)</span>.</p>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\(n\)</span> perfect <span class="m" dir="ltr">\(\iff\displaystyle\sum_{k\mid n}\frac1k=2\)</span>.</p>
+<p><strong>Corollary.</strong> No proper divisor of a perfect number is perfect.</p>
+<p><strong>Lemma.</strong> <span class="m" dir="ltr">\(\gcd(p^{k-1},p^k-1)=1\)</span>.</p>
+<p><strong>Euclid.</strong> <span class="m" dir="ltr">\(2^k-1\)</span> prime <span class="m" dir="ltr">\(\Rightarrow2^{k-1}(2^k-1)\)</span> perfect.</p>
+<p><strong>Proposition.</strong> <span class="m" dir="ltr">\(k\)</span> composite <span class="m" dir="ltr">\(\Rightarrow2^k-1\)</span> composite.</p>
+<p><strong>Euler.</strong> Every even perfect number is <span class="m" dir="ltr">\(2^{k-1}(2^k-1)\)</span> with <span class="m" dir="ltr">\(2^k-1\)</span> prime.</p>
+<p><strong>Lemma.</strong> <span class="m" dir="ltr">\(6^n\equiv6\pmod{10}\)</span>. <strong>Theorem.</strong> Even perfect numbers end in <span class="m" dir="ltr">\(6\)</span> or <span class="m" dir="ltr">\(8\)</span>.</p>
+</div><ul>
+<li><strong>Examples:</strong> <span class="m" dir="ltr">\(6=2(3)\)</span>, <span class="m" dir="ltr">\(28=2^2(7)\)</span>, <span class="m" dir="ltr">\(496=2^4(31)\)</span>, <span class="m" dir="ltr">\(8128=2^6(127)\)</span>.</li>
+<li>For <span class="m" dir="ltr">\(2^k-1\)</span> to be prime, <span class="m" dir="ltr">\(k\)</span> <strong>must</strong> be prime, but the converse is false: <span class="m" dir="ltr">\(2^{11}-1=2047=23\cdot89\)</span>.</li>
+<li><strong>The converse is false:</strong> not every number ending in 6 or 8 is perfect, e.g. <span class="m" dir="ltr">\(16\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">Definition <b>Euler's function φ</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(U(n)=\{x:1\le x\le n-1,\ \gcd(x,n)=1\}\)</span>, <span class="m" dir="ltr">\(\phi(n)=|U(n)|\)</span>.</p>
+<p><strong>Theorems.</strong> <span class="m" dir="ltr">\(\phi(n)=n-1\iff n\)</span> prime. <span class="m" dir="ltr">\(\qquad\phi(p^k)=p^k-p^{k-1}\)</span>.</p>
+<p><strong>Lemma 1.</strong> For coprime <span class="m" dir="ltr">\(a,b\)</span>: <span class="m" dir="ltr">\(r\)</span> is coprime to <span class="m" dir="ltr">\(ab\iff r\)</span> is coprime to <span class="m" dir="ltr">\(a\)</span> and to <span class="m" dir="ltr">\(b\)</span>.<br/><strong>Lemma 2.</strong> <span class="m" dir="ltr">\(a\equiv b\pmod m\Rightarrow\gcd(a,m)=\gcd(b,m)\)</span>.</p>
+<p><strong>Theorem.</strong> <span class="m" dir="ltr">\(\phi\)</span> is multiplicative, so for <span class="m" dir="ltr">\(n=\prod p_i^{k_i}\)</span>:</p>
+<p></p><div class="dm" dir="ltr">\[\phi(n)=\prod p_i^{k_i-1}(p_i-1)=n\prod_{p\mid n}\Big(1-\frac1p\Big).\]</div>
+<p><strong>Gauss.</strong> <span class="m" dir="ltr">\(\displaystyle\sum_{d\mid n}\phi(d)=n\)</span>.</p>
+</div><ul>
+<li><strong>Example:</strong> <span class="m" dir="ltr">\(\phi(360)=360\cdot\frac12\cdot\frac23\cdot\frac45=96\)</span>.</li>
+<li><strong>Properties:</strong> <span class="m" dir="ltr">\(\phi(n)\)</span> is even for every <span class="m" dir="ltr">\(n\ge3\)</span>. And <span class="m" dir="ltr">\(\phi(2n)=\phi(n)\)</span> if <span class="m" dir="ltr">\(n\)</span> is odd, and <span class="m" dir="ltr">\(\phi(2n)=2\phi(n)\)</span> if <span class="m" dir="ltr">\(n\)</span> is even. And <span class="m" dir="ltr">\(\sigma(p)+\phi(p)=p\,d(p)\)</span> for a prime <span class="m" dir="ltr">\(p\)</span>.</li>
+<li><strong>Finding all <span class="m" dir="ltr">\(n\)</span> with <span class="m" dir="ltr">\(\phi(n)=k\)</span>:</strong> every <span class="m" dir="ltr">\(p\mid n\)</span> satisfies <span class="m" dir="ltr">\((p-1)\mid k\)</span>. Collect the possible primes and try.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">Theorem <b>Lagrange and Euler's theorem</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Lagrange.</strong> In a finite group <span class="m" dir="ltr">\(G\)</span>, <span class="m" dir="ltr">\(|H|\)</span> divides <span class="m" dir="ltr">\(|G|\)</span> for every subgroup <span class="m" dir="ltr">\(H\)</span>.<br/><strong>Corollary 1.</strong> <span class="m" dir="ltr">\(|a|\)</span> divides <span class="m" dir="ltr">\(|G|\)</span>. <span class="m" dir="ltr">\(\quad\)</span> <strong>Corollary 2.</strong> <span class="m" dir="ltr">\(a^{|G|}=e\)</span>.</p>
+<p><strong>Definitions.</strong> <strong>Canonical reduced residues</strong> mod <span class="m" dir="ltr">\(n\)</span>: the elements of <span class="m" dir="ltr">\(U(n)\)</span>. <strong>Reduced residue system</strong>: <span class="m" dir="ltr">\(\phi(n)\)</span> pairwise incongruent integers, each coprime to <span class="m" dir="ltr">\(n\)</span>.</p>
+<p><strong>Theorem.</strong> If <span class="m" dir="ltr">\(\gcd(a,n)=1\)</span> and <span class="m" dir="ltr">\(\{r_i\}\)</span> is a reduced residue system, so is <span class="m" dir="ltr">\(\{ar_i\}\)</span>.</p>
+<p><strong>Euler's Theorem.</strong> <span class="m" dir="ltr">\(\gcd(a,n)=1\Rightarrow a^{\phi(n)}\equiv1\pmod n\)</span>.</p>
+</div><ul>
+<li><strong>Two proofs:</strong> (1) with groups: <span class="m" dir="ltr">\(|U(n)|=\phi(n)\)</span> then Corollary 2. (2) by multiplying the reduced residues <span class="m" dir="ltr">\(ar_1\cdots ar_{\phi(n)}\equiv r_1\cdots r_{\phi(n)}\)</span> then cancelling.</li>
+<li><strong>Fermat is a special case of Euler:</strong> <span class="m" dir="ltr">\(\phi(p)=p-1\)</span>.</li>
+<li><strong>The last two digits = the remainder <span class="m" dir="ltr">\(\pmod{100}\)</span></strong>, and <span class="m" dir="ltr">\(\phi(100)=40\)</span>. Example: <span class="m" dir="ltr">\(7^{2026}\equiv49\pmod{100}\)</span>.</li>
+<li><strong>To prove <span class="m" dir="ltr">\(a^k\equiv1\pmod n\)</span> for every <span class="m" dir="ltr">\(a\)</span> relatively prime to <span class="m" dir="ltr">\(n\)</span>:</strong> factor <span class="m" dir="ltr">\(n\)</span> into relatively prime factors, and check that <span class="m" dir="ltr">\(\phi\)</span> for each factor divides <span class="m" dir="ltr">\(k\)</span>.</li>
+</ul>
+</div></section><h2 id="i5"><span class="n">5</span>Unit 5 · Order, Primitive Roots and the Legendre Symbol</h2>
+<section class="box def"><div class="lab">Definition <b>The order ord</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> For <span class="m" dir="ltr">\(\gcd(a,m)=1\)</span>, <span class="m" dir="ltr">\(\mathrm{ord}_m(a)\)</span> is the least <span class="m" dir="ltr">\(h\ge1\)</span> with <span class="m" dir="ltr">\(a^h\equiv1\pmod m\)</span>.</p>
+<p><strong>Theorem 1.</strong> <span class="m" dir="ltr">\(a^S\equiv1\iff\mathrm{ord}_m(a)\mid S\)</span>.<br/><strong>Theorem 2.</strong> <span class="m" dir="ltr">\(a^s\equiv a^t\iff s\equiv t\pmod{\mathrm{ord}_m(a)}\)</span>.<br/><strong>Note.</strong> <span class="m" dir="ltr">\(\mathrm{ord}_m(a)\mid\phi(m)\)</span>; <span class="m" dir="ltr">\(\mathrm{ord}_m(1)=1\)</span>; <span class="m" dir="ltr">\(\mathrm{ord}_m(-1)=2\)</span> for <span class="m" dir="ltr">\(m&gt;2\)</span>.</p>
+</div><ul>
+<li><strong>To compute the order:</strong> try <strong>only the divisors of <span class="m" dir="ltr">\(\phi(m)\)</span></strong> from smallest to largest. Example: <span class="m" dir="ltr">\(\mathrm{ord}_7(2)=3\)</span> because <span class="m" dir="ltr">\(2^3=8\equiv1\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">Definition <b>Primitive roots</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> <span class="m" dir="ltr">\(a\)</span> is a <strong>primitive root</strong> mod <span class="m" dir="ltr">\(m\)</span> when <span class="m" dir="ltr">\(\mathrm{ord}_m(a)=\phi(m)\)</span>; then its powers run through all classes coprime to <span class="m" dir="ltr">\(m\)</span>.</p>
+<p></p><div class="dm" dir="ltr">\[\mathrm{ord}_m(a^k)=\frac{\mathrm{ord}_m(a)}{\gcd(\mathrm{ord}_m(a),k)}.\]</div>
+<p><strong>Result.</strong> For a primitive root <span class="m" dir="ltr">\(a\)</span>: <span class="m" dir="ltr">\(a^k\)</span> is a primitive root <span class="m" dir="ltr">\(\iff\gcd(k,\phi(m))=1\)</span>.</p>
+<p><strong>Fact.</strong> A prime <span class="m" dir="ltr">\(p\)</span> has exactly <span class="m" dir="ltr">\(\phi(p-1)\)</span> primitive roots.</p>
+<p><strong>Primitive-root test.</strong> <span class="m" dir="ltr">\(a\)</span> is a primitive root mod <span class="m" dir="ltr">\(m\)</span> <span class="m" dir="ltr">\(\iff a^{\phi(m)/q}\not\equiv1\pmod m\)</span> for <strong>every prime</strong> <span class="m" dir="ltr">\(q\mid\phi(m)\)</span>.</p>
+</div><ul>
+<li><strong>Example:</strong> <span class="m" dir="ltr">\(\mathrm{ord}_7(3)=6=\phi(7)\)</span>, so <span class="m" dir="ltr">\(3\)</span> is a primitive root of 7.</li>
+<li><strong>Watch out:</strong> this test is <strong>not</strong> Euler's criterion for quadratic residues (below), even though some references name both after Euler.</li>
+</ul>
+</div></section><section class="box thm"><div class="lab">Theorem <b>Quadratic congruences and Euler's criterion</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Note.</strong> <span class="m" dir="ltr">\(x^2\equiv0\pmod p\iff x\equiv0\)</span>.</p>
+<p><strong>Remark.</strong> Solutions of <span class="m" dir="ltr">\(x^2\equiv a\pmod p\)</span> come in pairs <span class="m" dir="ltr">\(r,\ p-r\)</span>.</p>
+<p><strong>Theorem.</strong> For an odd prime <span class="m" dir="ltr">\(p\nmid a\)</span>, <span class="m" dir="ltr">\(x^2\equiv a\pmod p\)</span> has <strong>two</strong> solutions or <strong>none</strong>.<br/>(<strong>Not</strong> for composite moduli: <span class="m" dir="ltr">\(x^2\equiv1\pmod8\)</span> has 4 solutions.)</p>
+<p><strong>Euler's Criterion.</strong> For an odd prime <span class="m" dir="ltr">\(p\nmid a\)</span>: solvable <span class="m" dir="ltr">\(\iff a^{\frac{p-1}2}\equiv1\)</span>; not solvable <span class="m" dir="ltr">\(\iff a^{\frac{p-1}2}\equiv-1\pmod p\)</span>.</p>
+</div><ul>
+<li><strong><span class="m" dir="ltr">\(Ax^2+Bx+C\equiv0\pmod p\)</span>:</strong> multiply by the inverse of <span class="m" dir="ltr">\(A\)</span>, then complete the square (make the coefficient of <span class="m" dir="ltr">\(x\)</span> even by adding <span class="m" dir="ltr">\(p\)</span> if needed), so it becomes <span class="m" dir="ltr">\((x+h)^2\equiv k\)</span>.</li>
+<li><strong>Example:</strong> <span class="m" dir="ltr">\(x^2\equiv2\pmod7\)</span> has the solutions <span class="m" dir="ltr">\(x\equiv3,4\)</span>.</li>
+</ul>
+</div></section><section class="box def"><div class="lab">Definition <b>The Legendre symbol and quadratic reciprocity</b></div><div class="in"><div class="en" dir="ltr"><p><strong>Definition.</strong> For an odd prime <span class="m" dir="ltr">\(p\nmid a\)</span>: <span class="m" dir="ltr">\((a|p)=+1\)</span> if <span class="m" dir="ltr">\(a\)</span> is a quadratic residue mod <span class="m" dir="ltr">\(p\)</span>, and <span class="m" dir="ltr">\(-1\)</span> otherwise.</p>
+<p><strong>Rules.</strong> (A) <span class="m" dir="ltr">\(a\equiv b\Rightarrow(a|p)=(b|p)\)</span>. (B) <span class="m" dir="ltr">\((a^2|p)=1\)</span>. (C) <span class="m" dir="ltr">\((ab|p)=(a|p)(b|p)\)</span>.</p>
+<p><span class="m" dir="ltr">\((-1|p)=+1\)</span> for <span class="m" dir="ltr">\(p\equiv1\pmod4\)</span>; <span class="m" dir="ltr">\(\ -1\)</span> for <span class="m" dir="ltr">\(p\equiv3\pmod4\)</span>.</p>
+<p><span class="m" dir="ltr">\((2|p)=+1\)</span> for <span class="m" dir="ltr">\(p\equiv\pm1\pmod8\)</span>; <span class="m" dir="ltr">\(\ -1\)</span> for <span class="m" dir="ltr">\(p\equiv\pm3\pmod8\)</span>.</p>
+<p><strong>Quadratic Reciprocity.</strong> For odd primes <span class="m" dir="ltr">\(p\ne q\)</span>: <span class="m" dir="ltr">\((p|q)=-(q|p)\)</span> if <span class="m" dir="ltr">\(p\equiv q\equiv3\pmod4\)</span>, and <span class="m" dir="ltr">\((p|q)=(q|p)\)</span> otherwise.</p>
+</div><section class="box steps"><div class="lab">Steps to understand <b>The steps for computing <span class="m" dir="ltr">\((a|p)\)</span></b></div><div class="in"><ol>
+<li>Reduce <span class="m" dir="ltr">\(a\)</span> modulo <span class="m" dir="ltr">\(p\)</span> (property A). You may use a negative remainder.</li>
+<li>Factor <span class="m" dir="ltr">\(a\)</span> into <span class="m" dir="ltr">\((-1)\)</span>, <span class="m" dir="ltr">\(2\)</span> and odd primes (property C), and remove the squares (property B).</li>
+<li>Compute <span class="m" dir="ltr">\((-1|p)\)</span> and <span class="m" dir="ltr">\((2|p)\)</span> with their rules.</li>
+<li>Flip each <span class="m" dir="ltr">\((q|p)\)</span> with quadratic reciprocity, then repeat from step 1.</li>
+</ol>
+</div></section><ul>
+<li><strong>Example:</strong> <span class="m" dir="ltr">\((3|7)\)</span>: <span class="m" dir="ltr">\(3\equiv7\equiv3\pmod4\)</span> ⇒ <span class="m" dir="ltr">\((3|7)=-(7|3)=-(1|3)=-1\)</span>. And <span class="m" dir="ltr">\((2|7)=1\)</span> because <span class="m" dir="ltr">\(7\equiv7\pmod8\)</span>.</li>
+</ul>
+</div></section><h2 id="i6"><span class="n">6</span>Which Theorem Do I Use?</h2>
+<section class="box concept"><div class="lab">Concept <b>Type of question ⇒ the tool</b></div><div class="in"><ul>
+<li><strong>Find <span class="m" dir="ltr">\(\gcd\)</span> and write it as <span class="m" dir="ltr">\(ax+by\)</span></strong> ⇒ the Euclidean algorithm + back substitution.</li>
+<li><strong>Solve <span class="m" dir="ltr">\(ax+by=c\)</span> or find the positive solutions</strong> ⇒ <span class="m" dir="ltr">\(d\mid c\)</span>? Then the general solution, then the inequalities.</li>
+<li><strong><span class="m" dir="ltr">\(ax\equiv b\pmod m\)</span></strong> ⇒ <span class="m" dir="ltr">\(d=\gcd(a,m)\)</span>, and <span class="m" dir="ltr">\(d\mid b\)</span>? Then <span class="m" dir="ltr">\(d\)</span> solutions.</li>
+<li><strong>A system of congruences</strong> ⇒ CRT.</li>
+<li><strong>The remainder of <span class="m" dir="ltr">\(a^k\)</span> modulo a prime</strong> ⇒ Fermat: the exponent modulo <span class="m" dir="ltr">\(p-1\)</span>.</li>
+<li><strong>The remainder of <span class="m" dir="ltr">\(a^k\)</span> modulo a composite number, or the last two digits</strong> ⇒ Euler: the exponent modulo <span class="m" dir="ltr">\(\phi(n)\)</span>, or split the modulus and use CRT.</li>
+<li><strong>The remainder of <span class="m" dir="ltr">\(a^{b^c}\)</span> (a tower of exponents)</strong> ⇒ reduce the top exponent first: <span class="m" dir="ltr">\(b^c\pmod{p-1}\)</span> or <span class="m" dir="ltr">\(\pmod{\phi(n)}\)</span>.</li>
+<li><strong><span class="m" dir="ltr">\((p-1)!\)</span>, <span class="m" dir="ltr">\((p-2)!\)</span> or any factorial close to <span class="m" dir="ltr">\(p\)</span></strong> ⇒ Wilson.</li>
+<li><strong><span class="m" dir="ltr">\(d(n)\)</span>, <span class="m" dir="ltr">\(\sigma(n)\)</span> or <span class="m" dir="ltr">\(\phi(n)\)</span></strong> ⇒ factor <span class="m" dir="ltr">\(n\)</span> first, then the formula.</li>
+<li><strong>Find <span class="m" dir="ltr">\(n\)</span> with <span class="m" dir="ltr">\(d(n)=k\)</span> or <span class="m" dir="ltr">\(\phi(n)=k\)</span></strong> ⇒ factor <span class="m" dir="ltr">\(k\)</span> and try the cases.</li>
+<li><strong>Is <span class="m" dir="ltr">\(n\)</span> a perfect number?</strong> ⇒ <span class="m" dir="ltr">\(\sigma(n)=2n\)</span>, or the Euclid–Euler form for even numbers.</li>
+<li><strong><span class="m" dir="ltr">\(\mathrm{ord}_m(a)\)</span></strong> ⇒ only the divisors of <span class="m" dir="ltr">\(\phi(m)\)</span>.</li>
+<li><strong>Is <span class="m" dir="ltr">\(a\)</span> a primitive root? Or how many primitive roots?</strong> ⇒ the test <span class="m" dir="ltr">\(a^{\phi(m)/q}\)</span>, and the number <span class="m" dir="ltr">\(\phi(p-1)\)</span>.</li>
+<li><strong>Does <span class="m" dir="ltr">\(x^2\equiv a\pmod p\)</span> have a solution?</strong> ⇒ the Legendre symbol (or Euler's criterion), then find the two solutions <span class="m" dir="ltr">\(r\)</span> and <span class="m" dir="ltr">\(p-r\)</span>.</li>
+<li><strong>Prove <span class="m" dir="ltr">\(m\mid f(n)\)</span> for every <span class="m" dir="ltr">\(n\)</span></strong> ⇒ cases modulo <span class="m" dir="ltr">\(m\)</span>, or induction, or Fermat.</li>
+<li><strong>Prove <span class="m" dir="ltr">\(\gcd=1\)</span></strong> ⇒ a linear combination equal to 1.</li>
+</ul>
+</div></section><h2 id="i7"><span class="n">7</span>Mistakes That Cost Marks</h2>
+<section class="box warn"><div class="lab">Common mistakes</div><div class="in"><ul>
+<li><strong>Fermat needs <span class="m" dir="ltr">\(p\nmid a\)</span>, and Euler needs <span class="m" dir="ltr">\(\gcd(a,n)=1\)</span>.</strong> Write the condition in your solution; it earns a mark.</li>
+<li><strong>The exponent is reduced modulo <span class="m" dir="ltr">\(p-1\)</span> (or <span class="m" dir="ltr">\(\phi(n)\)</span>), not modulo <span class="m" dir="ltr">\(p\)</span>.</strong></li>
+<li><strong>Cancellation in a congruence changes the modulus to <span class="m" dir="ltr">\(\frac md\)</span></strong> unless the factor is relatively prime to <span class="m" dir="ltr">\(m\)</span>.</li>
+<li><strong>A linear congruence has <span class="m" dir="ltr">\(d\)</span> solutions modulo <span class="m" dir="ltr">\(m\)</span>:</strong> write them all; do not stop at one solution modulo <span class="m" dir="ltr">\(\frac md\)</span>.</li>
+<li><strong>The general solution of a Diophantine equation:</strong> the coefficients <span class="m" dir="ltr">\(\frac bd\)</span> and <span class="m" dir="ltr">\(\frac ad\)</span> (divided by <span class="m" dir="ltr">\(d\)</span>), and the two signs are opposite.</li>
+<li><strong>CRT needs pairwise relatively prime moduli, and the answer is modulo <span class="m" dir="ltr">\(M\)</span>.</strong> Check by substitution.</li>
+<li><strong><span class="m" dir="ltr">\(d(n)\)</span> counts 1 and <span class="m" dir="ltr">\(n\)</span>, and <span class="m" dir="ltr">\(\sigma(n)\)</span> includes <span class="m" dir="ltr">\(n\)</span>.</strong> So a perfect number satisfies <span class="m" dir="ltr">\(\sigma(n)=2n\)</span>, not <span class="m" dir="ltr">\(\sigma(n)=n\)</span>.</li>
+<li><strong>Multiplicative functions:</strong> <span class="m" dir="ltr">\(f(mn)=f(m)f(n)\)</span> <strong>only</strong> if <span class="m" dir="ltr">\(\gcd(m,n)=1\)</span>.</li>
+<li><strong><span class="m" dir="ltr">\(\phi(p^k)=p^k-p^{k-1}\)</span></strong>, not <span class="m" dir="ltr">\(p^k-1\)</span>.</li>
+<li><strong>1 is not prime.</strong> And <span class="m" dir="ltr">\(p\mid ab\Rightarrow p\mid a\)</span> or <span class="m" dir="ltr">\(p\mid b\)</span> hold only for a prime.</li>
+<li><strong>Wilson:</strong> <span class="m" dir="ltr">\((p-1)!\equiv-1\)</span>, i.e. the remainder is <span class="m" dir="ltr">\(p-1\)</span>, not <span class="m" dir="ltr">\(1\)</span>.</li>
+<li><strong>The Legendre symbol is defined only for an odd prime <span class="m" dir="ltr">\(p\)</span> and <span class="m" dir="ltr">\(p\nmid a\)</span>.</strong> And the sign flips under reciprocity <strong>only</strong> if both are <span class="m" dir="ltr">\(\equiv3\pmod4\)</span>.</li>
+<li><strong>The order is the smallest positive exponent:</strong> do not stop at the first exponent that gives 1 unless you have tried all the smaller divisors.</li>
+<li><strong>A remainder is always between <span class="m" dir="ltr">\(0\)</span> and <span class="m" dir="ltr">\(m-1\)</span>:</strong> convert a negative remainder in the final answer.</li>
+<li><strong>In proofs:</strong> when you write <span class="m" dir="ltr">\(b=a(\dots)\)</span>, state that what is in the brackets <strong>is an integer</strong>, and finish with <span class="m" dir="ltr">\(\blacksquare\)</span>.</li>
+</ul>
+</div></section></main>
+<script>(function(){var r=document.documentElement,b=document.querySelector('.theme');
+function cur(){return r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+function lab(){b.textContent=cur()==='dark'?'☀ Light mode':'☾ Dark mode'}
+b.onclick=function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('nt-theme',n)}catch(e){}lab()};
+lab();try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',lab)}catch(e){}})();</script>
+<script>(function(){
+var LV=[[90,'Excellent','You have mastered it. Move on to the next lesson.'],[70,'Very good','Review only the questions you got wrong, then move on.'],[50,'Acceptable','Reread the explanation and the examples, then retake the quiz.'],[0,'Needs review','Redo the whole lesson, answer “Check yourself”, then retake the quiz.']];
+document.querySelectorAll('[data-quiz]').forEach(function(z){
+ var qs=z.querySelectorAll('.qq'),chk=z.querySelector('.qcheck'),rst=z.querySelector('.qreset'),res=z.querySelector('.qres');
+ chk.onclick=function(){var c=0;qs.forEach(function(q){var s=q.querySelector('input:checked'),a=q.dataset.a;q.classList.remove('ok','bad');
+  var good=s&&s.value===a;if(good)c++;q.classList.add(good?'ok':'bad');q.querySelector('.qe').hidden=false;
+  q.querySelectorAll('.qopt').forEach(function(l,j){l.classList.toggle('right',String(j)===a);l.classList.toggle('wrong',!!s&&s.value===String(j)&&!good)});});
+  var p=Math.round(100*c/qs.length),L=LV.find(function(x){return p>=x[0]});
+  res.hidden=false;res.className='qres lv'+LV.indexOf(L);res.innerHTML='<div class="qscore">'+c+' / '+qs.length+' <small>('+p+'%)</small></div><div class="qlv">Level: <b>'+L[1]+'</b></div><div>'+L[2]+'</div>';
+  chk.hidden=true;rst.hidden=false;res.scrollIntoView({block:'nearest',behavior:'smooth'});};
+ rst.onclick=function(){qs.forEach(function(q){q.classList.remove('ok','bad');q.querySelector('.qe').hidden=true;q.querySelectorAll('input').forEach(function(i){i.checked=false});q.querySelectorAll('.qopt').forEach(function(l){l.classList.remove('right','wrong')});});res.hidden=true;chk.hidden=false;rst.hidden=true;};
+});
+document.querySelectorAll('.mindw').forEach(function(w){var inp=w.querySelector('.msearch'),none=w.querySelector('.mnone');
+ var norm=function(s){return (s||'').toLowerCase().replace(/[ً-ْ]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي')};
+ inp.oninput=function(){var q=norm(inp.value.trim()),any=false;
+  w.querySelectorAll('.mind li').forEach(function(li){li.classList.remove('hit','dim')});
+  if(!q){none.hidden=true;return}
+  w.querySelectorAll('.mind li').forEach(function(li){var own=li.cloneNode(true);own.querySelectorAll('ul').forEach(function(u){u.remove()});
+   if(norm(own.textContent).indexOf(q)>-1){li.classList.add('hit');any=true}});
+  w.querySelectorAll('.mind li').forEach(function(li){if(!li.classList.contains('hit')&&!li.querySelector('.hit')&&!li.closest('.hit'))li.classList.add('dim')});
+  none.hidden=any;};});
+})();</script>
+</body></html>
