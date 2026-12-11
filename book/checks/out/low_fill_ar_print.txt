@@ -1,0 +1,2 @@
+576 pages checked; exempt (cover/title/dividers): [0, 1, 18, 497, 531]
+low-fill pages (content ends above 30%): 0

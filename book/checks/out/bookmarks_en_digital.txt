@@ -1,0 +1,124 @@
+Cover  -> page 0
+Title and copyright  -> page 1
+Preface  -> page 3
+How to Use This Book and Contents  -> page 4
+Part One: The Five Units  -> page 20
+  Unit 1: The Integers  -> page 21
+    Lesson 1: Integers and Divisibility  -> page 25
+    Lesson 2: The Well-Ordering Principle and the Division Algorithm  -> page 35
+    Lesson 3: The Greatest Common Divisor and the Euclidean Algorithm (gcd)  -> page 47
+    Lesson 4: Writing gcd as a Linear Combination ax + by, and Its Consequences  -> page 56
+    Lesson 5: The Least Common Multiple (lcm) and More Facts about gcd  -> page 69
+    Lesson 6: Relatively Prime Numbers  -> page 77
+    Lesson 7: Prime and Composite Numbers  -> page 87
+    Lesson 8: The Fundamental Theorem of Arithmetic (Unique Factorization)  -> page 99
+    Lesson 9: Perfect Squares and Factoring Tricks  -> page 110
+    Lesson 10: Linear Diophantine Equations in Two Variables ax + by = c  -> page 122
+    Lesson 11: The gcd of More than Two Numbers, and Equations in More than Two Variables  -> page 138
+    Unit 1 Test  -> page 150
+  Unit 2: Congruences  -> page 153
+    Lesson 1: The Definition of Congruence, and Remainders  -> page 157
+    Lesson 2: Properties of Congruence (Lemma 2.1)  -> page 166
+    Lesson 3: Remainders of Large Powers  -> page 173
+    Lesson 4: Proving Divisibility for Every n  -> page 184
+    Lesson 5: Proof by Cases Using Congruences  -> page 193
+    Lesson 6: Divisibility by 9  -> page 204
+    Lesson 7: Cancellation (Division) in Congruences, and Congruence Modulo an lcm  -> page 210
+    Lesson 8: Linear Congruences ax ≡ b (mod m)  -> page 218
+    Lesson 9: The Chinese Remainder Theorem  -> page 231
+    Unit 2 Test  -> page 247
+  Unit 3: Fermat, Wilson and Divisor Functions  -> page 250
+    Lesson 1: The Residue Lemma (Lemma 3.1) and \gcd(p,(p − 1)!)  -> page 254
+    Lesson 2: Fermat's Little Theorem and Computing Remainders  -> page 263
+    Lesson 3: Proofs Using Fermat  -> page 277
+    Lesson 4: The Equation x² ≡ 1 (mod p), the Set U(p), and Wilson's Theorem  -> page 285
+    Lesson 5: Applications of Wilson's Theorem  -> page 295
+    Lesson 6: The Divisor Functions d(n) and σ(n)  -> page 307
+    Lesson 7: Multiplicative Functions  -> page 316
+    Lesson 8: Problems on d(n) and σ(n) (Finding n, Primes, Squares, the Product of the Divisors)  -> page 323
+    Unit 3 Test  -> page 334
+  Unit 4: Perfect Numbers and Euler's Function  -> page 337
+    Lesson 1: Perfect Numbers  -> page 341
+    Lesson 2: Euclid's Theorem and Mersenne Numbers (2ᵏ − 1)  -> page 349
+    Lesson 3: The Form of Every Even Perfect Number, and Why It Ends in 6 or 8  -> page 358
+    Lesson 4: Euler's Function φ(n): the Definition and φ(pⁿ)  -> page 366
+    Lesson 5: φ Is Multiplicative, the General Formula, and Σφ(d) = n  -> page 373
+    Lesson 6: More Properties of φ  -> page 382
+    Lesson 7: Groups, Lagrange's Theorem and Euler's Theorem (the First Proof)  -> page 390
+    Lesson 8: The Reduced Residue System and Euler's Theorem (the Second Proof)  -> page 397
+    Lesson 9: Applications of Euler's Theorem  -> page 404
+    Unit 4 Test  -> page 417
+  Unit 5: Primitive Roots and Quadratic Residues  -> page 420
+    Lesson 1: The Order of a Number ordₘ(a)  -> page 424
+    Lesson 2: Primitive Roots  -> page 434
+    Lesson 3: The Primitive-Root Test  -> page 443
+    Lesson 4: Quadratic Congruences Ax² + Bx + C ≡ 0 (mod p)  -> page 451
+    Lesson 5: Euler's Criterion for Quadratic Residues  -> page 460
+    Lesson 6: The Legendre Symbol and Its Properties  -> page 469
+    Lesson 7: (−1|p) and (2|p)  -> page 477
+    Lesson 8: The Law of Quadratic Reciprocity  -> page 485
+    Unit 5 Test  -> page 500
+Part Two: Review  -> page 503
+  Final Review Summary  -> page 504
+    1. Systems of Congruences (CRT)  -> page 505
+    2. The Legendre Symbol for a Large Prime  -> page 505
+    3. Perfect Numbers  -> page 506
+    4. Primitive Roots  -> page 507
+    5. Products Using Wilson  -> page 507
+    6. The Function φ  -> page 508
+    7. Nested Exponents (Euler)  -> page 509
+    8. d(n) = k and Facts about σ and d  -> page 509
+    9. Bonus: Short Proofs from Unit 1  -> page 509
+    A List of Proofs to Memorize (in Order of Importance)  -> page 510
+  Key Proofs  -> page 511
+    1. Euclid: Even Perfect Numbers  -> page 511
+    2. An Even Perfect Number Ends in 6 or 8  -> page 511
+    3. The Primitive-Root Test  -> page 512
+    4. Wilson Squares  -> page 512
+    5. The Half-Factorial when p ≡ 3 (mod 4)  -> page 513
+    6. The Value of φ(2n)  -> page 513
+    7. When Is n = 2φ(n)?  -> page 513
+    8. 12 Has No Primitive Root  -> page 514
+    9. 2ᵏ − 1 Prime Implies k Prime  -> page 514
+    10. Wilson  -> page 514
+    11. Fermat  -> page 515
+    12. The Order Divides Every Exponent That Gives 1  -> page 515
+    13. Perfect Numbers and the Sum of Reciprocals  -> page 515
+    14. n⁴ + 4 Is Composite  -> page 516
+    15. The Product of Four Consecutive Numbers Plus 1  -> page 516
+    16. A Linear Combination Equal to 1  -> page 516
+  Answer Templates  -> page 517
+    1. CRT: a System of Congruences with Coefficients  -> page 517
+    2. The Legendre Symbol for a Large Prime  -> page 518
+    3. Wilson: Products  -> page 519
+    4. Primitive Roots  -> page 519
+    5. Perfect Numbers  -> page 520
+    6. The Function φ  -> page 521
+    7. Nested Exponents (Euler)  -> page 521
+    8. Bonus: Unit 1 Proofs  -> page 522
+  Formula Sheet  -> page 523
+    Unit 1 · Divisibility, gcd and Primes  -> page 523
+    Unit 2 · Congruences and CRT  -> page 527
+    Unit 3 · Fermat, Wilson, d(n) and σ(n)  -> page 529
+    Unit 4 · Perfect Numbers, φ and Euler's Theorem  -> page 532
+    Unit 5 · Order, Primitive Roots and the Legendre Symbol  -> page 533
+    Which Theorem Do I Use?  -> page 535
+    Common Mistakes to Avoid  -> page 536
+Part Three: Exams  -> page 537
+  Solved Sample Final Exams  -> page 538
+    Sample Final Exam A  -> page 539
+    Sample Final Exam B  -> page 542
+    Sample Final Exam C  -> page 546
+    Sample Final Exam D  -> page 549
+  Practice Exams  -> page 554
+    Practice Exam 1  -> page 554
+    Practice Exam 2  -> page 557
+    Practice Exam 3  -> page 560
+    Practice Exam 4  -> page 562
+    Practice Exam 5  -> page 565
+    Practice Exam 6  -> page 567
+    Practice Exam 7  -> page 569
+    Practice Exam 8  -> page 572
+Glossary (Arabic–English)  -> page 575
+References  -> page 577
+Index  -> page 578

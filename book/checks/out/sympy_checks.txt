@@ -1,0 +1,1331 @@
+1409 is prime
+330 squarefree
+(2|1409)=1
+(2|3)=-1
+(3|1409)=-1
+(-1|5)
+(5|1409)=1
+(11|1409)=1
+(330|1409)=-1
+97! mod 101 = 17
+gcd(5,12)=1
+5*3 = 3 mod 12
+gcd(3,17)=1
+3*7 = 4 mod 17
+gcd(12,13)=1
+gcd(12,17)=1
+gcd(13,17)=1
+inverse of 5 mod 12 is 5
+inverse of 9 mod 13 is 3
+inverse of 3 mod 17 is 6
+5*891 = 3 mod 12
+1*891 = 7 mod 13
+3*891 = 4 mod 17
+CRT solution 891 mod 2652
+phi(70560)=16128
+28 = 4 mod 6
+496 = 4 mod 6
+8128 = 4 mod 6
+33550336 = 4 mod 6
+a^4=1 mod 20
+orders mod 20
+gcd(7,100)=1
+gcd(9,40)=1
+9^2 mod 40 = 1
+7^9 mod 100 = 7
+7^(9^11) mod 100 = 7
+7(5n+3)-5(7n+4)=1
+2^17-1 prime
+8589869056 perfect
+gcd(4,9)=1
+4*7 = 1 mod 9
+gcd(3,10)=1
+3*9 = 7 mod 10
+gcd(9,10)=1
+gcd(9,7)=1
+gcd(10,7)=1
+inverse of 7 mod 9 is 4
+inverse of 3 mod 10 is 7
+4*79 = 1 mod 9
+3*79 = 7 mod 10
+1*79 = 2 mod 7
+CRT solution 79 mod 630
+2^4 mod 29 = 16
+2^14 mod 29 = 28
+2^14 != 1 mod 29
+2^4 != 1 mod 29
+2 primitive root mod 29
+primitive roots mod 29 = [2, 3, 8, 10, 11, 14, 15, 18, 19, 21, 26, 27]
+count of primitive roots
+1153 is prime
+455 squarefree
+(2|3)=-1
+(3|5)=-1
+(3|5)=-1
+(5|1153)=-1
+(2|5)=-1
+(5|7)=-1
+(5|7)=-1
+(7|1153)=-1
+(13|1153)=1
+(455|1153)=1
+14!^2 = -1 mod 29
+phi(5*10)
+phi(5*25)
+phi(5*7)
+phi(5*35)
+phi(5*50)
+phi checks
+d(2048)=12
+d(96)=12
+d(72)=12
+d(60)=12
+smallest with d=12
+n^4+324 n=1
+n^4+324 n=2
+n^4+324 n=3
+n^4+324 n=4
+n^4+324 n=5
+n^4+324 n=6
+n^4+324 n=7
+n^4+324 n=8
+n^4+324 n=9
+n^4+324 n=10
+n^4+324 n=11
+n^4+324 n=12
+n^4+324 n=13
+n^4+324 n=14
+n^4+324 n=15
+n^4+324 n=16
+n^4+324 n=17
+n^4+324 n=18
+n^4+324 n=19
+n^4+324 n=20
+n^4+324 n=21
+n^4+324 n=22
+n^4+324 n=23
+n^4+324 n=24
+n^4+324 n=25
+n^4+324 n=26
+n^4+324 n=27
+n^4+324 n=28
+n^4+324 n=29
+n^4+324 n=30
+n^4+324 n=31
+n^4+324 n=32
+n^4+324 n=33
+n^4+324 n=34
+n^4+324 n=35
+n^4+324 n=36
+n^4+324 n=37
+n^4+324 n=38
+n^4+324 n=39
+phi(13)=12
+phi(21)=12
+phi(26)=12
+phi(28)=12
+phi(36)=12
+phi(42)=12
+phi(n)=12 complete
+1597 is prime
+910 squarefree
+(2|1597)=-1
+(2|5)=-1
+(5|1597)=-1
+(7|1597)=1
+(2|11)=-1
+(11|13)=-1
+(11|13)=-1
+(13|1597)=-1
+(910|1597)=-1
+gcd(2,9)=1
+2*7 = 5 mod 9
+gcd(7,11)=1
+7*8 = 1 mod 11
+gcd(9,11)=1
+gcd(9,14)=1
+gcd(11,14)=1
+inverse of 5 mod 11 is 9
+2*745 = 5 mod 9
+7*745 = 1 mod 11
+1*745 = 3 mod 14
+CRT solution 745 mod 1386
+25! mod 29 = 5
+6(p-4)! = 1 mod 5
+6(p-4)! = 1 mod 7
+6(p-4)! = 1 mod 11
+6(p-4)! = 1 mod 13
+6(p-4)! = 1 mod 29
+2^23-1 = 47*178481
+2^22(2^23-1) not perfect
+3^10 mod 31 = 25
+3^6 mod 31 = 16
+3^15 mod 31 = 30
+3^15 != 1 mod 31
+3^10 != 1 mod 31
+3^6 != 1 mod 31
+3 primitive root mod 31
+phi(30)=8
+gcd(2,25)=1
+gcd(3,20)=1
+3^4 mod 20 = 1
+2^7 mod 25 = 3
+2^(3^2027) mod 25 = 3
+gcd(5,7)=1
+5*6 = 2 mod 7
+gcd(3,11)=1
+3*9 = 5 mod 11
+gcd(2,15)=1
+2*11 = 7 mod 15
+gcd(7,11)=1
+gcd(7,15)=1
+gcd(11,15)=1
+inverse of 4 mod 7 is 2
+inverse of 6 mod 11 is 2
+inverse of 2 mod 15 is 8
+5*251 = 2 mod 7
+3*251 = 5 mod 11
+2*251 = 7 mod 15
+CRT solution 251 mod 1155
+56896 abundant
+sigma(56896)
+1879 is prime
+286 squarefree
+(2|1879)=1
+(11|1879)=-1
+(-1|7)
+(7|13)=-1
+(7|13)=-1
+(13|1879)=-1
+(286|1879)=1
+3^10 mod 50 = 49
+3^4 mod 50 = 31
+3^10 != 1 mod 50
+3^4 != 1 mod 50
+3 primitive root mod 50
+(p-1)! = p-1 mod 3
+(p-1)! = p-1 mod 10
+(p-1)! = p-1 mod 21
+(p-1)! = p-1 mod 55
+(p-1)! = p-1 mod 78
+(p-1)! = p-1 mod 136
+(p-1)! = p-1 mod 171
+(p-1)! = p-1 mod 253
+phi(4) | phi(12)
+phi(6) | phi(18)
+phi(5) | phi(25)
+phi(9) | phi(36)
+phi(10) | phi(30)
+phi(7) | phi(49)
+gcd(13,100)=1
+gcd(17,40)=1
+17^4 mod 40 = 1
+13^33 mod 100 = 53
+13^(17^19) mod 100 = 53
+d(256)=9
+d(36)=9
+smallest with d=9
+dn list
+30 | n^5-n (-10)
+30 | n^5-n (-9)
+30 | n^5-n (-8)
+30 | n^5-n (-7)
+30 | n^5-n (-6)
+30 | n^5-n (-5)
+30 | n^5-n (-4)
+30 | n^5-n (-3)
+30 | n^5-n (-2)
+30 | n^5-n (-1)
+30 | n^5-n (0)
+30 | n^5-n (1)
+30 | n^5-n (2)
+30 | n^5-n (3)
+30 | n^5-n (4)
+30 | n^5-n (5)
+30 | n^5-n (6)
+30 | n^5-n (7)
+30 | n^5-n (8)
+30 | n^5-n (9)
+30 | n^5-n (10)
+30 | n^5-n (11)
+30 | n^5-n (12)
+30 | n^5-n (13)
+30 | n^5-n (14)
+30 | n^5-n (15)
+30 | n^5-n (16)
+30 | n^5-n (17)
+30 | n^5-n (18)
+30 | n^5-n (19)
+30 | n^5-n (20)
+30 | n^5-n (21)
+30 | n^5-n (22)
+30 | n^5-n (23)
+30 | n^5-n (24)
+30 | n^5-n (25)
+30 | n^5-n (26)
+30 | n^5-n (27)
+30 | n^5-n (28)
+30 | n^5-n (29)
+gcd(3,5)=1
+3*3 = 4 mod 5
+gcd(2,7)=1
+2*5 = 3 mod 7
+gcd(5,9)=1
+5*2 = 1 mod 9
+gcd(5,7)=1
+gcd(5,9)=1
+gcd(7,9)=1
+inverse of 3 mod 5 is 2
+inverse of 3 mod 7 is 5
+3*173 = 4 mod 5
+2*173 = 3 mod 7
+5*173 = 1 mod 9
+CRT solution 173 mod 315
+1061 is prime
+42 squarefree
+(2|1061)=-1
+(2|3)=-1
+(3|1061)=-1
+(7|1061)=1
+(42|1061)=1
+2^18 mod 37 = 36
+2^12 mod 37 = 26
+2^18 != 1 mod 37
+2^12 != 1 mod 37
+2 primitive root mod 37
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+phi(n^2)
+35! mod 37
+gcd(3,100)=1
+gcd(7,40)=1
+7^4 mod 40 = 1
+3^9 mod 100 = 83
+3^(7^2026) mod 100 = 83
+phi(75600)=17280
+1489 is prime
+165 squarefree
+(3|1489)=1
+(-1|5)
+(5|1489)=1
+(11|1489)=1
+(165|1489)=1
+a^12=1 mod 35
+gcd(2,9)=1
+2*5 = 1 mod 9
+gcd(4,5)=1
+4*2 = 3 mod 5
+gcd(3,13)=1
+3*5 = 2 mod 13
+gcd(9,5)=1
+gcd(9,13)=1
+gcd(5,13)=1
+inverse of 2 mod 9 is 5
+inverse of 2 mod 5 is 3
+inverse of 6 mod 13 is 11
+2*122 = 1 mod 9
+4*122 = 3 mod 5
+3*122 = 2 mod 13
+CRT solution 122 mod 585
+d(512)=10
+d(48)=10
+smallest with d=10
+gcd(9,1000)=1
+gcd(11,400)=1
+11^20 mod 400 = 1
+9^331 mod 1000 = 809
+9^(11^13) mod 1000 = 809
+converse Wilson 4
+converse Wilson 6
+converse Wilson 8
+converse Wilson 9
+converse Wilson 10
+converse Wilson 12
+converse Wilson 15
+6 triangular
+28 triangular
+496 triangular
+8128 triangular
+33550336 triangular
+7^2 mod 22 = 5
+7^5 mod 22 = 21
+7^5 != 1 mod 22
+7^2 != 1 mod 22
+7 primitive root mod 22
+primitive roots mod 22 = [7, 13, 17, 19]
+count of primitive roots
+1621 is prime
+130 squarefree
+(2|1621)=-1
+(5|1621)=1
+(13|1621)=1
+(130|1621)=-1
+gcd(2,9)=1
+2*8 = 7 mod 9
+gcd(3,11)=1
+3*9 = 5 mod 11
+gcd(8,9)=1
+gcd(8,11)=1
+gcd(9,11)=1
+inverse of 3 mod 8 is 3
+inverse of 7 mod 9 is 4
+inverse of 6 mod 11 is 2
+1*350 = 6 mod 8
+2*350 = 7 mod 9
+3*350 = 5 mod 11
+CRT solution 350 mod 792
+gcd(4,7)=1
+4*6 = 3 mod 7
+gcd(5,13)=1
+5*3 = 2 mod 13
+gcd(7,10)=1
+gcd(7,13)=1
+gcd(10,13)=1
+inverse of 4 mod 7 is 2
+inverse of 5 mod 13 is 8
+4*419 = 3 mod 7
+1*419 = 9 mod 10
+5*419 = 2 mod 13
+CRT solution 419 mod 910
+3^8 mod 34 = 33
+3^8 != 1 mod 34
+3 primitive root mod 34
+primitive roots mod 34 = [3, 5, 7, 11, 23, 27, 29, 31]
+count of primitive roots
+50!^2 mod 101
+sigma(120)=360
+sigma(120)=360
+1747 is prime
+429 squarefree
+(3|1747)=-1
+(11|1747)=-1
+(2|3)=-1
+(3|5)=-1
+(3|5)=-1
+(5|13)=-1
+(5|13)=-1
+(13|1747)=-1
+(429|1747)=-1
+a^(2^(k-2)) mod 2^3
+a^(2^(k-2)) mod 2^4
+a^(2^(k-2)) mod 2^5
+a^(2^(k-2)) mod 2^6
+a^(2^(k-2)) mod 2^7
+a^(2^(k-2)) mod 2^8
+63! mod 71 = 70
+61! mod 71 = 70
+1777 is prime
+154 squarefree
+(2|1777)=1
+(-1|7)
+(7|1777)=-1
+(2|11)=-1
+(2|3)=-1
+(3|11)=1
+(6|11)=-1
+(11|1777)=-1
+(154|1777)=1
+gcd(2,5)=1
+2*4 = 3 mod 5
+gcd(3,8)=1
+3*4 = 4 mod 8
+gcd(5,8)=1
+gcd(5,21)=1
+gcd(8,21)=1
+inverse of 3 mod 5 is 2
+inverse of 19 mod 21 is 10
+2*724 = 3 mod 5
+3*724 = 4 mod 8
+1*724 = 10 mod 21
+CRT solution 724 mod 840
+8n+1 square 6
+8n+1 square 28
+8n+1 square 496
+8n+1 square 8128
+8n+1 square 33550336
+3^21 mod 43 = 42
+3^14 mod 43 = 36
+3^6 mod 43 = 41
+3^21 != 1 mod 43
+3^14 != 1 mod 43
+3^6 != 1 mod 43
+3 primitive root mod 43
+phi(42)
+pairs mod 13
+gcd(7,1000)=1
+gcd(3,400)=1
+3^20 mod 400 = 1
+7^329 mod 1000 = 607
+7^(3^2026) mod 1000 = 607
+1951 is prime
+105 squarefree
+(3|1951)=-1
+(5|1951)=1
+(2|5)=-1
+(5|7)=-1
+(5|7)=-1
+(7|1951)=1
+(105|1951)=-1
+sum coprime 3
+sum coprime 4
+sum coprime 5
+sum coprime 6
+sum coprime 7
+sum coprime 8
+sum coprime 9
+sum coprime 10
+sum coprime 11
+sum coprime 12
+sum coprime 13
+sum coprime 14
+sum coprime 15
+sum coprime 16
+sum coprime 17
+sum coprime 18
+sum coprime 19
+sum coprime 20
+sum coprime 21
+sum coprime 22
+sum coprime 23
+sum coprime 24
+sum coprime 25
+sum coprime 26
+sum coprime 27
+sum coprime 28
+sum coprime 29
+sum coprime 30
+sum coprime 31
+sum coprime 32
+sum coprime 33
+sum coprime 34
+sum coprime 35
+sum coprime 36
+sum coprime 37
+sum coprime 38
+sum coprime 39
+sum coprime 40
+sum coprime 41
+sum coprime 42
+sum coprime 43
+sum coprime 44
+sum coprime 45
+sum coprime 46
+sum coprime 47
+sum coprime 48
+sum coprime 49
+sum coprime 50
+sum coprime 51
+sum coprime 52
+sum coprime 53
+sum coprime 54
+sum coprime 55
+sum coprime 56
+sum coprime 57
+sum coprime 58
+sum coprime 59
+sum coprime 60
+sum coprime 61
+sum coprime 62
+sum coprime 63
+sum coprime 64
+sum coprime 65
+sum coprime 66
+sum coprime 67
+sum coprime 68
+sum coprime 69
+sum coprime 70
+sum coprime 71
+sum coprime 72
+sum coprime 73
+sum coprime 74
+sum coprime 75
+sum coprime 76
+sum coprime 77
+sum coprime 78
+sum coprime 79
+sum coprime 80
+sum coprime 81
+sum coprime 82
+sum coprime 83
+sum coprime 84
+sum coprime 85
+sum coprime 86
+sum coprime 87
+sum coprime 88
+sum coprime 89
+sum coprime 90
+sum coprime 91
+sum coprime 92
+sum coprime 93
+sum coprime 94
+sum coprime 95
+sum coprime 96
+sum coprime 97
+sum coprime 98
+sum coprime 99
+sum coprime 100
+sum coprime 101
+sum coprime 102
+sum coprime 103
+sum coprime 104
+sum coprime 105
+sum coprime 106
+sum coprime 107
+sum coprime 108
+sum coprime 109
+sum coprime 110
+sum coprime 111
+sum coprime 112
+sum coprime 113
+sum coprime 114
+sum coprime 115
+sum coprime 116
+sum coprime 117
+sum coprime 118
+sum coprime 119
+sigma(2016)=6552
+2003 is prime
+66 squarefree
+(2|2003)=-1
+(2|3)=-1
+(3|2003)=1
+(11|2003)=-1
+(66|2003)=1
+gcd(3,4)=1
+3*3 = 1 mod 4
+gcd(2,9)=1
+2*7 = 5 mod 9
+gcd(4,7)=1
+4*5 = 6 mod 7
+gcd(4,9)=1
+gcd(4,7)=1
+gcd(9,7)=1
+3*187 = 1 mod 4
+2*187 = 5 mod 9
+4*187 = 6 mod 7
+CRT solution 187 mod 252
+5^2 mod 47 = 25
+5^23 mod 47 = 46
+5^23 != 1 mod 47
+5^2 != 1 mod 47
+5 primitive root mod 47
+37! mod 41 = 7
+prod divisors 1
+prod divisors 2
+prod divisors 3
+prod divisors 4
+prod divisors 5
+prod divisors 6
+prod divisors 7
+prod divisors 8
+prod divisors 9
+prod divisors 10
+prod divisors 11
+prod divisors 12
+prod divisors 13
+prod divisors 14
+prod divisors 15
+prod divisors 16
+prod divisors 17
+prod divisors 18
+prod divisors 19
+prod divisors 20
+prod divisors 21
+prod divisors 22
+prod divisors 23
+prod divisors 24
+prod divisors 25
+prod divisors 26
+prod divisors 27
+prod divisors 28
+prod divisors 29
+prod divisors 30
+prod divisors 31
+prod divisors 32
+prod divisors 33
+prod divisors 34
+prod divisors 35
+prod divisors 36
+prod divisors 37
+prod divisors 38
+prod divisors 39
+prod divisors 40
+prod divisors 41
+prod divisors 42
+prod divisors 43
+prod divisors 44
+prod divisors 45
+prod divisors 46
+prod divisors 47
+prod divisors 48
+prod divisors 49
+prod divisors 50
+prod divisors 51
+prod divisors 52
+prod divisors 53
+prod divisors 54
+prod divisors 55
+prod divisors 56
+prod divisors 57
+prod divisors 58
+prod divisors 59
+prod divisors 60
+prod divisors 61
+prod divisors 62
+prod divisors 63
+prod divisors 64
+prod divisors 65
+prod divisors 66
+prod divisors 67
+prod divisors 68
+prod divisors 69
+prod divisors 70
+prod divisors 71
+prod divisors 72
+prod divisors 73
+prod divisors 74
+prod divisors 75
+prod divisors 76
+prod divisors 77
+prod divisors 78
+prod divisors 79
+prod divisors 80
+prod divisors 81
+prod divisors 82
+prod divisors 83
+prod divisors 84
+prod divisors 85
+prod divisors 86
+prod divisors 87
+prod divisors 88
+prod divisors 89
+prod divisors 90
+prod divisors 91
+prod divisors 92
+prod divisors 93
+prod divisors 94
+prod divisors 95
+prod divisors 96
+prod divisors 97
+prod divisors 98
+prod divisors 99
+prod divisors 100
+prod divisors 101
+prod divisors 102
+prod divisors 103
+prod divisors 104
+prod divisors 105
+prod divisors 106
+prod divisors 107
+prod divisors 108
+prod divisors 109
+prod divisors 110
+prod divisors 111
+prod divisors 112
+prod divisors 113
+prod divisors 114
+prod divisors 115
+prod divisors 116
+prod divisors 117
+prod divisors 118
+prod divisors 119
+prod divisors 120
+prod divisors 121
+prod divisors 122
+prod divisors 123
+prod divisors 124
+prod divisors 125
+prod divisors 126
+prod divisors 127
+prod divisors 128
+prod divisors 129
+prod divisors 130
+prod divisors 131
+prod divisors 132
+prod divisors 133
+prod divisors 134
+prod divisors 135
+prod divisors 136
+prod divisors 137
+prod divisors 138
+prod divisors 139
+prod divisors 140
+prod divisors 141
+prod divisors 142
+prod divisors 143
+prod divisors 144
+prod divisors 145
+prod divisors 146
+prod divisors 147
+prod divisors 148
+prod divisors 149
+prod divisors 150
+prod divisors 151
+prod divisors 152
+prod divisors 153
+prod divisors 154
+prod divisors 155
+prod divisors 156
+prod divisors 157
+prod divisors 158
+prod divisors 159
+prod divisors 160
+prod divisors 161
+prod divisors 162
+prod divisors 163
+prod divisors 164
+prod divisors 165
+prod divisors 166
+prod divisors 167
+prod divisors 168
+prod divisors 169
+prod divisors 170
+prod divisors 171
+prod divisors 172
+prod divisors 173
+prod divisors 174
+prod divisors 175
+prod divisors 176
+prod divisors 177
+prod divisors 178
+prod divisors 179
+prod divisors 180
+prod divisors 181
+prod divisors 182
+prod divisors 183
+prod divisors 184
+prod divisors 185
+prod divisors 186
+prod divisors 187
+prod divisors 188
+prod divisors 189
+prod divisors 190
+prod divisors 191
+prod divisors 192
+prod divisors 193
+prod divisors 194
+prod divisors 195
+prod divisors 196
+prod divisors 197
+prod divisors 198
+prod divisors 199
+prod divisors 200
+prod divisors 201
+prod divisors 202
+prod divisors 203
+prod divisors 204
+prod divisors 205
+prod divisors 206
+prod divisors 207
+prod divisors 208
+prod divisors 209
+prod divisors 210
+prod divisors 211
+prod divisors 212
+prod divisors 213
+prod divisors 214
+prod divisors 215
+prod divisors 216
+prod divisors 217
+prod divisors 218
+prod divisors 219
+prod divisors 220
+prod divisors 221
+prod divisors 222
+prod divisors 223
+prod divisors 224
+prod divisors 225
+prod divisors 226
+prod divisors 227
+prod divisors 228
+prod divisors 229
+prod divisors 230
+prod divisors 231
+prod divisors 232
+prod divisors 233
+prod divisors 234
+prod divisors 235
+prod divisors 236
+prod divisors 237
+prod divisors 238
+prod divisors 239
+prod divisors 240
+prod divisors 241
+prod divisors 242
+prod divisors 243
+prod divisors 244
+prod divisors 245
+prod divisors 246
+prod divisors 247
+prod divisors 248
+prod divisors 249
+prod divisors 250
+prod divisors 251
+prod divisors 252
+prod divisors 253
+prod divisors 254
+prod divisors 255
+prod divisors 256
+prod divisors 257
+prod divisors 258
+prod divisors 259
+prod divisors 260
+prod divisors 261
+prod divisors 262
+prod divisors 263
+prod divisors 264
+prod divisors 265
+prod divisors 266
+prod divisors 267
+prod divisors 268
+prod divisors 269
+prod divisors 270
+prod divisors 271
+prod divisors 272
+prod divisors 273
+prod divisors 274
+prod divisors 275
+prod divisors 276
+prod divisors 277
+prod divisors 278
+prod divisors 279
+prod divisors 280
+prod divisors 281
+prod divisors 282
+prod divisors 283
+prod divisors 284
+prod divisors 285
+prod divisors 286
+prod divisors 287
+prod divisors 288
+prod divisors 289
+prod divisors 290
+prod divisors 291
+prod divisors 292
+prod divisors 293
+prod divisors 294
+prod divisors 295
+prod divisors 296
+prod divisors 297
+prod divisors 298
+prod divisors 299
+(n-1)! = 0 mod 6
+(n-1)! = 0 mod 8
+(n-1)! = 0 mod 9
+(n-1)! = 0 mod 10
+(n-1)! = 0 mod 12
+(n-1)! = 0 mod 14
+(n-1)! = 0 mod 15
+(n-1)! = 0 mod 16
+(n-1)! = 0 mod 18
+(n-1)! = 0 mod 20
+(n-1)! = 0 mod 21
+(n-1)! = 0 mod 22
+(n-1)! = 0 mod 24
+(n-1)! = 0 mod 25
+(n-1)! = 0 mod 26
+(n-1)! = 0 mod 27
+(n-1)! = 0 mod 28
+(n-1)! = 0 mod 30
+(n-1)! = 0 mod 32
+(n-1)! = 0 mod 33
+(n-1)! = 0 mod 34
+(n-1)! = 0 mod 35
+(n-1)! = 0 mod 36
+(n-1)! = 0 mod 38
+(n-1)! = 0 mod 39
+(n-1)! = 0 mod 40
+(n-1)! = 0 mod 42
+(n-1)! = 0 mod 44
+(n-1)! = 0 mod 45
+(n-1)! = 0 mod 46
+(n-1)! = 0 mod 48
+(n-1)! = 0 mod 49
+(n-1)! = 0 mod 50
+(n-1)! = 0 mod 51
+(n-1)! = 0 mod 52
+(n-1)! = 0 mod 54
+(n-1)! = 0 mod 55
+(n-1)! = 0 mod 56
+(n-1)! = 0 mod 57
+(n-1)! = 0 mod 58
+(n-1)! = 0 mod 60
+(n-1)! = 0 mod 62
+(n-1)! = 0 mod 63
+(n-1)! = 0 mod 64
+(n-1)! = 0 mod 65
+(n-1)! = 0 mod 66
+(n-1)! = 0 mod 68
+(n-1)! = 0 mod 69
+(n-1)! = 0 mod 70
+(n-1)! = 0 mod 72
+(n-1)! = 0 mod 74
+(n-1)! = 0 mod 75
+(n-1)! = 0 mod 76
+(n-1)! = 0 mod 77
+(n-1)! = 0 mod 78
+(n-1)! = 0 mod 80
+(n-1)! = 0 mod 81
+(n-1)! = 0 mod 82
+(n-1)! = 0 mod 84
+(n-1)! = 0 mod 85
+(n-1)! = 0 mod 86
+(n-1)! = 0 mod 87
+(n-1)! = 0 mod 88
+(n-1)! = 0 mod 90
+(n-1)! = 0 mod 91
+(n-1)! = 0 mod 92
+(n-1)! = 0 mod 93
+(n-1)! = 0 mod 94
+(n-1)! = 0 mod 95
+(n-1)! = 0 mod 96
+(n-1)! = 0 mod 98
+(n-1)! = 0 mod 99
+(n-1)! = 0 mod 100
+(n-1)! = 0 mod 102
+(n-1)! = 0 mod 104
+(n-1)! = 0 mod 105
+(n-1)! = 0 mod 106
+(n-1)! = 0 mod 108
+(n-1)! = 0 mod 110
+(n-1)! = 0 mod 111
+(n-1)! = 0 mod 112
+(n-1)! = 0 mod 114
+(n-1)! = 0 mod 115
+(n-1)! = 0 mod 116
+(n-1)! = 0 mod 117
+(n-1)! = 0 mod 118
+(n-1)! = 0 mod 119
+(n-1)! = 0 mod 120
+(n-1)! = 0 mod 121
+(n-1)! = 0 mod 122
+(n-1)! = 0 mod 123
+(n-1)! = 0 mod 124
+(n-1)! = 0 mod 125
+(n-1)! = 0 mod 126
+(n-1)! = 0 mod 128
+(n-1)! = 0 mod 129
+(n-1)! = 0 mod 130
+(n-1)! = 0 mod 132
+(n-1)! = 0 mod 133
+(n-1)! = 0 mod 134
+(n-1)! = 0 mod 135
+(n-1)! = 0 mod 136
+(n-1)! = 0 mod 138
+(n-1)! = 0 mod 140
+(n-1)! = 0 mod 141
+(n-1)! = 0 mod 142
+(n-1)! = 0 mod 143
+(n-1)! = 0 mod 144
+(n-1)! = 0 mod 145
+(n-1)! = 0 mod 146
+(n-1)! = 0 mod 147
+(n-1)! = 0 mod 148
+(n-1)! = 0 mod 150
+(n-1)! = 0 mod 152
+(n-1)! = 0 mod 153
+(n-1)! = 0 mod 154
+(n-1)! = 0 mod 155
+(n-1)! = 0 mod 156
+(n-1)! = 0 mod 158
+(n-1)! = 0 mod 159
+(n-1)! = 0 mod 160
+(n-1)! = 0 mod 161
+(n-1)! = 0 mod 162
+(n-1)! = 0 mod 164
+(n-1)! = 0 mod 165
+(n-1)! = 0 mod 166
+(n-1)! = 0 mod 168
+(n-1)! = 0 mod 169
+(n-1)! = 0 mod 170
+(n-1)! = 0 mod 171
+(n-1)! = 0 mod 172
+(n-1)! = 0 mod 174
+(n-1)! = 0 mod 175
+(n-1)! = 0 mod 176
+(n-1)! = 0 mod 177
+(n-1)! = 0 mod 178
+(n-1)! = 0 mod 180
+(n-1)! = 0 mod 182
+(n-1)! = 0 mod 183
+(n-1)! = 0 mod 184
+(n-1)! = 0 mod 185
+(n-1)! = 0 mod 186
+(n-1)! = 0 mod 187
+(n-1)! = 0 mod 188
+(n-1)! = 0 mod 189
+(n-1)! = 0 mod 190
+(n-1)! = 0 mod 192
+(n-1)! = 0 mod 194
+(n-1)! = 0 mod 195
+(n-1)! = 0 mod 196
+(n-1)! = 0 mod 198
+3! mod 4
+5^2 mod 18 = 7
+5^3 mod 18 = 17
+5^3 != 1 mod 18
+5^2 != 1 mod 18
+5 primitive root mod 18
+primitive roots mod 18 = [5, 11]
+count of primitive roots
+7 | ... n=0
+7 | ... n=1
+7 | ... n=2
+7 | ... n=3
+7 | ... n=4
+7 | ... n=5
+7 | ... n=6
+7 | ... n=7
+7 | ... n=8
+7 | ... n=9
+7 | ... n=10
+7 | ... n=11
+7 | ... n=12
+7 | ... n=13
+7 | ... n=14
+7 | ... n=15
+7 | ... n=16
+7 | ... n=17
+7 | ... n=18
+7 | ... n=19
+7 | ... n=20
+7 | ... n=21
+7 | ... n=22
+7 | ... n=23
+7 | ... n=24
+7 | ... n=25
+7 | ... n=26
+7 | ... n=27
+7 | ... n=28
+7 | ... n=29
+7 | ... n=30
+7 | ... n=31
+7 | ... n=32
+7 | ... n=33
+7 | ... n=34
+7 | ... n=35
+7 | ... n=36
+7 | ... n=37
+7 | ... n=38
+7 | ... n=39
+2083 is prime
+210 squarefree
+(2|2083)=-1
+(3|2083)=-1
+(2|3)=-1
+(3|5)=-1
+(3|5)=-1
+(5|2083)=-1
+(7|2083)=-1
+(210|2083)=1
+gcd(5,6)=1
+5*3 = 3 mod 6
+gcd(2,11)=1
+2*10 = 9 mod 11
+gcd(3,7)=1
+3*5 = 1 mod 7
+gcd(6,11)=1
+gcd(6,7)=1
+gcd(11,7)=1
+inverse of 9 mod 11 is 5
+inverse of 3 mod 7 is 5
+5*285 = 3 mod 6
+2*285 = 9 mod 11
+3*285 = 1 mod 7
+CRT solution 285 mod 462
