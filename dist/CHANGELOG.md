@@ -277,3 +277,27 @@ See `book/checks/REPORT.md`, produced by `book/checks/run_checks.py`:
 - Arabic text extraction.
 
 All passed at the time of this build.
+
+---
+
+## Addition: the visual guide (الدليل المصوّر)
+
+A companion PDF in each language:
+- `dist/NumberTheory_VisualGuide_AR.pdf`
+- `dist/NumberTheory_VisualGuide_EN.pdf`
+
+Each is 40 landscape A4 pages: a cover, a contents page with a key to the diagrams, and 38 plates.
+
+- **Overview.** The book at a glance (chapter lengths), the big map of how the ideas connect across the five units, and how to study with the book.
+- **Each unit.**
+  - A mind map of all its lessons, each with its key idea.
+  - A concept map with labelled arrows.
+  - Computed diagrams. Unit 1: Euclid's algorithm as squares, the sieve to 100, gcd/lcm as a Venn diagram, Diophantine lattice points. Unit 2: the congruence clock, power cycles, the CRT grid, a linear-congruence flow. Unit 3: powers mod 7, Wilson pairs mod 13, the divisors of 72, d(n) to 40. Unit 4: abundant/perfect/deficient to 60, Mersenne → perfect, φ(n) to 100, Σφ(d) = n, nested exponents. Unit 5: powers mod 11, primitive-root cycles, residues mod 13, (−1|p) and (2|p) by p mod 8, the reciprocity table, Legendre-symbol steps.
+- **Review.** Which tool for which question, and a map of the marks for each question type in the 12 exams (taken from `exams/answers.json`).
+
+How the guide is built:
+- Every plate gives the lesson and page of the topic in the digital edition of the book.
+- Every number in the figures is computed by the build, and hand-typed claims are checked with SymPy: 708 checks.
+- All fonts are embedded, and the Arabic text layer is repaired as in the book.
+- Bookmarks: one per plate, grouped by unit.
+- Build: `python3 book/guide/make_guide.py` (needs the book built first, for the page numbers).

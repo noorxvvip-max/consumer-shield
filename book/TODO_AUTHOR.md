@@ -44,6 +44,10 @@ To fill them in, edit `book/src/{ar,en}/title.html`, `book/src/{ar,en}/preface.h
 - **The 12 new exams.** All are new and SymPy-checked, but the difficulty level and the marks are my judgement: the four sample finals have 90–150 minutes and 39–48 marks, and the eight practice exams 90–120 minutes. Compare them with what your readers will face.
 - **References.** I used the editions I could confirm from memory: Burton 7th ed. 2011, Rosen 6th ed. 2011, Niven–Zuckerman–Montgomery 5th ed. 1991, and Stein's Springer 2009 book. Check them against the copies you cite, and add the URL of Stein's free version if you want one printed.
 - **Perfect numbers.** The text says 52 known perfect numbers, the latest linked to the Mersenne prime 2^136279841 − 1 (October 2024, over 82 million digits). This is correct as of December 2026, but recheck it before each printing.
+- **Visual guide.**
+  - Its cover repeats the [اسم المؤلف] and subtitle fields.
+  - Its page references are to the digital edition; if you change the book, rebuild the guide (`python3 book/guide/make_guide.py`).
+  - It is made for screen. There is no black-and-white print version.
 - **Print proof.** Order a printed proof and check:
   - that the grey boxes are readable;
   - that nothing is too close to the inner margin (it is 20 mm, which is at least 0.75 in, on both sides).
