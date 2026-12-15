@@ -46,8 +46,9 @@ To fill them in, edit `book/src/{ar,en}/title.html`, `book/src/{ar,en}/preface.h
 - **Perfect numbers.** The text says 52 known perfect numbers, the latest linked to the Mersenne prime 2^136279841 − 1 (October 2024, over 82 million digits). This is correct as of December 2026, but recheck it before each printing.
 - **Visual guide.**
   - Its cover repeats the [اسم المؤلف] and subtitle fields.
-  - Its page references are to the digital edition; if you change the book, rebuild the guide (`python3 book/guide/make_guide.py`).
-  - It is made for screen. There is no black-and-white print version.
+  - It is now inside the book (all four editions). The separate guide PDFs are kept. Their page references are to the digital edition, so after any change to the book, rebuild the book first and then the guide (`python3 book/guide/make_guide.py`).
+  - In the print editions the plates are turned sideways, at 88% size and in grey. Check them on the printed proof, above all the small labels and whether the units' colours are still told apart in grey.
+  - The book's own unit mind maps and the guide's mind-map plates overlap in part. Remove one of them if you prefer.
 - **Print proof.** Order a printed proof and check:
   - that the grey boxes are readable;
   - that nothing is too close to the inner margin (it is 20 mm, which is at least 0.75 in, on both sides).

@@ -301,3 +301,40 @@ How the guide is built:
 - All fonts are embedded, and the Arabic text layer is repaired as in the book.
 - Bookmarks: one per plate, grouped by unit.
 - Build: `python3 book/guide/make_guide.py` (needs the book built first, for the page numbers).
+
+---
+
+## The visual guide merged into the book
+
+The 38 plates of the visual guide, with its contents page and key to the diagrams, are now pages of all four editions of the book.
+
+Where they are:
+- Part One opens with the guide's contents page and key, then the three overview plates.
+- Each unit (chapter) ends with its plates: a mind map, a concept map and the computed diagrams (6, 6, 6, 7 and 8 plates).
+- Part Two (review) ends with the two review plates, just before the exams.
+
+How they are set:
+- Digital editions: landscape pages, in colour. The page number is in the plate's own footer.
+- Print editions: every page keeps the A4 portrait trim that KDP needs. Each plate is turned a quarter turn (its top to the left edge), scaled to 88% inside the print margins (20 mm inner and outer), and printed in grey. The page number is stamped upright as on every other page.
+- The "In the book" page references on each plate are the page numbers of that edition, so they differ between the digital and the print edition.
+- The contents table, the bookmarks and the PDF page labels list every plate.
+- "How to Use This Book" has a new point that explains the plates.
+
+Other changes:
+- The plate "Why Σφ(d) = n" is now titled "Why the sum of φ(d) over the divisors of n is n", so that its title can be found in the text of the page.
+- `scripts/fix_text_layer.py` marks each repaired font map and does not repair it twice. The print plates are repaired before they are turned, and the second repair had swapped two Arabic letters.
+
+Page counts and spines:
+
+| Edition | Before | After |
+|---|---|---|
+| Arabic, digital | 564 | 604 |
+| Arabic, print | 576 | 616 |
+| English, digital | 581 | 620 |
+| English, print | 590 | 630 |
+
+The KDP covers were rebuilt for the new spines: Arabic 1.387 in, English 1.419 in, on white paper.
+
+The separate guide PDFs (`NumberTheory_VisualGuide_AR/EN.pdf`) are still built. Their page references are to the new digital edition.
+
+`checks/run_checks.py` passes on all four PDFs.

@@ -216,7 +216,7 @@ svg text{font-family:'IBM Plex Sans Arabic',sans-serif;direction:ltr;unicode-bid
 """
 
 
-def page(lang, color, kicker, title, no, fig, notes_html, refs, layout='side', foot=''):
+def page(lang, color, kicker, title, no, fig, notes_html, refs, layout='side', foot='', footno=None):
     u, ub = color
     refs_html = ''
     if refs:
@@ -225,7 +225,7 @@ def page(lang, color, kicker, title, no, fig, notes_html, refs, layout='side', f
     return (f'<section class="pg" style="--u:{u};--ub:{ub}"><header class="ph"><div class="tx"><div class="kick">{kicker}</div>'
             f'<h2>{title}</h2></div><div class="no">{no}</div></header>'
             f'<div class="body {layout}"><figure class="fig">{fig}</figure><aside class="notes">{notes_html}{refs_html}</aside></div>'
-            f'<footer class="pf"><span>{foot}</span><span>{no.split()[-1]}</span></footer></section>')
+            f'<footer class="pf"><span>{foot}</span><span>{no.split()[-1] if footno is None else footno}</span></footer></section>')
 
 
 def esc(s):

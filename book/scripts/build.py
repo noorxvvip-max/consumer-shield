@@ -32,6 +32,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from tex2uni import text_with_math_to_unicode  # noqa: E402
 from fix_text_layer import fix_text_layer  # noqa: E402
 import book_meta as META  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'guide'))
+import make_guide as GUIDE  # noqa: E402  the visual guide: landscape plates placed inside the book
 
 ROOT = Path(__file__).resolve().parent.parent
 CHROME = os.environ.get('CHROMIUM') or next((p for p in ['/opt/pw-browsers/chromium-1243/chrome-linux64/chrome'] if Path(p).exists()), None)
@@ -318,6 +320,13 @@ def build(lang, variant):
         info['glossary'] = (heads, n); info['references'] = ([], 0)
         ref_offset = heads[1][1]
 
+        # ---- the visual guide: its contents page and overview plates open Part One, each unit ends with its plates,
+        # and the review plates close Part Two. Every plate is exactly one page, so the counts are known before rendering.
+        GG = GUIDE.book_groups(lang)
+        gsize = {u: len(ts) for u, ts in GG}
+        g_after = {'part1': 0, 'c01': 1, 'c02': 2, 'c03': 3, 'c04': 4, 'c05': 5, 'c09': 9}
+        assert sorted(gsize) == sorted(g_after.values()), gsize
+
         # ---- front matter (contents) and index: iterate until the page numbers are stable
         front_pages, index_pages = 1, 1
         for it in range(6):
@@ -332,22 +341,31 @@ def build(lang, variant):
             add('title', parts['title']); add('preface', parts['preface']); add('front', front_pages)
             for k in L['parts']:
                 add(f'part{k}', 1)
+                if f'part{k}' in g_after: add(f"g{g_after[f'part{k}']}", gsize[g_after[f'part{k}']])
                 for part, c, title, _ in L['chapters']:
-                    if part == k: add(c, info[c][1])
+                    if part == k:
+                        add(c, info[c][1])
+                        if c in g_after: add(f'g{g_after[c]}', gsize[g_after[c]])
             add('glossary', info['glossary'][1]); add('references', 0); add('index', index_pages)
             starts['references'] = starts['glossary'] + ref_offset
             first = 1 if variant == 'digital' else 0
             num = lambda phys: phys - first + 1  # printed page number of a physical page
             # contents table
             rows = []
+            def guide_rows(u):
+                rows.append((1, GUIDE.guide_heading(lang, u), num(starts[f'g{u}'])))
+                for i, t in enumerate(dict(GG)[u]):
+                    rows.append((2, t, num(starts[f'g{u}'] + i)))
             rows.append((0, L['bm_preface'], num(starts['preface'])))
             for k in L['parts']:
                 rows.append((0, f"{L['parts'][k][0]}: {L['parts'][k][1]}", num(starts[f'part{k}'])))
+                if f'part{k}' in g_after: guide_rows(g_after[f'part{k}'])
                 for part, c, title, _ in L['chapters']:
                     if part != k: continue
                     rows.append((1, title, num(starts[c])))
                     for h, off in info[c][0]:
                         rows.append((2, h, num(starts[c] + off)))
+                    if c in g_after: guide_rows(g_after[c])
             rows.append((0, L['bm_glossary'], num(starts['glossary'])))
             rows.append((0, L['bm_references'], num(starts['references'])))
             rows.append((0, L['bm_index'], num(starts['index'])))
@@ -371,6 +389,16 @@ def build(lang, variant):
             front_pages, index_pages = n_front, n_index
         else:
             raise SystemExit('front matter length does not settle')
+        # ---- render the guide with this edition's page numbers
+        pagenos, i = {}, 0
+        for u, ts in GG:
+            for j in range(len(ts)):
+                pagenos[i] = num(starts[f'g{u}'] + j); i += 1
+        g_files = GUIDE.render_book(
+            pg, lang, variant, GUIDE.lessons_from_rows(rows, lang),
+            {c: num(starts[c]) for c in ('c06', 'c07', 'c08', 'c09', 'c10', 'c11')}, pagenos, W,
+            total=p, chap_pages={c: info[c][1] for _, c, _, _ in L['chapters']},
+            gray=META._gray if variant == 'print' else None)
         br.close()
 
     # ---- merge
@@ -378,6 +406,7 @@ def build(lang, variant):
              'glossary': W / 'glossary.pdf', 'references': W / 'references.pdf', 'index': W / 'index.pdf'}
     for k in L['parts']: files[f'part{k}'] = W / f'part{k}.pdf'
     for _, c, _, _ in L['chapters']: files[c] = W / f'{c}.pdf'
+    for u in gsize: files[f'g{u}'] = g_files[u]
     mw = PdfWriter()
     for key in seq:
         if key == 'references':
@@ -390,7 +419,10 @@ def build(lang, variant):
     # ---- page numbers: none on the cover, the title and copyright pages, and the part dividers
     labels = [num(i) if i >= first else None for i in range(total)]
     skip = {starts['title'] + i for i in range(parts['title'])} | {starts[f'part{k}'] for k in L['parts']}
-    if variant == 'digital': skip.add(0)
+    if variant == 'digital':
+        skip.add(0)
+        # the landscape plates carry the page number in their own footer
+        skip |= {starts[f'g{u}'] + j for u in gsize for j in range(gsize[u])}
     stamps = W / 'nums.pdf'; numbered = W / 'numbered.pdf'
     stamp_numbers(total, skip, labels, stamps, variant)
     overlay(merged, stamps, numbered)
@@ -402,9 +434,17 @@ def build(lang, variant):
     w.add_outline_item(L['bm_preface'], starts['preface'], fit=Fit.fit())
     w.add_outline_item(L['bm_front'], starts['front'], fit=Fit.fit())
     bm = []
+    def guide_bm(u, par):
+        head = GUIDE.guide_heading(lang, u)
+        node = w.add_outline_item(head, starts[f'g{u}'], parent=par, fit=Fit.fit())
+        bm.append((head, starts[f'g{u}']))
+        for j, t in enumerate(dict(GG)[u]):
+            w.add_outline_item(text_with_math_to_unicode(t), starts[f'g{u}'] + j, parent=node, fit=Fit.fit())
+            bm.append((t, starts[f'g{u}'] + j))
     for k in L['parts']:
         par = w.add_outline_item(f"{L['parts'][k][0]}: {L['parts'][k][1]}", starts[f'part{k}'], fit=Fit.fit())
         bm.append((f"{L['parts'][k][0]}: {L['parts'][k][1]}", starts[f'part{k}']))
+        if f'part{k}' in g_after: guide_bm(g_after[f'part{k}'], par)
         for part, c, title, _ in L['chapters']:
             if part != k: continue
             node = w.add_outline_item(text_with_math_to_unicode(title), starts[c], parent=par, fit=Fit.fit())
@@ -412,6 +452,7 @@ def build(lang, variant):
             for h, off in info[c][0]:
                 w.add_outline_item(text_with_math_to_unicode(h), starts[c] + off, parent=node, fit=Fit.fit())
                 bm.append((h, starts[c] + off))
+            if c in g_after: guide_bm(g_after[c], par)
     w.add_outline_item(L['bm_glossary'], starts['glossary'], fit=Fit.fit())
     w.add_outline_item(L['bm_references'], starts['references'], fit=Fit.fit())
     w.add_outline_item(L['bm_index'], starts['index'], fit=Fit.fit())
@@ -429,7 +470,8 @@ def build(lang, variant):
     # a map for the checks: bookmarks, contents rows and their pages
     (ROOT / 'build' / f'{lang}_{variant}_map.json').write_text(json.dumps(
         {'total': total, 'first_numbered': first, 'starts': starts, 'rows': rows, 'bookmarks': bm,
-         'skip': sorted(skip), 'dividers': [starts[f'part{k}'] for k in L['parts']]}, ensure_ascii=False, indent=1), encoding='utf8')
+         'skip': sorted(skip), 'dividers': [starts[f'part{k}'] for k in L['parts']],
+         'guide': sorted(starts[f'g{u}'] + j for u in gsize for j in range(gsize[u]))}, ensure_ascii=False, indent=1), encoding='utf8')
     print('done:', out, total, 'pages')
     return out
 

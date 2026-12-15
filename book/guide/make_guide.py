@@ -37,10 +37,10 @@ def render_math(text):
 
 
 # ---------------------------------------------------------------- page numbers in the book (digital edition)
-def book_pages(lang):
-    d = json.loads((ROOT / 'build' / f'{lang}_digital_map.json').read_text(encoding='utf8'))
+def lessons_from_rows(rows, lang):
+    """printed page of every lesson, from the rows of the book's contents table"""
     lessons, u = {}, 0
-    for lvl, text, pg in d['rows']:
+    for lvl, text, pg in rows:
         if lvl == 1 and re.match(r'(الوحدة|Unit)', text):
             u += 1
         elif lvl == 2 and u:
@@ -49,7 +49,13 @@ def book_pages(lang):
                 lessons[(u, int(m.group(1)))] = pg
     check(sorted(lessons) == sorted((uu, k) for uu, n in zip(range(1, 6), (11, 9, 8, 9, 8)) for k in range(1, n + 1)),
           f'45 lesson pages found ({lang})')
-    return lessons, d['starts'], d['total']
+    return lessons
+
+
+def book_pages(lang):
+    d = json.loads((ROOT / 'build' / f'{lang}_digital_map.json').read_text(encoding='utf8'))
+    # digital edition: the cover is physical page 0 and is unnumbered, so a physical index equals the printed number
+    return lessons_from_rows(d['rows'], lang), d['starts'], d['total']
 
 
 UNIT_NAME = {'ar': {1: 'الأعداد الصحيحة', 2: 'التطابق', 3: 'فيرما، ويلسون، والقواسم', 4: 'الأعداد التامة ودالة أويلر',
@@ -64,9 +70,18 @@ CHAP = {'ar': {'c06': 'ملخص المراجعة النهائي', 'c07': 'أهم
 
 
 class Guide:
-    def __init__(self, lang):
+    def __init__(self, lang, lessons=None, starts=None, inbook=False, variant='digital', pagenos=None, total=0, chap_pages=None):
+        """standalone guide: page references from the digital edition's map.
+        inside the book (inbook=True): lessons and starts are printed page numbers of this edition, and pagenos[i] is the
+        printed page of the i-th page of the guide (0 = its contents page, then the plates)."""
         self.L = lang
-        self.lessons, self.starts, self.total = book_pages(lang)
+        self.inbook, self.variant = inbook, variant
+        self.pagenos = pagenos or {}
+        if lessons is None:
+            self.lessons, self.starts, self.total = book_pages(lang)
+        else:
+            self.lessons, self.starts, self.total = lessons, starts, total
+        self.chap_pages = chap_pages
         self.plates = []  # (group, title, html)
 
     def t(self, ar, en):
@@ -84,13 +99,19 @@ class Guide:
         return (CHAP[self.L][c], self.t(f'ص {self.starts[c]}', f'p. {self.starts[c]}'))
 
     def plate(self, u, title, fig, notes, refs, layout='side'):
-        n = len(self.plates) + 3  # page 1 is the cover, page 2 the contents
+        n = len(self.plates) + (1 if self.inbook else 3)  # standalone: page 1 is the cover, page 2 the contents
         no = self.t(f'لوحة {n}', f'Plate {n}')
         nh = f'<h3>{self.t("ماذا ترى؟", "What you see")}</h3><ul>' + ''.join(f'<li>{x}</li>' for x in notes) + '</ul>'
         foot = self.t('الدليل المصوّر · نظرية الأعداد', 'Visual Guide · Number Theory')
-        self.plates.append((u, title, page(self.L, UNIT[u], self.kicker(u), title, no, fig, nh, refs, layout, foot)))
+        self.plates.append((u, title, page(self.L, UNIT[u], self.kicker(u), title, no, fig, nh, refs, layout, foot,
+                                           self.footno(len(self.plates) + 1, n))))
 
-
+    def footno(self, i, plate_no):
+        """the number in the footer: the plate number (standalone), the book's page number (digital edition),
+        nothing in the print edition (the book stamps its page number upright under the turned plate)"""
+        if not self.inbook:
+            return str(plate_no)
+        return str(self.pagenos.get(i, '')) if self.variant == 'digital' else '\u00a0'
 # ---------------------------------------------------------------- generic flowchart: steps with a worked example beside them
 def flow(g, steps, example, col, W=800, H=660, sw=400, ew=300):
     """steps: list of (body, kind); example: list of html (same length). Arabic mirrors the layout."""
@@ -119,10 +140,13 @@ def build_plates(g):
 
     # ------------------------------------------------ overview: the book at a glance
     order = ['c01', 'c02', 'c03', 'c04', 'c05', 'c06', 'c07', 'c08', 'c09', 'c10', 'c11']
-    keys = sorted(g.starts.items(), key=lambda kv: kv[1])
-    nxt = {k: keys[i + 1][1] for i, (k, _) in enumerate(keys[:-1])}
-    nxt[keys[-1][0]] = g.total
-    pages = {c: nxt[c] - g.starts[c] for c in order}
+    if g.chap_pages is not None:  # inside the book: the length of each chapter's own text (without the plates)
+        pages = {c: g.chap_pages.get(c, 1) for c in order}
+    else:
+        keys = sorted(g.starts.items(), key=lambda kv: kv[1])
+        nxt = {k: keys[i + 1][1] for i, (k, _) in enumerate(keys[:-1])}
+        nxt[keys[-1][0]] = g.total
+        pages = {c: nxt[c] - g.starts[c] for c in order}
     names = {c: (t(f'الوحدة {i + 1}: {UNIT_NAME["ar"][i + 1]}', f'Unit {i + 1}: {UNIT_NAME["en"][i + 1]}') if i < 5 else CHAP[L][c])
              for i, c in enumerate(order)}
     cols = {c: UNIT[i + 1][0] if i < 5 else (UNIT[0][0] if c in ('c06', 'c07', 'c08', 'c09') else UNIT[9][0]) for i, c in enumerate(order)}
@@ -137,8 +161,12 @@ def build_plates(g):
         s.rect(305, y - 17, w, 34, cols[c], 'none', 1, 6, mirror=True)
         s.label(305 + w + 34, y, 70, 30, f'<b>{pages[c]}</b>', 'lb s')
     u_pages = sum(pages[c] for c in order[:5])
-    share = round(100 * u_pages / g.total)
-    s.label(560, 640, 470, 30, t(f'طول كل فصل بالصفحات (النسخة الرقمية، {g.total} صفحة)', f'Length of each chapter in pages (digital edition, {g.total} pages)'), 'lb s')
+    share = round(100 * u_pages / max(g.total, 1))
+    if g.inbook:
+        ed = t('النسخة الرقمية', 'digital edition') if g.variant == 'digital' else t('النسخة المطبوعة', 'print edition')
+        s.label(560, 640, 520, 30, t(f'طول كل فصل بالصفحات، دون اللوحات ({ed}، {g.total} صفحة)', f'Length of each chapter in pages, without the plates ({ed}, {g.total} pages)'), 'lb s')
+    else:
+        s.label(560, 640, 470, 30, t(f'طول كل فصل بالصفحات (النسخة الرقمية، {g.total} صفحة)', f'Length of each chapter in pages (digital edition, {g.total} pages)'), 'lb s')
     g.plate(0, t('الكتاب في لمحة', 'The book at a glance'), s.render(), [
         t(f'الجزء الأول (الوحدات الخمس) هو قلب الكتاب: {u_pages} صفحة، نحو {share}% منه.',
           f'Part One (the five units) is the core: {u_pages} pages, about {share}% of the book.'),
@@ -531,7 +559,7 @@ def unit_plates_4(g):
         [g.R(4, 4), g.R(4, 5), g.R(4, 6)])
 
     fig = F.gauss_sum(g.L, col)
-    g.plate(u, t(r'لماذا \(\sum_{d\mid n}\phi(d)=n\)؟', r'Why \(\sum_{d\mid n}\phi(d)=n\)?'), fig, [
+    g.plate(u, t(r'لماذا يساوي مجموع \(\phi(d)\) على قواسم n العدد n؟', r'Why the sum of \(\phi(d)\) over the divisors of n is n'), fig, [
         t(r'نكتب الكسور \(\tfrac{k}{12}\) لكل \(k=1,\dots,12\) في أبسط صورة.', r'Write the fractions \(\tfrac{k}{12}\), \(k=1,\dots,12\), in lowest terms.'),
         t(r'مقام كل كسر قاسم \(d\) لـ 12، والبسوط الممكنة هي الأعداد الأولية مع \(d\): عددها \(\phi(d)\).',
           r'Each denominator is a divisor \(d\) of 12, and the possible numerators are the numbers coprime to \(d\): there are \(\phi(d)\).'),
@@ -740,10 +768,17 @@ def contents(g):
     for i, (u, title, _) in enumerate(g.plates):
         if u != cur:
             groups.append((u, [])); cur = u
-        groups[-1][1].append((title, i + 3))  # cover = 1, contents = 2
+        groups[-1][1].append((title, g.pagenos.get(i + 1, '') if g.inbook else i + 3))  # standalone: cover = 1, contents = 2
     toc = ''.join(f'<div class="g" style="--gc:{UNIT[u][0]}"><h4>{g.kicker(u)}</h4>' +
                   ''.join(f'<div class="r"><span class="t">{tt}</span><span class="p">{p}</span></div>' for tt, p in items) + '</div>'
                   for u, items in groups)
+
+    if g.inbook:
+        note = t('الأرقام بجانب العناوين أرقام صفحات هذا الكتاب. كل عدد في الرسوم محسوب ومتحقق منه برمجياً.',
+                 'The numbers beside the titles are page numbers of this book. Every number in the figures is computed and checked by program.')
+    else:
+        note = t('أرقام الصفحات في خانة «في الكتاب» من النسخة الرقمية من الكتاب. كل عدد في الرسوم محسوب ومتحقق منه برمجياً.',
+                 'The page numbers under “In the book” are those of the digital edition of the book. Every number in the figures is computed and checked by program.')
 
     def sw(kind, txt, c='#334155'):
         return f'<div class="sw"><div class="nd {kind}" style="--c:{c}">{txt}</div></div>'
@@ -759,16 +794,16 @@ def contents(g):
            ''.join(f'<div class="it"><span style="width:6mm;height:6mm;border-radius:1.5mm;background:{UNIT[u][0]};display:inline-block"></span>'
                    f'<span>{t("الوحدة", "Unit")} {u}: {UNIT_NAME[g.L][u]}</span></div>' for u in range(1, 6)) + '</div>'
            f'<p style="font-size:9pt;color:#5b6470;margin:3mm 0 0;line-height:1.5">'
-           f'{t("أرقام الصفحات في خانة «في الكتاب» من النسخة الرقمية من الكتاب. كل عدد في الرسوم محسوب ومتحقق منه برمجياً.", "The page numbers under “In the book” are those of the digital edition of the book. Every number in the figures is computed and checked by program.")}</p>')
+           f'{note}</p>')
     return (f'<section class="pg" style="--u:#334155;--ub:#eef1f5"><header class="ph"><div class="tx"><div class="kick">{t("الدليل المصوّر", "The Visual Guide")}</div>'
             f'<h2>{t("محتويات الدليل ومفتاح الرسوم", "Contents and key to the diagrams")}</h2></div></header>'
             f'<div class="body"><div class="fig" style="display:block;font-size:10pt"><div class="toc2">{toc}</div></div>'
             f'<aside class="notes" style="width:92mm">{leg}</aside></div>'
-            f'<footer class="pf"><span>{t("الدليل المصوّر · نظرية الأعداد", "Visual Guide · Number Theory")}</span><span>2</span></footer></section>')
+            f'<footer class="pf"><span>{t("الدليل المصوّر · نظرية الأعداد", "Visual Guide · Number Theory")}</span><span>{g.footno(0, 2)}</span></footer></section>')
 
 
 def document(g):
-    body = cover(g) + contents(g) + ''.join(h for _, _, h in g.plates)
+    body = ('' if g.inbook else cover(g)) + contents(g) + ''.join(h for _, _, h in g.plates)
     d = 'rtl' if g.L == 'ar' else 'ltr'
     extra = '.m{display:inline-block;direction:ltr;unicode-bidi:isolate;white-space:nowrap}'
     return (f'<!DOCTYPE html><html lang="{g.L}" dir="{d}"><head><meta charset="utf-8"><title>{g.t("الدليل المصوّر – نظرية الأعداد", "Visual Guide – Number Theory")}</title>'
@@ -792,6 +827,98 @@ def add_bookmarks(g, src, out):
     w.add_metadata({'/Title': g.t('الدليل المصوّر – نظرية الأعداد', 'The Visual Guide – Number Theory'), '/Author': g.t('[اسم المؤلف]', '[Author name]')})
     w.page_mode = '/UseOutlines'
     w.write(str(out))
+
+
+# ================================================================ the guide inside the book (scripts/build.py)
+def book_groups(lang):
+    """[(group, [titles])] in book order; group 0 starts with the guide's contents page. Page numbers do not change the
+    layout of a plate, so dummy page numbers are enough to count the pages."""
+    from collections import defaultdict
+    g = Guide(lang, defaultdict(int), defaultdict(int), inbook=True, total=1, chap_pages={})
+    build_plates(g)
+    groups = [(0, [g.t('محتويات الدليل ومفتاح الرسوم', 'Contents and key to the diagrams')])]
+    for u, title, _ in g.plates:
+        if u != groups[-1][0]:
+            groups.append((u, []))
+        groups[-1][1].append(title)
+    return groups
+
+
+def guide_heading(lang, u):
+    """the contents row and bookmark of one group of plates"""
+    g = Guide(lang, {}, {}, inbook=True)
+    return g.t('الدليل المصوّر: ', 'Visual Guide: ') + g.kicker(u)
+
+
+# print edition: the margins of a turned plate (mm) and the part of the plate that is kept (inside its own padding)
+PRINT_MARGIN = {'top': 16, 'bottom': 18, 'side': 20}
+CROP = (12, 7, 297 - 12, 210 - 9)  # x0, y0, x1, y1 in mm, PDF coordinates (from the bottom left)
+MM = 72 / 25.4
+
+
+def turn_onto_portrait(src, out):
+    """print edition (KDP needs one trim size): turn each landscape plate a quarter turn (its top to the left edge of the
+    page) and scale it into the print margins of an A4 portrait page"""
+    from pypdf import PdfReader, PdfWriter, Transformation
+    from pypdf import PageObject
+    r = PdfReader(str(src)); w = PdfWriter()
+    x0, y0, x1, y1 = (v * MM for v in CROP)
+    cw, ch = x1 - x0, y1 - y0
+    PW, PH = 210 * MM, 297 * MM
+    aw = PW - 2 * PRINT_MARGIN['side'] * MM
+    ah = PH - (PRINT_MARGIN['top'] + PRINT_MARGIN['bottom']) * MM
+    sc = min(aw / ch, ah / cw)  # after the turn, the plate's height lies across the page
+    tx = (PW - sc * ch) / 2
+    ty = PRINT_MARGIN['bottom'] * MM + (ah - sc * cw) / 2
+    for pg in r.pages:
+        pg.mediabox.lower_left = (x0, y0); pg.mediabox.upper_right = (x1, y1)
+        np = PageObject.create_blank_page(width=PW, height=PH)
+        t = Transformation().translate(-x0, -y0).rotate(90).translate(ch, 0).scale(sc, sc).translate(tx, ty)
+        np.merge_transformed_page(pg, t, over=True)
+        w.add_page(np)
+    w.write(str(out))
+    return sc
+
+
+def render_book(pg, lang, variant, lessons, starts, pagenos, workdir, total, chap_pages, gray=None):
+    """render the guide's pages for one edition of the book. lessons/starts: printed page numbers of the lessons and of
+    the chapters c06..c11; pagenos: {i: printed page} for the guide's pages (0 = contents page). Returns {group: pdf}."""
+    from pypdf import PdfReader, PdfWriter
+    g = Guide(lang, lessons, starts, inbook=True, variant=variant, pagenos=pagenos, total=total, chap_pages=chap_pages)
+    build_plates(g)
+    html = document(g)
+    if gray:
+        html = re.sub(r'#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3}\b', lambda c: gray(c.group(0)), html)
+    workdir = Path(workdir)
+    src = ROOT / 'build' / 'guide' / f'book_{lang}_{variant}.html'
+    src.parent.mkdir(parents=True, exist_ok=True)
+    src.write_text(html, encoding='utf8')
+    raw = workdir / 'guide_raw.pdf'
+    pg.goto(src.as_uri()); pg.wait_for_load_state('load'); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(400)
+    pg.pdf(path=str(raw), width='297mm', height='210mm', print_background=True, outline=False,
+           margin={'top': '0', 'bottom': '0', 'left': '0', 'right': '0'})
+    n = len(PdfReader(str(raw)).pages)
+    check(n == len(g.plates) + 1, f'one page per plate in the book ({lang} {variant}: {n})')
+    if variant == 'print':
+        # repair the Arabic text layer before turning: pypdf rewrites the content streams when it turns a page, and the
+        # book's own repair pass (scripts/fix_text_layer.py) no longer recognizes them afterwards
+        fixed = workdir / 'guide_fixed.pdf'
+        fix_text_layer(str(raw), str(fixed))
+        turned = workdir / 'guide_turned.pdf'
+        turn_onto_portrait(fixed, turned)
+        raw = turned
+    r = PdfReader(str(raw))
+    out, i = {}, 0
+    groups = [(0, 1 + sum(1 for u, _, _ in g.plates if u == 0))] + [(u, sum(1 for v, _, _ in g.plates if v == u))
+                                                                      for u in dict.fromkeys(u for u, _, _ in g.plates if u)]
+    for u, k in groups:
+        w = PdfWriter()
+        for j in range(i, i + k):
+            w.add_page(r.pages[j])
+        out[u] = workdir / f'guide_{u}.pdf'
+        w.write(str(out[u])); i += k
+    check(i == n, 'every guide page placed')
+    return out
 
 
 def build(lang):

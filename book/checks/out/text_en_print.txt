@@ -71,6 +71,9 @@ This book explains elementary number theory for anyone studying it, in three par
 (45 lessons), then review, then exams.
 Every unit starts with a mind map of its lessons and topics, and a Which method? table that links
 the wording of a question to the tool and the lesson.
+The visual guide: 38 landscape plates of mind maps, concept maps and diagrams. The overview
+plates and the key to the diagrams open Part One, each unit ends with its plates, and two review
+plates close Part Two. In the printed book, turn the book a quarter turn to read a plate.
 Every lesson has the same structure: lesson goals, then Recall (the earlier fact the lesson needs),
 then the explanation, theorem and proof, then worked examples, then extra problems, then examstyle questions, then Check yourself, then the lesson quiz, then Study tip.
 Lesson and unit quizzes: answer the questions first, then compare with the Answer key at the end
@@ -92,493 +95,679 @@ Preface
 
 Part One: The Five Units
 
-20
-
-Unit 1: The Integers
-
 21
 
-Lesson 1: Integers and Divisibility
+Visual Guide: Overview
+
+22
+
+Contents and key to the diagrams
+
+22
+
+The book at a glance
+
+23
+
+The big map: how the ideas connect across the units
+
+24
+
+How to study with the book
 
 25
 
+Unit 1: The Integers
+
+26
+
+Lesson 1: Integers and Divisibility
+
+30
+
 Lesson 2: The Well-Ordering Principle and the Division Algorithm
 
-36
+41
 
 Lesson 3: The Greatest Common Divisor and the Euclidean Algorithm (gcd)
 
-48
+53
 
 Lesson 4: Writing gcd as a Linear Combination ax + by, and Its Consequences
 
-58
+63
 
 Lesson 5: The Least Common Multiple (lcm) and More Facts about gcd
 
-71
+76
 
 Lesson 6: Relatively Prime Numbers
 
-79
+84
 
 Lesson 7: Prime and Composite Numbers
 
-89
+94
 
 Lesson 8: The Fundamental Theorem of Arithmetic (Unique Factorization)
 
-101
+106
 
 Lesson 9: Perfect Squares and Factoring Tricks
 
-112
+117
 
 Lesson 10: Linear Diophantine Equations in Two Variables ax + by = c
 
-126
+131
 
 Lesson 11: The gcd of More than Two Numbers, and Equations in More than Two Variables
 
-141
+146
 
 Unit 1 Test
 
-154
+159
+
+Visual Guide: Unit 1 · The Integers
+
+162
+
+Mind map of Unit 1
+
+162
+
+Concept map: from division to unique factorization
+
+163
+
+Euclid's algorithm with squares
+
+164
+
+The sieve of Eratosthenes up to 100
+
+165
+
+gcd and lcm from prime factorization
+
+166
+
+Solutions of a Diophantine equation on the plane
+
+167
 
 Unit 2: Congruences
 
-157
+168
 
 Lesson 1: The Definition of Congruence, and Remainders
 
-160
+171
 
 Lesson 2: Properties of Congruence (Lemma 2.1)
 
-170
+181
 
 Lesson 3: Remainders of Large Powers
 
-177
+188
 
 Lesson 4: Proving Divisibility for Every n
 
-188
+199
 
 Lesson 5: Proof by Cases Using Congruences
 
-197
-
-Lesson 6: Divisibility by 9
-
 208
-
-Lesson 7: Cancellation (Division) in Congruences, and Congruence Modulo an lcm
-
-215
-
-Lesson 8: Linear Congruences ax ≡ b (mod m)
-
-223
-
-Lesson 9: The Chinese Remainder Theorem
-
-235
-
-Unit 2 Test
-
-252
-
-Unit 3: Fermat, Wilson and Divisor Functions
-
-255
-
-Lesson 1: The Residue Lemma (Lemma 3.1) and gcd(p, (p − 1)!)
-
-259
-
-Lesson 2: Fermat's Little Theorem and Computing Remainders
-
-268
-
-Lesson 3: Proofs Using Fermat
-
-283
-
-Lesson 4: The Equation x2 ≡ 1 (mod p), the Set U (p), and Wilson's Theorem
-
-292
-
-Lesson 5: Applications of Wilson's Theorem
-
-301
-
-Lesson 6: The Divisor Functions d(n) and σ(n)
-
-313
 
 5
 
-Lesson 7: Multiplicative Functions
+Lesson 6: Divisibility by 9
 
-323
+219
 
-Lesson 8: Problems on d(n) and σ(n) (Finding n, Primes, Squares, the Product of the Divisors)
+Lesson 7: Cancellation (Division) in Congruences, and Congruence Modulo an lcm
+
+226
+
+Lesson 8: Linear Congruences ax ≡ b (mod m)
+
+234
+
+Lesson 9: The Chinese Remainder Theorem
+
+246
+
+Unit 2 Test
+
+263
+
+Visual Guide: Unit 2 · Congruences
+
+266
+
+Mind map of Unit 2
+
+266
+
+Concept map: arithmetic modulo m
+
+267
+
+Congruence is a clock: numbers wrap around the modulus
+
+268
+
+Powers go round in cycles
+
+269
+
+Why the Chinese Remainder Theorem works
+
+270
+
+Solving a linear congruence step by step
+
+271
+
+Unit 3: Fermat, Wilson and Divisor Functions
+
+272
+
+Lesson 1: The Residue Lemma (Lemma 3.1) and gcd(p, (p − 1)!)
+
+276
+
+Lesson 2: Fermat's Little Theorem and Computing Remainders
+
+285
+
+Lesson 3: Proofs Using Fermat
+
+300
+
+Lesson 4: The Equation x2 ≡ 1 (mod p), the Set U (p), and Wilson's Theorem
+
+309
+
+Lesson 5: Applications of Wilson's Theorem
+
+318
+
+Lesson 6: The Divisor Functions d(n) and σ(n)
 
 330
 
+Lesson 7: Multiplicative Functions
+
+340
+
+Lesson 8: Problems on d(n) and σ(n) (Finding n, Primes, Squares, the Product of the Divisors)
+
+347
+
 Unit 3 Test
 
-342
+359
 
-Unit 4: Perfect Numbers and Euler's Function
+Visual Guide: Unit 3 · Fermat, Wilson and Divisor Functions
 
-345
+362
 
-Lesson 1: Perfect Numbers
+Mind map of Unit 3
 
-349
+362
 
-Lesson 2: Euclid's Theorem and Mersenne Numbers (2k − 1)
+Concept map: Fermat, Wilson and divisors
 
-358
+363
 
-Lesson 3: The Form of Every Even Perfect Number, and Why It Ends in 6 or 8
+Powers modulo 7: Fermat at a glance
+
+364
+
+Wilson's theorem: each number with its inverse
+
+365
+
+The divisors of 72 in a grid
 
 366
 
-Lesson 4: Euler's Function φ(n): the Definition and φ(pⁿ)
+The number of divisors d(n) for 1 to 40
 
-374
+367
 
-Lesson 5: φ Is Multiplicative, the General Formula, and Σφ(d) = n
+Unit 4: Perfect Numbers and Euler's Function
+
+368
+
+Lesson 1: Perfect Numbers
+
+372
+
+Lesson 2: Euclid's Theorem and Mersenne Numbers (2k − 1)
 
 381
 
+Lesson 3: The Form of Every Even Perfect Number, and Why It Ends in 6 or 8
+
+389
+
+Lesson 4: Euler's Function φ(n): the Definition and φ(pⁿ)
+
+397
+
+Lesson 5: φ Is Multiplicative, the General Formula, and Σφ(d) = n
+
+404
+
 Lesson 6: More Properties of φ
 
-390
-
-Lesson 7: Groups, Lagrange's Theorem and Euler's Theorem (the First Proof)
-
-398
-
-Lesson 8: The Reduced Residue System and Euler's Theorem (the Second Proof)
-
-405
-
-Lesson 9: Applications of Euler's Theorem
-
-412
-
-Unit 4 Test
-
-425
-
-Unit 5: Primitive Roots and Quadratic Residues
-
-428
-
-Lesson 1: The Order of a Number ordm (a)
-
-432
-
-Lesson 2: Primitive Roots
-
-441
-
-Lesson 3: The Primitive-Root Test
-
-451
-
-Lesson 4: Quadratic Congruences Ax² + Bx + C ≡ 0 (mod p)
-
-459
-
-Lesson 5: Euler's Criterion for Quadratic Residues
-
-468
-
-Lesson 6: The Legendre Symbol and Its Properties
-
-478
-
-Lesson 7: (−1|p) and (2|p)
-
-486
-
-Lesson 8: The Law of Quadratic Reciprocity
-
-493
-
-Unit 5 Test
-
-508
-
-​
-
-Part Two: Review
-
-511
-
-Final Review Summary
-
-512
-
-1. Systems of Congruences (CRT)
-
-512
-
-2. The Legendre Symbol for a Large Prime
-
-513
-
-3. Perfect Numbers
-
-514
-
-4. Primitive Roots
-
-515
-
-5. Products Using Wilson
-
-515
-
-6. The Function φ
-
-516
-
-7. Nested Exponents (Euler)
-
-517
-
-8. d(n) = k and Facts about σ and d
-
-517
-
-9. Bonus: Short Proofs from Unit 1
-
-518
-
-A List of Proofs to Memorize (in Order of Importance)
-
-518
+413
 
 6
 
-Key Proofs
+Lesson 7: Groups, Lagrange's Theorem and Euler's Theorem (the First Proof)
 
-519
+421
 
-1. Euclid: Even Perfect Numbers
+Lesson 8: The Reduced Residue System and Euler's Theorem (the Second Proof)
 
-519
+428
 
-2. An Even Perfect Number Ends in 6 or 8
+Lesson 9: Applications of Euler's Theorem
 
-519
+435
 
-3. The Primitive-Root Test
+Unit 4 Test
 
-520
+448
 
-4. Wilson Squares
+Visual Guide: Unit 4 · Perfect Numbers and Euler's Function
 
-520
+451
 
-5. The Half-Factorial when p ≡ 3 (mod 4)
+Mind map of Unit 4
 
-521
+451
 
-6. The Value of ϕ(2n)
+Concept map: perfect numbers and Euler's function
 
-521
+452
 
-7. When Is n = 2ϕ(n)?
+Perfect, abundant or deficient? 1 to 60
 
-521
+453
 
-8. 12 Has No Primitive Root
+From Mersenne numbers to perfect numbers
 
-522
+454
 
-9. 2k − 1 Prime Implies k Prime
+The values of ϕ(n) for 1 to 100
 
-522
+455
 
-10. Wilson
+Why the sum of ϕ(d) over the divisors of n is n
+
+456
+
+Nested exponents: the last two digits
+
+457
+
+Unit 5: Primitive Roots and Quadratic Residues
+
+458
+
+Lesson 1: The Order of a Number ordm (a)
+
+462
+
+Lesson 2: Primitive Roots
+
+471
+
+Lesson 3: The Primitive-Root Test
+
+481
+
+Lesson 4: Quadratic Congruences Ax² + Bx + C ≡ 0 (mod p)
+
+489
+
+Lesson 5: Euler's Criterion for Quadratic Residues
+
+498
+
+Lesson 6: The Legendre Symbol and Its Properties
+
+508
+
+Lesson 7: (−1|p) and (2|p)
+
+516
+
+Lesson 8: The Law of Quadratic Reciprocity
 
 523
 
-11. Fermat
-
-523
-
-12. The Order Divides Every Exponent That Gives 1
-
-523
-
-13. Perfect Numbers and the Sum of Reciprocals
-
-524
-
-14. n4 + 4 Is Composite
-
-524
-
-15. The Product of Four Consecutive Numbers Plus 1
-
-524
-
-16. A Linear Combination Equal to 1
-
-525
-
-Answer Templates
-
-526
-
-1. CRT: a System of Congruences with Coefficients
-
-526
-
-2. The Legendre Symbol for a Large Prime
-
-527
-
-3. Wilson: Products
-
-528
-
-4. Primitive Roots
-
-528
-
-5. Perfect Numbers
-
-529
-
-6. The Function φ
-
-530
-
-7. Nested Exponents (Euler)
-
-530
-
-8. Bonus: Unit 1 Proofs
-
-531
-
-Formula Sheet
-
-532
-
-Unit 1 · Divisibility, gcd and Primes
-
-532
-
-Unit 2 · Congruences and CRT
-
-536
-
-Unit 3 · Fermat, Wilson, d(n) and σ(n)
+Unit 5 Test
 
 538
 
-Unit 4 · Perfect Numbers, φ and Euler's Theorem
+​
+
+Visual Guide: Unit 5 · Primitive Roots and Quadratic Residues
 
 541
 
-Unit 5 · Order, Primitive Roots and the Legendre Symbol
+Mind map of Unit 5
+
+541
+
+Concept map: primitive roots and quadratic residues
 
 542
 
-Which Theorem Do I Use?
+Powers modulo 11: orders and primitive roots
+
+543
+
+A primitive root visits every remainder
 
 544
 
-Common Mistakes to Avoid
+Quadratic residues modulo 13
 
 545
 
-Part Three: Exams
+(−1∣p) and (2∣p) depend only on p mod 8
 
 546
 
-7
-
-Solved Sample Final Exams
+Quadratic reciprocity in a table
 
 547
 
-Sample Final Exam A
+Computing a Legendre symbol step by step
 
 548
 
-Sample Final Exam B
+Part Two: Review
+
+549
+
+Final Review Summary
+
+550
+
+1. Systems of Congruences (CRT)
+
+550
+
+2. The Legendre Symbol for a Large Prime
 
 551
 
-Sample Final Exam C
+7
+
+3. Perfect Numbers
+
+552
+
+4. Primitive Roots
+
+553
+
+5. Products Using Wilson
+
+553
+
+6. The Function φ
+
+554
+
+7. Nested Exponents (Euler)
 
 555
 
-Sample Final Exam D
+8. d(n) = k and Facts about σ and d
+
+555
+
+9. Bonus: Short Proofs from Unit 1
+
+556
+
+A List of Proofs to Memorize (in Order of Importance)
+
+556
+
+Key Proofs
+
+557
+
+1. Euclid: Even Perfect Numbers
+
+557
+
+2. An Even Perfect Number Ends in 6 or 8
+
+557
+
+3. The Primitive-Root Test
 
 558
 
-Practice Exams
+4. Wilson Squares
+
+558
+
+5. The Half-Factorial when p ≡ 3 (mod 4)
+
+559
+
+6. The Value of ϕ(2n)
+
+559
+
+7. When Is n = 2ϕ(n)?
+
+559
+
+8. 12 Has No Primitive Root
+
+560
+
+9. 2k − 1 Prime Implies k Prime
+
+560
+
+10. Wilson
+
+561
+
+11. Fermat
+
+561
+
+12. The Order Divides Every Exponent That Gives 1
+
+561
+
+13. Perfect Numbers and the Sum of Reciprocals
+
+562
+
+14. n4 + 4 Is Composite
+
+562
+
+15. The Product of Four Consecutive Numbers Plus 1
+
+562
+
+16. A Linear Combination Equal to 1
 
 563
 
-Practice Exam 1
+Answer Templates
 
-563
+564
 
-Practice Exam 2
+1. CRT: a System of Congruences with Coefficients
+
+564
+
+2. The Legendre Symbol for a Large Prime
+
+565
+
+3. Wilson: Products
 
 566
 
-Practice Exam 3
+4. Primitive Roots
+
+566
+
+5. Perfect Numbers
+
+567
+
+6. The Function φ
+
+568
+
+7. Nested Exponents (Euler)
+
+568
+
+8. Bonus: Unit 1 Proofs
 
 569
 
-Practice Exam 4
+Formula Sheet
 
-572
+570
 
-Practice Exam 5
+Unit 1 · Divisibility, gcd and Primes
 
-575
+570
 
-Practice Exam 6
+8
 
-577
+Unit 2 · Congruences and CRT
 
-Practice Exam 7
+574
+
+Unit 3 · Fermat, Wilson, d(n) and σ(n)
+
+576
+
+Unit 4 · Perfect Numbers, φ and Euler's Theorem
+
+579
+
+Unit 5 · Order, Primitive Roots and the Legendre Symbol
 
 580
 
-Practice Exam 8
+Which Theorem Do I Use?
 
 582
 
-Glossary (Arabic–English)
+Common Mistakes to Avoid
+
+583
+
+Visual Guide: Review and exams
+
+584
+
+Which tool for which question?
+
+584
+
+Exam map: where does each type appear?
+
+585
+
+Part Three: Exams
 
 586
 
-References
+Solved Sample Final Exams
+
+587
+
+Sample Final Exam A
 
 588
 
+Sample Final Exam B
+
+591
+
+Sample Final Exam C
+
+595
+
+Sample Final Exam D
+
+598
+
+Practice Exams
+
+603
+
+Practice Exam 1
+
+603
+
+Practice Exam 2
+
+606
+
+Practice Exam 3
+
+609
+
+Practice Exam 4
+
+612
+
+Practice Exam 5
+
+615
+
+Practice Exam 6
+
+617
+
+Practice Exam 7
+
+620
+
+Practice Exam 8
+
+622
+
+Glossary (Arabic–English)
+
+626
+
+References
+
+628
+
 Index
 
-589
+629
 
-8
+9
 
 A Suggested 20-Session Study Plan
 
@@ -677,7 +866,7 @@ Order and primitive roots
 
 The primitive-root test
 
-9
+10
 
 Unit 2, Lessons 1–
 2
@@ -804,7 +993,7 @@ The inverse, x2 ≡ 1
 
 Products, (−1 ∣ p)
 
-10
+11
 
 5
 
@@ -894,7 +1083,7 @@ d(n) = k
 
 Unit 3, Lesson 8
 
-11
+12
 
 6
 
@@ -936,7 +1125,7 @@ divides any linear combination", "Wilson", " σ is multiplicative".)
 "
 7. In "Prove or disprove": try small examples first. One counterexample is enough to disprove.
 
-12
+13
 
 Common mistakes The conditions of the theorems (the most common way to lose marks)
 
@@ -968,7 +1157,7 @@ does ax + by = c have an integer solution? What is the remainder of 71000 on div
 Gauss called it "the queen of mathematics": it is one of the oldest and most beautiful parts of the
 subject.
 
-13
+14
 
 Ancient world
 
@@ -1055,7 +1244,7 @@ from "how many?" to "why?": why do some numbers behave this way and others not?
 Babylon (about 1800 BC): a clay tablet known today as Plimpton 322 records large whole numbers
 that form right triangles, triples with a2 + b2 = c2 , more than a thousand years before Pythagoras.
 
-14
+15
 
 Greece: the Pythagoreans (about 500 BC) studied perfect numbers such as 6 and 28 and amicable
 numbers such as 220 and 284. Then Euclid (about 300 BC) collected the first organised theory in his
@@ -1101,7 +1290,7 @@ Figure 0.2. The beginning: looking for whole numbers that make a right triangle.
 triangle. Right: rows like those on the Babylonian tablet Plimpton 322 (about 1800 BC), which records
 large triples such as 1192 + 1202 = 1692 , more than a thousand years before Pythagoras.
 
-15
+16
 
 Suppose these were all the primes:
 
@@ -1153,7 +1342,7 @@ his name, ap−1 ≡ 1 (mod p) (Unit 3); around 1637 he had written in the margi
 
 xn + y n = z n has no solution in positive integers when n > 2 , without a proof.
 
-16
+17
 
 Euler (18th century) gave the first published proof of Fermat's little theorem (1736), generalised it
 with the function ϕ (Unit 4), and showed that 232 + 1 = 641 × 6700417 is not prime, against
@@ -1175,7 +1364,7 @@ write 1, 2, 3, … in a spiral from the centre and colour the primes
 Figure 0.4. The Ulam spiral of 1 to 625: the primes (green dots) look scattered, yet they line up along
 clear diagonals. This mix of disorder and pattern is why the primes are still a mystery today.
 
-17
+18
 
 The idea The 20th century: from "useless mathematics" to protecting the digital world
 
@@ -1231,7 +1420,7 @@ The idea Why it matters today
 Internet security: whenever you open a site whose address starts with https, pay by card or use a
 banking app, encryption built on primes and modular arithmetic runs in the background.
 
-18
+19
 
 Digital signatures and digital currencies: proving that a message or a transfer really comes from
 you relies on arithmetic modulo a large prime.
@@ -1295,13 +1484,440 @@ remainders, primes), and the results are deep.
 What you study here is not just history: Fermat's theorem, Euler's function and primitive roots are the
 very tools that protect your information today.
 
-19
+20
 
 Part One
 
 The Five Units
 45 lessons, each unit with a mind map, and a short quiz at the
 end of every lesson and every unit
+
+22
+
+164
+165
+166
+
+162
+163
+
+271
+
+Solving a linear congruence step by step
+
+Visual Guide · Number Theory
+
+Mind map of Unit 3
+Concept map: Fermat, Wilson and divisors
+Powers modulo 7: Fermat at a glance
+Wilson's theorem: each number with its inverse
+The divisors of 72 in a grid
+The number of divisors d(n) for 1 to 40
+
+362
+363
+364
+365
+366
+367
+
+Unit 3 · Fermat, Wilson and Divisor Functions
+
+269
+270
+
+266
+267
+268
+
+Mind map of Unit 2
+Concept map: arithmetic modulo m
+Congruence is a clock: numbers wrap around
+the modulus
+Powers go round in cycles
+Why the Chinese Remainder Theorem works
+
+Unit 2 · Congruences
+
+Solutions of a Diophantine equation on the plane 167
+
+Mind map of Unit 1
+Concept map: from division to unique
+factorization
+Euclid's algorithm with squares
+The sieve of Eratosthenes up to 100
+gcd and lcm from prime factorization
+
+Unit 1 · The Integers
+
+25
+
+How to study with the book
+453
+454
+455
+456
+457
+
+Which tool for which question?
+Exam map: where does each type appear?
+
+Review and exams
+
+Mind map of Unit 5
+Concept map: primitive roots and quadratic
+residues
+Powers modulo 11: orders and primitive roots
+A primitive root visits every remainder
+Quadratic residues modulo 13
+(−1∣p) and (2∣p) depend only on p mod 8
+Quadratic reciprocity in a table
+Computing a Legendre symbol step by step
+584
+585
+
+543
+544
+545
+546
+547
+548
+
+541
+542
+
+Unit 5 · Primitive Roots and Quadratic Residues
+
+Perfect, abundant or deficient? 1 to 60
+From Mersenne numbers to perfect numbers
+The values of ϕ(n) for 1 to 100
+Why the sum of ϕ(d) over the divisors of n is n
+Nested exponents: the last two digits
+
+Mind map of Unit 4
+Concept map: perfect numbers and Euler's
+function
+
+The book at a glance
+The big map: how the ideas connect across the
+units
+451
+452
+
+Unit 4 · Perfect Numbers and Euler's Function
+23
+24
+
+Overview
+
+Contents and key to the diagrams
+
+The Visual Guide
+
+“is used in” or “leads to”
+
+a result the book uses without
+proof
+
+a type of problem
+
+a method of computing
+
+a proved theorem or rule
+
+a definition or idea
+
+The numbers beside the titles are page numbers of this
+book. Every number in the figures is computed and
+checked by program.
+
+Unit 5: Primitive Roots and Quadratic Residues
+
+Unit 4: Perfect Numbers and Euler's Function
+
+Unit 3: Fermat, Wilson and Divisor Functions
+
+Unit 2: Congruences
+
+Unit 1: The Integers
+
+Unit colours
+
+No proof
+
+Application
+
+Method
+
+Theorem
+
+Definition
+
+Key to the diagrams
+
+23
+6
+
+Answer Templates
+
+14
+
+Visual Guide · Number Theory
+
+Practice Exams
+
+Solved Sample Final Exams
+
+16
+
+23
+
+90
+
+98
+
+136
+
+Length of each chapter in pages, without the plates (print edition, 630 pages)
+
+7
+
+Key Proofs
+
+Formula Sheet
+
+7
+
+83
+
+Unit 5: Primitive Roots and Quadratic Residues
+
+Final Review Summary
+
+83
+
+Unit 4: Perfect Numbers and Euler's Function
+
+Unit 3: Fermat, Wilson and Divisor Functions
+
+Unit 2: Congruences
+
+Unit 1: The Integers
+
+The book at a glance
+
+Overview
+
+p. 550
+p. 587
+
+Final Review Summary
+Solved Sample Final Exams
+
+In the book
+
+and 8 practice exams.
+
+Three has 4 solved sample exams
+
+Part Two is for quick review; Part
+
+lessons in Units 1 to 5.
+
+45 lessons: 11, 9, 8, 9 and 8
+
+490 pages, about 78% of the book.
+
+Part One (the five units) is the core:
+
+What you see
+
+Plate 1
+
+24
+
+Visual Guide · Number Theory
+
+the book.
+
+Each column is a unit, in the same colour as in
+
+What you see
+
+the arrows before you begin a unit.
+
+gives inverses (Unit 2), and Fermat leads to
+Euler and to Euler’s criterion.
+
+Start at the top of the first column and follow
+
+Reciprocity
+
+(a∣p)
+
+Euler's criterion
+
+Primitive roots
+
+The two main bridges: the linear combination
+
+Perfect numbers
+
+ord ∣ ϕ
+
+proof.
+
+σ(n) = 2n
+
+Nested exponents
+
+Euler's theorem
+
+ϕ(n)
+
+​
+
+ordm (a)
+
+Unit 5
+
+algorithm feeds Euclid’s algorithm, and so on.
+
+d(n), σ(n)
+
+φ multiplicative
+
+Wilson's theorem
+
+generalized
+
+Unit 4
+
+Dashed frame: a result the book uses without
+
+pairs
+
+Fermat's little theorem
+
+Unit 3
+
+Plate 2
+
+An arrow means “is used in”: the division
+
+CRT
+
+Euclid's lemma
+
+Unique factorization
+
+ax ≡ b (mod m)
+
+Inverse mod m
+
+Remainders of powers
+
+ax + by = c
+
+gcd(a, b) = ax + by ax + my = 1
+
+Euclid's algorithm
+
+a ≡ b (mod m)
+
+Division algorithm
+
+remainder
+
+Unit 2
+
+Unit 1
+
+The big map: how the ideas connect across the units
+
+Overview
+
+25
+practise writing full solutions
+
+a mistake? go back to the lesson
+
+written steps for each question type
+
+4 solved samples, then 8 practice exams
+
+Visual Guide · Number Theory
+
+Exams
+
+Answer templates
+
+this guide helps here
+
+summary, key proofs, formula sheet
+
+Review
+
+at the end of each unit
+
+Unit mind map and quiz
+
+Lesson quiz
+
+redraw the map from memory
+
+mark yourself with the key
+
+answers in the answer key
+
+Lesson
+
+read, then redo one example without
+looking
+
+Example
+
+explanation, then worked examples
+
+How to study with the book
+
+Overview
+
+p. 570
+
+Formula Sheet
+
+p. 603
+
+p. 564
+
+Answer Templates
+
+Practice Exams
+
+p. 550
+
+Final Review Summary
+
+In the book
+
+review.
+
+a unit to prepare, and after it to
+
+Use the plates of this guide before
+
+tip for each stage.
+
+The second column is a practical
+
+test yourself, review.
+
+The book is built on a cycle: learn,
+
+What you see
+
+Plate 3
 
 Unit 1
 
@@ -1379,7 +1995,7 @@ More than Two Variables
 
 88
 
-21
+26
 
 13
 13
@@ -1443,7 +2059,7 @@ gcd ⋅ lcm = ab
 
 lcm(238, 574)
 
-22
+27
 
 Strand 3: Primes
 Lesson 6: Relatively Prime Numbers
@@ -1525,7 +2141,7 @@ Cases by remainder
 
 2
 
-23
+28
 
 Wording of the question
 
@@ -1612,7 +2228,7 @@ Unique factorization (Lesson 8) is the basis of the formulas for d(n) and σ(n) 
 ϕ(n) in Unit 4.
 "If p ∣ ab then p ∣ a or p ∣ b " is used in Wilson's theorem (Unit 3) and in primitive roots (Unit 5).
 
-24
+29
 
 The idea How to study each lesson in this unit
 
@@ -1650,7 +2266,7 @@ You will use it in: every lesson that follows. The definition of congruence in U
 
 a ≡ b (mod m) means m ∣ a − b .
 
-25
+30
 
 Recall What does "integer" mean?
 
@@ -1708,7 +2324,7 @@ Figure 1.1. What a ∣ b means: b lands on one of the multiples of a . 12 lands 
 
 12 = 3 × 4 ); 8 falls between two dots, so no integer q gives 8 = 3q .
 
-26
+31
 
 Concept Basic symbols used throughout the subject
 
@@ -1750,7 +2366,7 @@ Each property with an example:
 multiplied by 5).
 (b) If a divides b , it divides every multiple of it: 2 ∣ 6 ⇒ 2 ∣ 42 (because 42 = 7 × 6 ).
 
-27
+32
 
 (c) If each divides the other, they are equal or opposite in sign: 5 ∣ −5 and −5 ∣ 5 ⇒ 5 = −(−5)
 .
@@ -1825,7 +2441,7 @@ Throughout, write b = ak with k ∈ Z .
  0 ). The only integer pairs with
 product 1 are k = l = 1 and k = l = −1 , so a = ±b .
 (d) With b = ak and c = bl we get c = a(kl) , and kl ∈ Z , so a ∣ c .
-28
+33
 
 ​
 
@@ -1875,7 +2491,7 @@ Check:
 
 n = 3 : 5 ∣ 15 ✓. n = 8 : 10 ∣ 70 ✓
 
-29
+34
 
 Common mistakes
 
@@ -1932,7 +2548,7 @@ Multiple choice with justification: if 5 ∣ (2a + 3b) and 5 ∣ (a + b) then:
 (C) 5 ∣ a and 5 ∣ b
 (D) none of the above necessarily
 
-30
+35
 
 Solutions to Lesson 1 (open after you try)
 1. Method: divide and see whether the result is an integer.
@@ -2004,7 +2620,7 @@ b=1
 c = 3 : b + c = 4 and 2 ∣ 4 ✓
 but 2 ∤ 1 and 2 ∤ 3 ✗
 
-31
+36
 
 6. The trick: write c as a difference of two numbers that a divides: c = (b + c) − b .
 
@@ -2076,7 +2692,7 @@ Property e: d divides both numbers
 ⇒ it divides this combination
 ⇒ d∣1
 ⇒ d = ±1 ■
-32
+37
 
 10.
 
@@ -2153,7 +2769,7 @@ Why do we need c =
 Remark: this is the converse of property (a). Together: a ∣ b ⟺ ka ∣ kb when k =
  0.
 
-33
+38
 
 In the sample exams
 
@@ -2201,7 +2817,7 @@ True
 
 False
 
-34
+39
 
 3.
 
@@ -2264,7 +2880,7 @@ Study tip
 
 In every divisibility proof write first: " a ∣ b ⇒ b = aq ". This sentence alone earns a mark.
 
-35
+40
 
 Unit 1 · Lesson 2 of 11
 In this lesson
@@ -2306,7 +2922,7 @@ The well-ordering principle: any set of integers that does not go below some bou
 element. Example: the smallest element of {7, 10, 13, … } is 7. We use this in the proof of the
 division algorithm: the remainder is "the smallest amount left after subtracting b several times".
 
-36
+41
 
 Concept Terms
 
@@ -2344,7 +2960,7 @@ For every integer a (positive, zero or negative) and every integer b > 0 , divid
 unique quotient q and remainder r with a = qb + r , and the remainder is between 0 and b − 1 .
 Basic examples: 25 = (4)(6) + 1 and −7 = (−2)(4) + 1 .
 
-37
+42
 
 4 full jumps of length 7
 
@@ -2427,7 +3043,7 @@ q1 = q2 .
 
 ​
 
-38
+43
 
 ​
 
@@ -2472,7 +3088,7 @@ Worked example 2
 
 Show that if 3 divides a2 + b2 , then 3 divides both a and b .
 
-39
+44
 
 The idea: split into cases by the remainders of a and b on division by 3, and look at the remainder of
 
@@ -2523,7 +3139,7 @@ p + 1 = 6t
 
 ⇒ p(p + 2) + 1 = (p + 1)2 = 36t2
 
-40
+45
 
 ⇒ 36 ∣ p(p + 2) + 1 ■
 Example:
@@ -2578,7 +3194,7 @@ Show that if p > 3 is prime then 24 ∣ (p2 − 1) .
 
 Prove the uniqueness part of the Division Algorithm.
 
-41
+46
 
 10. Hard
 
@@ -2625,7 +3241,7 @@ k odd: k 2 is odd
 ⇒ 3k2 is odd. And 5k is odd. Odd + odd = even. Then + 2 stays even ✓
 ■
 
-42
+47
 
 5. Let the square be n = m2 . Two cases for m :
 
@@ -2664,7 +3280,7 @@ gcd(2, 3) = 1
 
 ⇒ 6 ∣ n(n + 1)(n + 2) ■
 
-43
+48
 
 8. (Proof) Step 1: every number is 6k + r where r = 0, 1, … , 5 .
 Step 2 (rule out cases): 6k , 6k + 2 , 6k + 4 are even (not prime since p > 3 ). And
@@ -2721,7 +3337,7 @@ Case 2:
 
 n = 3m + 1
 
-44
+49
 
 ⇒ n2 = 9m2 + 6m + 1 = 3(3m2 + 2m) + 1
 ⇒ the form 3k + 1 .
@@ -2776,7 +3392,7 @@ Step 4: 2 ∣ the product and 3 ∣ the product and gcd(2, 3) = 1
 
 ⇒ 6 ∣ n(n + 1)(n + 2) ■
 
-45
+50
 
 Why do we need gcd(2, 3) = 1 ? This is a result of Lesson 6: if a ∣ c and b ∣ c and (a, b) = 1 then
 
@@ -2838,7 +3454,7 @@ True
 
 False
 
-46
+51
 
 3.
 
@@ -2874,7 +3490,7 @@ Study tip
 In a proof by cases write every case, even the easy ones. If you forget one case the proof is
 incomplete.
 
-47
+52
 
 Unit 1 · Lesson 3 of 11
 In this lesson
@@ -2916,7 +3532,7 @@ gcd(42, 14) : 42 = 3 × 14 + 0 ⇒ 14 divides 42, so the answer is 14.
 The rule: in each line, the divisor becomes the dividend and the remainder becomes the divisor. Stop
 when the remainder is 0; the answer is the last nonzero remainder.
 
-48
+53
 
 Concept Terms
 
@@ -2959,7 +3575,7 @@ Lemma 1.1. If a = bq + r , then a, b and b, r have exactly the same common divis
 
 gcd(a, b) = gcd(b, r) .
 
-49
+54
 
 Proof. A common divisor of a and b divides r = a − bq ; a common divisor of b and r divides a = bq + r .
 So the two pairs share the same list of common divisors, and hence the same largest one. ■
@@ -3077,7 +3693,7 @@ same in the last line.
 
 ​
 
-50
+55
 
 Worked example 1
 
@@ -3139,7 +3755,7 @@ Figure 1.3. Euclid's algorithm with squares: cut the largest possible squares fr
 rectangle, then repeat on the strip that is left. Each line of the algorithm is one colour. The
 smallest square that fills the last strip exactly has side 14 = gcd(238, 574) (Example 1).
 
-51
+56
 
 Worked example 2
 
@@ -3195,7 +3811,7 @@ Find gcd(13156, 3172) .
 
 Find gcd(726, 275) .
 
-52
+57
 
 8. Hard
 
@@ -3240,7 +3856,7 @@ i.e. 15 ∣ 45 . By Fact 4
 
 ⇒ = 15
 
-53
+58
 
 3.
 
@@ -3305,7 +3921,7 @@ Check:
 The answer:
 52
 
-54
+59
 
 7.
 
@@ -3356,7 +3972,7 @@ The last nonzero remainder is 91
 
 ⇒ gcd(9373, 3185) = 91 . Check: 9373 = 91 × 103 and 3185 = 91 × 35 ✓
 
-55
+60
 
 Worked example Find gcd(2071, 3743) .
 
@@ -3397,7 +4013,7 @@ largest one.
 
 85 > 51
 
-56
+61
 
 Lesson 3 quiz 4 questions
 
@@ -3458,7 +4074,7 @@ Study tip
 Write every line of Euclid in full: a = q × b + r . Do not write only the remainders, because you will
 need the full lines in Lesson 4.
 
-57
+62
 
 Unit 1 · Lesson 4 of 11
 In this lesson
@@ -3501,7 +4117,7 @@ and only 391 and 323 are left.
 Why does this matter? Because writing the gcd as a linear combination is the tool we use to prove
 Corollaries 1.4.1–1.4.3, and to solve Diophantine equations (Lesson 10).
 
-58
+63
 
 Forward: Euclid
 
@@ -3550,7 +4166,7 @@ The proof explained: from the second-to-last line of Euclid we write the gcd ( r
 remainders before it. Then we replace each remainder in terms of the two before it, moving up until
 we reach a and b . At every step the coefficients stay integers.
 
-59
+64
 
 Step by step How to compute it
 
@@ -3596,7 +4212,7 @@ Worked example 2
 Find gcd(391, 323) and write it as a linear combination.
 Euclid:
 
-60
+65
 
 391 = (1)(323) + 68
 
@@ -3647,7 +4263,7 @@ gcd(1591, 2183) = 37 : the equations: 2183 = 1591 + 592
 592 = 407 + 185
 407 = 2 ⋅ 185 + 37
 
-61
+66
 
 37 = 407 − 2 ⋅ 185
 = 407 − 2(592 − 407) = 3 ⋅ 407 − 2 ⋅ 592
@@ -3681,7 +4297,7 @@ c divides a and b , so it divides every combination of them, and the gcd is such
 Corollary 1.4.3: 2 ∣ 12 and 3 ∣ 12 and gcd(2, 3) = 1 ⇒ 6 ∣ 12 . Proof: m = aq , and b divides aq
 and shares nothing with a , so it divides q (Corollary 1.4.1).
 
-62
+67
 
 Worked example 4 (counterexamples)
 
@@ -3728,7 +4344,7 @@ proves nothing.
 Do not compute values in the middle of the substitution; collect the coefficients.
 Always check at the end; sign errors are common.
 
-63
+68
 
 Exercises Lesson 4
 
@@ -3777,7 +4393,7 @@ Multiple choice: which pair satisfies 299x + 221y = 13 ?
 (C) (4, −3)
 (D) (2, −3)
 
-64
+69
 
 Solutions to Lesson 4 (open after you try)
 1. Euclid:
@@ -3824,7 +4440,7 @@ Check:
 9 − 8 = 1 , i.e. 1 = (1)(9) + (−1)(8)
 We wrote 1 as a linear combination, so by the theorem gcd(8, 9) = 1 .
 
-65
+70
 
 4. Euclid:
 
@@ -3862,7 +4478,7 @@ Answer:
 x = −39 and y = 205
 Check: 205 × 160 = 32800 and 39 × 841 = 32799 , and the difference is 1 ✓
 
-66
+71
 
 5. Euclid:
 
@@ -3918,7 +4534,7 @@ Worked example Write 19 = gcd(2071, 3743) in the form 2071x + 3743y .
 
 Go back up the Euclidean steps from the bottom (the lines from Lesson 3).
 
-67
+72
 
 From line 4:
 
@@ -3972,7 +4588,7 @@ Sample A Q8 (3 marks): gcd(5n + 3, 7n + 4) = 1 . In short: the combination
 1, the gcd is 1.
 The same idea gives the inverse in a linear congruence: ax + my = 1 means ax ≡ 1 (mod m) .
 
-68
+73
 
 Check yourself
 
@@ -4023,7 +4639,7 @@ True
 
 False
 
-69
+74
 
 3.
 
@@ -4058,7 +4674,7 @@ Study tip
 After writing the gcd as a linear combination substitute and check. One sign error loses the whole
 mark.
 
-70
+75
 
 Unit 1 · Lesson 5 of 11
 In this lesson
@@ -4107,7 +4723,7 @@ gcd
 Why is the relation true? The product ab "counts" the common factors twice. Dividing by the gcd
 removes the repetition, leaving the smallest number containing the factors of both.
 
-71
+76
 
 ×12
 
@@ -4172,7 +4788,7 @@ Step by step The proof explained step by step
 1. Goal: prove md = ab where d = gcd and m = lcm . We prove two inequalities: ab ≤ md and
 then md ≤ ab .
 
-72
+77
 
 2. Part (1): ab ≤ md .
 Write d = αa + βb (a linear combination), and m = sa = tb (because m is a multiple of each).
@@ -4225,7 +4841,7 @@ Examples: first fact: 3 ∣ 12 and 3 ∣ 18 ⇒ 3 ∣ gcd(12, 18) = 6 ✓. Secon
 = gcd(10 ⋅ 2, 10 ⋅ 3)
 = 10 gcd(2, 3) = 10 ✓
 
-73
+78
 
 The proof of the second explained: we prove αd ≤ c ( αd is a common divisor of αa and αb ), then
 
@@ -4287,7 +4903,7 @@ Exercises Lesson 5
 
 Find lcm(24, 138) .
 
-74
+79
 
 ​
 
@@ -4348,7 +4964,7 @@ lcm = 24×138
 6
 = 4 × 138 = 552 (we divided 24 by 6 first).
 
-75
+80
 
 ​
 
@@ -4426,7 +5042,7 @@ gcd(18, 24) = 6 and lcm = 18×24
 6
 ​
 
-76
+81
 
 7. See the two proofs and their explanations above.
 8. See the two proofs and their explanations above.
@@ -4502,7 +5118,7 @@ Step 3:
 36a′ b′ = 1080
 
 ⇒ a′ b′ = 30
-77
+82
 
 Step 4 (coprime pairs with product 30): (1, 30) , (2, 15) , (3, 10) , (5, 6) , and their reverses.
 The answer: (a, b) = (6, 180), (12, 90), (18, 60), (30, 36) , and the same pairs in reverse order.
@@ -4565,7 +5181,7 @@ B) 6
 C) 72
 D) 216
 
-78
+83
 
 Choose
 
@@ -4614,7 +5230,7 @@ You will use it in: cancellation in congruences (Unit 2): we cancel a from ax �
 (a, m) = 1 . In CRT: the moduli must be pairwise relatively prime. And in the definition of ϕ(n) in
 Unit 4.
 
-79
+84
 
 Recall From Lesson 4
 
@@ -4680,7 +5296,7 @@ Concept
 Relatively prime (coprime): they have no common divisor except 1. Neither needs to be prime:
 8 and 9 are not prime but they are relatively prime.
 
-80
+85
 
 Definition
 
@@ -4717,7 +5333,7 @@ The last nonzero remainder is 1
 
 ⇒ gcd = 1 ■
 
-81
+86
 
 Worked example 2
 
@@ -4771,7 +5387,7 @@ c∣a+b
 ⇒ a + b = αc , i.e. b = αc − a … (2)
 Substitute (2) into (1):
 
-82
+87
 
 ax + (αc − a)y = 1
 
@@ -4818,7 +5434,7 @@ So 1 is a linear combination of a and bc
 
 ⇒ gcd(a, bc) = 1 ■
 
-83
+88
 
 Common mistakes
 
@@ -4885,7 +5501,7 @@ Multiple choice: if gcd(a, b) = 1 then gcd(a2 , b) =
 (C) 1
 (D) ab
 
-84
+89
 
 Solutions to Lesson 6 (open after you try)
 1. Factor:
@@ -4940,7 +5556,7 @@ Subtract:
 ⇒ d∣1
 ⇒ d=1 ■
 
-85
+90
 
 6. Step 1: gcd(a + b, a) : any common divisor dividing (a + b) − a = b is a common divisor of a
 and b , so it divides 1. Hence gcd(a + b, a) = 1 .
@@ -5011,7 +5627,7 @@ Examples:
 a = b = 1 : gcd(3, 3) = 3
 a = 1, b = 2 : gcd(4, 5) = 1
 
-86
+91
 
 10.
 
@@ -5066,7 +5682,7 @@ Link to Lesson 2: "
 3 ∣ a and 2 ∤ a "
 means that a leaves remainder 3 on division by 6.
 
-87
+92
 
 Check yourself
 
@@ -5123,7 +5739,7 @@ B) 2
 C) 1
 D) n
 
-88
+93
 
 4.
 
@@ -5166,7 +5782,7 @@ You need first: divisibility (Lesson 1).
 You will use it in: every Legendre-symbol problem begins with "Show that p is prime" (Unit 5), and it
 is exactly this test. And in perfect numbers (Unit 4): 2k − 1 must be prime.
 
-89
+94
 
 Recall From Lesson 1
 
@@ -5200,7 +5816,7 @@ Contradiction.
 
 233 = a × b then one of the two factors must be ≤
 
-90
+95
 
 233 .
 ​
@@ -5433,7 +6049,7 @@ Strong induction: assume the statement is true for all numbers smaller than k , 
 k.
 Conjecture: a statement believed to be true but not yet proved.
 
-91
+96
 
 Definition
 
@@ -5472,7 +6088,7 @@ Proof (strong induction on n ). n = 2 is prime. Assume the claim for all numbers
 prime there is nothing to do; otherwise k = uv with 1 < u, v < k , and by assumption u and v are primes or
 products of primes, so k is a product of primes. ■
 
-92
+97
 
 Lemma 1.2 explained: collect all divisors of n between 1 and n in a set S . If it is empty, n is prime.
 Otherwise take the smallest divisor d . It must be prime: if it had a smaller divisor c , then c would be
@@ -5549,7 +6165,7 @@ Lemma 1.4. Products of numbers of the form 4n + 1 keep that form:
 
 (4u + 1)(4v + 1) = 16uv + 4u + 4v + 1 = 4(4uv + u + v) + 1.
 
-93
+98
 
 Theorem. Infinitely many primes have the form 4n + 3 .
 Proof. Suppose 3, p1 , … , pr were all of them, and let N = 4p1 ⋯ pr + 3 . N is odd and leaves remainder 3
@@ -5674,7 +6290,7 @@ Step 1 (the bound): 152 = 225 and 162 = 256 , so
 to 15: 2, 3, 5, 7, 11, 13 .
 Step 2 (test):
 
-94
+99
 
 233 lies between 15 and 16. Test the primes up
 ​
@@ -5729,7 +6345,7 @@ Exercises Lesson 7
 
 Is 221 prime?
 
-95
+100
 
 2. Easy
 
@@ -5792,7 +6408,7 @@ So 221 = 13 × 17
 
 ⇒ composite.
 
-96
+101
 
 2. The bound:
 
@@ -5844,7 +6460,7 @@ Answer: the only prime is 3.
 8. See the two proofs and their explanations above.
 9. See the two proofs and their explanations above.
 
-97
+102
 
 10.
 
@@ -5900,7 +6516,7 @@ Step 2 (divide by each prime and write the remainder):
 2003 = 31 × 64 + 19
 2003 = 37 × 54 + 5
 
-98
+103
 
 2003 = 41 × 48 + 35
 2003 = 43 × 46 + 25
@@ -5956,7 +6572,7 @@ Check yourself
 3. Write 5 consecutive composite numbers.
 4. (From Lesson 2) Why is every prime greater than 3 of the form 6k ± 1 ?
 
-99
+104
 
 Answers
 1. If it were prime, unique factorization would be lost:
@@ -6037,7 +6653,7 @@ D) p1 p2 ⋯ pn + 1
 
 ​
 
-100
+105
 
 Answer key
 1. True — 322 = 1024 < 1033 < 1089 = 332 , and the primes up to 32 end at 31.
@@ -6094,7 +6710,7 @@ The idea
 Every number greater than 1 can be written as a product of primes, in exactly one way (ignoring
 order).
 
-101
+106
 
 Example: 360 = 2 × 180 = 2 × 2 × 90 = …
 
@@ -6191,7 +6807,7 @@ Proof. By Lemma 1.8, p ∣ qk for some k ; the divisors of the prime qk are 1 an
 
 ■
 
-102
+107
 
 ​
 
@@ -6288,7 +6904,7 @@ and so on. The numbers get smaller each time, so we stop when the result is prim
 
 induction hypothesis its factorization is unique, so the two factorizations are identical.
 
-103
+108
 
 ​
 
@@ -6357,7 +6973,7 @@ Remark. Since min(ke, kf ) = k min(e, f ) and the same holds for max : gcd(ak , 
 
 lcm(ak , bk ) = lcm(a, b)k .
 
-104
+109
 
 60 = 22 × 3 × 5
 
@@ -6413,7 +7029,7 @@ Factoring 336:
 336 = 2 × 168 = 2 × 2 × 84 = 23 × 42
 = 24 × 21 = 24 ⋅ 3 ⋅ 7
 
-105
+110
 
 Write both with the same primes (exponent 0 for a missing prime):
 
@@ -6501,7 +7117,7 @@ but 27 ∤ 9 ✗
 The reason: the condition gives 2α ≤ 3β , i.e. α ≤ 32 β , which allows α > β .
 ​
 
-106
+111
 
 Common mistakes
 
@@ -6567,7 +7183,7 @@ are all prime is:
 (C) 2
 (D) infinite
 
-107
+112
 
 Solutions to Lesson 8 (open after you try)
 1. Divide by the smallest prime again and again:
@@ -6606,7 +7222,7 @@ lcm (the larger):
 23 ⋅ 32 ⋅ 51 ⋅ 72
 = 8 × 9 × 5 × 49 = 17640
 
-108
+113
 
 4. (1) Euclid:
 
@@ -6658,7 +7274,7 @@ a2 = 36 = 729 and b3 = 36 = 729
 ⇒ a2 ∣ b 3 ✓
 But 27 ∤ 9 ✗.
 
-109
+114
 
 10.
 
@@ -6763,7 +7379,7 @@ This holds for every p
 ⇒ a∣c ■
 Link: this is the same as the basic example an ∣ bn ⇒ a ∣ b .
 
-110
+115
 
 Check yourself
 
@@ -6814,7 +7430,7 @@ B) 2 ⋅ 3
 C) 23 ⋅ 33 ⋅ 5 ⋅ 7
 D) 22 ⋅ 32
 
-111
+116
 
 4.
 
@@ -6854,7 +7470,7 @@ You need first: cases (Lesson 2) and factorization (Lesson 8).
 You will use it in: quadratic residues in Unit 5 ("is a a square mod p ?"), and in d(n) odd ⟺ n a
 perfect square (Unit 3).
 
-112
+117
 
 Recall From Lessons 2 and 8
 
@@ -6879,7 +7495,7 @@ Difference of squares: x2 − y 2 = (x − y)(x + y)
 Difference of cubes: n3 − 1 = (n − 1)(n2 + n + 1)
 Completing the square: m2 − 2m = (m − 1)2 − 1
 
-113
+118
 
 x=6
 
@@ -6924,7 +7540,7 @@ Worked example 1
 
 For which primes p is 13p + 1 a perfect square?
 
-114
+119
 
 Step 1 (the equation): 13p + 1 = x2 (take x > 1 , since x2 > 1 ).
 Step 2 (move the 1 and factor):
@@ -6979,7 +7595,7 @@ a + 1 = 1, b + 1 = 41
 ⇒ a + b = 40
 a + 1 = −41, b + 1 = −1
 
-115
+120
 
 ⇒ (−42, −2)
 ⇒ a + b = −44
@@ -7041,7 +7657,7 @@ Step 3 (difference of squares):
 Step 4: 79 is prime, so there are four cases. In each case find m + n and m − n , then add and
 subtract:
 
-116
+121
 
 m+n−1
 
@@ -7135,7 +7751,7 @@ The sum of the squares of two odd numbers is never a perfect square:
 m = 2k1 + 1
 ​
 
-117
+122
 
 ⇒ m2 = 4k12 + 4k1 + 1
 ​
@@ -7198,7 +7814,7 @@ Find all integer solutions of x2 − y 2 = 15 .
 
 Show that the product of four consecutive integers plus 1 is a perfect square.
 
-118
+123
 
 10. Hard
 
@@ -7245,7 +7861,7 @@ The last digits:
 ⇒ the set {0, 1, 4, 5, 6, 9} .
 The digits 2, 3, 7, 8 never appear. ■
 
-119
+124
 
 3. Factor (sum of cubes):
 
@@ -7286,7 +7902,7 @@ Check:
 19 × 13 + 9 = 247 + 9 = 256
 = 162 ✓
 
-120
+125
 
 5. The equation:
 
@@ -7327,7 +7943,7 @@ Check (4, 6) :
 
 24 + 4 + 6 = 34 ✓
 
-121
+126
 
 7. Difference of squares: (x − y)(x + y) = 15 . Let u = x − y and v = x + y , so x = u+v
 2 and
@@ -7396,7 +8012,7 @@ n−1
 
 Answer: n = 1 only. ■
 
-122
+127
 
 9. Rearrange the factors:
 
@@ -7461,7 +8077,7 @@ Step 1 (complete the square):
 n4 + 4 = n4 + 4n2 + 4 − 4n2 = (n2 + 2)2 − (2n)2
 Step 2 (difference of squares):
 
-123
+128
 
 = (n2 − 2n + 2)(n2 + 2n + 2)
 Step 3: the smaller factor n2 − 2n + 2 = (n − 1)2 + 1 .
@@ -7500,7 +8116,7 @@ Answers
 3. a and b are perfect squares.
 4. n2 + n = n(n + 1) is a product of two consecutive numbers, and one of them is even.
 
-124
+129
 
 Lesson 9 quiz 4 questions
 
@@ -7558,7 +8174,7 @@ In "prove a perfect square" group the factors in pairs with close products, like
 
 (n + 1)(n + 2) , then introduce a new variable.
 
-125
+130
 
 Unit 1 · Lesson 10 of 11
 In this lesson
@@ -7612,7 +8228,7 @@ Hence the formula: x = x0 + db n and y = y0 − ad n (the change in x uses the c
 
 change in y uses the coefficient x , both divided by the gcd).
 
-126
+131
 
 The plan is always: gcd ⇒ does it divide c ? ⇒ write the gcd as a linear combination ⇒ multiply to get
 
@@ -7674,7 +8290,7 @@ Definition
 Definition. An equation ax + by = c with given integers a, b, c , in which only integer values of x, y are
 wanted, is a linear Diophantine equation in two unknowns.
 
-127
+132
 
 Theorem
 
@@ -7805,7 +8421,7 @@ gives y0 − y = ad t . This is exactly (∗∗). ■
 
 ​
 
-128
+133
 
 ​
 
@@ -7885,7 +8501,7 @@ y = −60 − 11n,
 
 Check ( n = 0 ):
 
-129
+134
 
 n∈Z
 
@@ -7950,7 +8566,7 @@ and 26 = (2)(13) + 0
 780 = 13 × 60
 
 ⇒ 13 ∣ 780 ✓
-130
+135
 
 Step 2 (a linear combination):
 
@@ -8018,7 +8634,7 @@ The general solution ( d = 1 ): x = −24 + 7n and y = 12 − 3n .
 1 = 3 − 2 = 3 − (5 − 3) = 2 ⋅ 3 − 5 = 2(8 − 5) − 5 = 2 ⋅ 8 − 3 ⋅ 5
 = 2 ⋅ 8 − 3(13 − 8) = 5 ⋅ 8 − 3 ⋅ 13
 
-131
+136
 
 Multiply by 300:
 
@@ -8086,7 +8702,7 @@ Find all positive solutions of 172x + 20y = 1000 .
 
 Find all positive solutions of 35x + 55y = 1000 .
 
-132
+137
 
 10. Hard
 
@@ -8162,7 +8778,7 @@ The general solution:
 
 ⇒ x = 20 + 9n and y = −15 − 7n
 
-133
+138
 
 ​
 
@@ -8203,7 +8819,7 @@ n = 42
 ⇒ x = −500 + 504 = 4 and y = 300 − 294 = 6
 Answer: (4, 6) . Check: 28 + 72 = 100 ✓
 
-134
+139
 
 6. gcd:
 
@@ -8264,7 +8880,7 @@ Does it divide 105?
 ⇒ no.
 By the theorem there is no solution. ■
 
-135
+140
 
 8. gcd:
 
@@ -8309,7 +8925,7 @@ n = −99
 
 ⇒ x = 5 and y = 7 . Answer: (5, 7) . Check: 860 + 140 = 1000 ✓
 
-136
+141
 
 9. gcd:
 
@@ -8369,7 +8985,7 @@ Step 3 (the general solution): here a = 11
 
 b = −8
 
-137
+142
 
 g = 1:
 x = 1 − 8t and y = −1 − 11t
@@ -8424,7 +9040,7 @@ The answer:
 
 (4, 18), (8, 11), (12, 4)
 
-138
+143
 
 In the sample exams
 
@@ -8490,7 +9106,7 @@ True
 
 False
 
-139
+144
 
 3.
 
@@ -8537,7 +9153,7 @@ Study tip
 For positive solutions write the two inequalities x > 0 and y > 0 in terms of t , then count the
 integers between them. And do not forget to check by substitution.
 
-140
+145
 
 Unit 1 · Lesson 11 of 11
 In this lesson
@@ -8577,7 +9193,7 @@ in terms of t .
 (and t ).
 4. The final solution has two parameters t and s .
 
-141
+146
 
 stage 1
 
@@ -8730,7 +9346,7 @@ everything d3 divides), then d3 ≤ d1 (the reverse), so they are equal.
 
 The second proof explained: if d does not divide c there is no solution (the same idea as for two
 
-142
+147
 
 variables). If it does, we group the last two variables into one (because ak xk + ak+1 xk+1 gives all
 ​
@@ -8807,7 +9423,7 @@ y≥0
 Step 4 (the number of solutions = the number of integers in [ 8t , 7t ] ):
 ​
 
-143
+148
 
 ​
 
@@ -8884,7 +9500,7 @@ The only integer:
 
 k=9
 
-144
+149
 
 ⇒ x = −858 + 882 = 24 and y = −1742 + 1791 = 49
 The cheque was worth 24.49 dollars.
@@ -8953,7 +9569,7 @@ A chicken costs 3 riyals and a duck 5 riyals. Someone spent 47 riyals on at leas
 
 chicken and one duck. What are the possibilities?
 
-145
+150
 
 10. Hard
 
@@ -8991,7 +9607,7 @@ No solution.
 
 ⇒ yes, there is a solution (and infinitely many).
 
-146
+151
 
 ​
 
@@ -9070,7 +9686,7 @@ Check:
 = 4 − 36t + 12s − 6 + 54t − 12s + 9 − 18t
 =7✓
 
-147
+152
 
 6. A particular solution:
 
@@ -9187,7 +9803,7 @@ Answer:
 
 ⇒ n = 870
 
-148
+153
 
 9. The equation: x chickens and y ducks: 3x + 5y = 47 with x, y ≥ 1 .
 A particular solution:
@@ -9242,7 +9858,7 @@ The answer:
 
 (x, y, z) = (−2, −1, 1)
 
-149
+154
 
 Check:
 
@@ -9303,7 +9919,7 @@ True
 
 False
 
-150
+155
 
 3.
 
@@ -9349,7 +9965,7 @@ remainder.
 6. (a, b) ⋅ [a, b] = ab .
 7. If c ∣ ab and (c, b) = 1 then c ∣ a . And if p ∣ ab and p is prime then p ∣ a or p ∣ b .
 
-151
+156
 
 8. To test whether n is prime: divide by the primes up to
 
@@ -9413,7 +10029,7 @@ Check:
 ⇒ d ∣ αa + βb = 1
 ⇒ d=1
 
-152
+157
 
 5.
 
@@ -9436,7 +10052,7 @@ x = n2 + 3n
 ⇒ the product is = x(x + 2) + 1 = (x + 1)2 .
 7. (4, 7) , (9, 4) and (14, 1) (see Question 9 in the Lesson 11 practice).
 
-153
+158
 
 Unit 1 Test
 
@@ -9515,7 +10131,7 @@ B) 42
 C) 14
 D) 7
 
-154
+159
 
 8.
 
@@ -9572,7 +10188,7 @@ B) Always prime
 C) Always composite
 D) A perfect square
 
-155
+160
 
 Answer key
 1. False — The correct statement is a = ±b . Example: 3 ∣ −3 and −3 ∣ 3 .
@@ -9592,7 +10208,725 @@ D) A perfect square
 11. B) 3 — (4, 7) , (9, 4) and (14, 1) .
 12. C) Always composite — n4 + 4 = (n2 − 2n + 2)(n2 + 2n + 2) , and both factors are greater than 1.
 
-156
+161
+
+gcd as a linear combination
+
+Relatively prime
+
+Visual Guide · Number Theory
+
+key idea in one line.
+
+The unit on one page: 11 lessons, each with its
+
+What you see
+
+gcd(a, b) = 1 ⟺ ax + by = 1
+
+6
+
+5 The lcm
+gcd(a, b) ⋅ lcm(a, b) = ab (a, b > 0)
+
+gcd(a, b) = ax + by
+
+4
+
+3 gcd and Euclid's algorithm
+gcd(a, b) = gcd(b, r)
+
+2 The division algorithm
+a = bq + r, 0 ≤ r < b
+
+1 Divisibility
+a ∣ b ⟺ b = ak for an integer k
+
+Mind map of Unit 1
+
+​
+
+​
+
+​
+
+​
+
+9 Perfect squares
+n a square
+all exponents even
+
+​
+
+write it from memory.
+
+Unit 1 · Lesson 11
+
+Unit 1 · Lesson 1
+
+book, in order.
+
+11 gcd of several numbers
+gcd(a, b, c) = gcd(gcd(a, b), c)
+
+In the book
+
+Try this: cover the second line of each card and
+
+n
+
+10 Diophantine equations
+ax + by = c solvable
+gcd(a, b) ∣ c
+
+The numbers are the lesson numbers in the
+
+The Integers
+
+Unit 1
+
+​
+
+8 Unique factorization
+n = pa11 pa22 ⋯ pakk
+
+7 Primes and composites
+n composite a prime divisor p ≤
+
+⟺
+
+⟺
+
+Unit 1 · The Integers
+
+⇒
+
+162
+
+​
+
+p. 146
+
+p. 30
+
+Plate 4
+
+Visual Guide · Number Theory
+
+test divisors up to
+
+Primes
+
+ax + by = 1
+
+n
+
+Relatively prime
+
+​
+
+building blocks
+
+d=1
+
+every non-empty set of naturals has a proves
+least element
+
+Well-ordering
+
+​
+
+​
+
+n = pa11 ⋯ pakk
+
+​
+
+​
+
+Unique factorization
+
+uniqueness
+
+p ∣ ab ⇒ p ∣ a or p ∣ b
+
+Euclid's lemma
+
+gcd(a, b) = ax + by
+
+gcd is a linear combination
+
+back-substitute
+
+gcd(a, b) = gcd(b, r)
+
+Euclid's algorithm
+
+repeat it
+
+a = bq + r, 0 ≤ r < b
+
+Division algorithm
+
+lcm
+
+Squares, gcd, lcm
+
+d∣c
+
+by comparing exponents
+
+solvable
+
+ax + by = c
+
+gcd ⋅lcm = ab
+
+Concept map: from division to unique factorization
+
+Unit 1 · The Integers
+
+⟺
+
+163
+
+p. 63
+p. 106
+
+Unit 1 · Lesson 8
+
+p. 53
+
+Unit 1 · Lesson 3
+Unit 1 · Lesson 4
+
+p. 41
+
+Unit 1 · Lesson 2
+
+In the book
+
+dashed card is a type of problem.
+
+A rounded card is a method; a
+
+lemma all come from it.
+
+Diophantine equations and Euclid’s
+
+the unit: coprime numbers,
+
+The linear combination is the key of
+
+factorization.
+
+Euclid’s lemma → unique
+
+→ Euclid → linear combination →
+
+The main line runs down: division
+
+What you see
+
+Plate 5
+
+164
+3 = 105 ⋅ (3) + 39 ⋅ (−8)
+= 315 − 312
+
+39 = 1 × 27 + 12
+
+27 = 2 × 12 + 3
+
+12 = 4 × 3 + 0
+
+gcd(105, 39) = 3
+
+105 = 2 × 39 + 27
+
+12
+
+Back-substitution
+
+105
+
+39
+
+27
+
+The steps
+
+39
+
+Visual Guide · Number Theory
+
+39
+
+Euclid's algorithm with squares
+
+Unit 1 · The Integers
+
+12
+
+p. 53
+p. 63
+
+Unit 1 · Lesson 3
+Unit 1 · Lesson 4
+
+In the book
+
+numbers.
+
+a linear combination of the two
+
+Back-substitution writes the gcd as
+
+is the quotient of that step.
+
+The number of squares of each size
+
+left exactly, has side 3 = the gcd.
+
+The last square, which fills what is
+
+square size is one division step.
+
+the largest possible squares. Each
+
+From the 105×39 rectangle we cut
+
+What you see
+
+Plate 6
+
+165
+
+94
+
+95
+
+96
+
+86
+
+88
+98
+
+97
+
+Visual Guide · Number Theory
+
+78
+
+68
+
+58
+
+48
+
+38
+
+28
+
+18
+
+8
+
+87
+
+77
+
+67
+
+57
+
+47
+
+37
+
+27
+
+17
+
+7
+
+smallest prime factor 7
+
+93
+
+85
+
+76
+
+66
+
+56
+
+46
+
+36
+
+26
+
+16
+
+6
+
+smallest prime factor 5
+
+92
+
+91
+
+84
+
+83
+
+75
+
+65
+
+55
+
+45
+
+35
+
+25
+
+15
+
+5
+
+smallest prime factor 2
+
+82
+
+81
+
+74
+
+64
+
+54
+
+44
+
+73
+
+63
+
+53
+
+43
+
+34
+
+24
+
+23
+
+33
+
+14
+
+4
+
+13
+
+3
+
+prime
+
+72
+
+71
+
+42
+
+41
+
+62
+
+32
+
+31
+
+61
+
+22
+
+21
+
+52
+
+12
+
+11
+
+51
+
+2
+
+1
+
+The sieve of Eratosthenes up to 100
+
+Unit 1 · The Integers
+
+100
+
+90
+
+80
+
+70
+
+60
+
+50
+
+40
+
+30
+
+20
+
+10
+
+smallest prime factor 3
+
+99
+
+89
+
+79
+
+69
+
+59
+
+49
+
+39
+
+29
+
+19
+
+9
+
+Unit 1 · Lesson 7
+
+In the book
+p. 94
+
+1 is neither prime nor composite.
+
+25 primes remain (the solid cells).
+
+colour of its smallest prime factor.
+
+Each composite number has the
+
+100 = 10.
+
+and 7 is enough, because
+
+Crossing out multiples of 2, 3, 5
+
+What you see
+
+Plate 7
+
+166
+p=3
+
+1
+2
+1
+2
+
+p=2
+
+2
+1
+1
+2
+
+exponent
+
+84
+
+90
+
+min → gcd
+
+max → lcm
+
+Visual Guide · Number Theory
+
+p=5
+
+1
+
+0
+
+1
+
+0
+
+3
+
+7
+
+gcd = 2 × 3 = 6
+
+3
+
+2
+
+2
+5
+
+90
+
+84
+
+gcd and lcm from prime factorization
+
+Unit 1 · The Integers
+
+1
+
+0
+
+0
+
+1
+
+p=7
+
+p. 76
+p. 106
+
+Unit 1 · Lesson 5
+Unit 1 · Lesson 8
+
+In the book
+
+Check: 6 × 1260 = 84 × 90 = 7560.
+
+exponent.
+
+lcm = 1260: take the larger
+
+All the factors in both circles give
+
+exponent of each prime.
+
+give the gcd: take the smaller
+
+The shared factors (the overlap)
+
+What you see
+
+Plate 8
+
+167
+
+-4
+
+Visual Guide · Number Theory
+
+-6
+
+(-4,7)
+
+-2
+
+-5
+
+-3
+
+-1
+
+1
+
+3
+
+5
+
+0
+
+(-1,5)
+
+7
+
+2
+
+(2,3)
+
+4
+
+8
+
+(8,-1)
+
+10
+
+4x + 6y = 27 (no integer points)
+
+4x + 6y = 26 (integer points)
+
+6
+
+(5,1)
+
+Solutions of a Diophantine equation on the plane
+
+Unit 1 · The Integers
+
+(11,-3)
+
+12
+
+​
+
+Unit 1 · Lesson 10
+
+In the book
+
+divide 27.
+
+p. 131
+
+integer point, because 2 does not
+
+The line 4x + 6y = 27 meets no
+
+the points are equally spaced.
+
+​
+
+The step is ( db , − ad ) = (3, −2), so
+
+x = 2 + 3t, y = 3 − 2t.
+
+by a fixed step:
+
+From the solution (2, 3) we move
+
+solutions.
+
+4x + 6y = 26 has infinitely many
+
+gcd(4, 6) = 2 divides 26, so
+
+What you see
+
+Plate 9
 
 Unit 2
 
@@ -9624,7 +10958,7 @@ Proving Divisibility for Every n
 Proof by Cases Using
 Congruences
 
-157
+168
 
 6
 
@@ -9704,7 +11038,7 @@ Lesson 6: Divisibility by 9
 
 A number ≡ the sum of its digits
 
-158
+169
 
 The rule for 11
 
@@ -9794,7 +11128,7 @@ After this part you will be able to: compute remainders of very large powers, pr
 such-and-such for every n ", solve ax ≡ b (mod m) , and solve a system of congruences with
 the Chinese Remainder Theorem (CRT).
 
-159
+170
 
 A suggested study plan (4 sessions):
 1. Session 1: Lesson 1 (definition and remainders) and Lesson 2 (properties).
@@ -9832,7 +11166,7 @@ Find the remainder of any number (positive or negative) mod m .
 Know what a "complete residue system" is.
 
 1
-160
+171
 
 Lesson 1: The Definition of Congruence, and Remainders
 Where this fits
@@ -9867,7 +11201,7 @@ with small numbers.
 Negative numbers are allowed during the calculation: 6 ≡ −1 (mod 7) because 6 − (−1) = 7 .
 This makes things much easier: 6100 ≡ (−1)100 = 1 . But the final answer is between 0 and m − 1 .
 
-161
+172
 
 36
 25
@@ -9965,7 +11299,7 @@ An example to illustrate (the clock): 13 o'clock is the same as 1 o'clock, becau
 
 13 ≡ 1 (mod 12) .
 
-162
+173
 
 Definition Congruence
 
@@ -10041,7 +11375,7 @@ are congruent too, i.e. m divides their difference. But both remainders are betw
 the difference is smaller than m . The only number smaller than m divisible by m is 0 ⇒ the
 remainders are equal.
 
-163
+174
 
 Definition The residue
 
@@ -10085,7 +11419,7 @@ Method 2 (the remainders):
 ⇒ remainder 4 (because 9 × (−1) = −9 , and −5 − (−9) = 4 ).
 The same remainder ✓
 
-164
+175
 
 Worked example 2
 
@@ -10141,7 +11475,7 @@ Prove: if a ≡ b (mod m) and n ∣ m (n > 0) , then a ≡ b (mod n) .
 
 Prove: every integer is congruent modulo m to exactly one of 0, 1, … , m − 1 .
 
-165
+176
 
 9. Hard
 
@@ -10193,7 +11527,7 @@ Answer:
 4. See the proofs and their explanations above.
 5. See the proofs and their explanations above.
 
-166
+177
 
 6. See the proofs and their explanations above.
 7. Convert:
@@ -10267,7 +11601,7 @@ k=1
 k=2
 
 ⇒ 43
-167
+178
 
 k=3
 
@@ -10311,7 +11645,7 @@ Check yourself
 3. Is 1, 5, 7, 11 a complete residue system mod 12?
 4. (From Unit 1) Why is the remainder unique?
 
-168
+179
 
 Answers
 1.
@@ -10372,7 +11706,7 @@ B) a ≡ 1 (mod m)
 C) a ≡ 0 (mod m)
 D) a ≡ m (mod a)
 
-169
+180
 
 Answer key
 1. True — −23 − 5 = −28 = 7(−4) .
@@ -10407,7 +11741,7 @@ Recall From Lesson 1
 a ≡ b (mod m) ⟺ m ∣ a − b . So every property of congruence is proved with a property of
 divisibility, the most important being property (e) from Unit 1: m ∣ x and m ∣ y ⇒ m ∣ x + y .
 
-170
+181
 
 The idea
 
@@ -10457,7 +11791,7 @@ Lemma Lemma 2.1 (properties of congruence)
 
 Lemma 2.1 (rules of congruence). Work modulo a fixed m , and let a, b, c, d be integers.
 (1) a ≡ a . (reflexive)
-171
+182
 
 (2) a ≡ b implies b ≡ a . (symmetric)
 (3) a ≡ b and b ≡ c imply a ≡ c . (transitive)
@@ -10518,7 +11852,7 @@ In each part write a = b + um and c = d + vm with u, v ∈ Z .
 (5) ac = (b + um)(d + vm) = bd + m(bv + du + uvm) , so ac − bd is a multiple of m .
 (6) This is (5) with c = d = k .
 
-172
+183
 
 (7) Apply (5) repeatedly: from a ≡ b and an−1 ≡ bn−1 we get an ≡ bn (induction on n ).
 (8) If f (x) = cn xn + ⋯ + c1 x + c0 , then by (7) and (6) each term satisfies ci ai ≡ ci bi , and adding the
@@ -10581,7 +11915,7 @@ Prove property (5).
 
 Prove property (6).
 
-173
+184
 
 7. Medium
 
@@ -10631,7 +11965,7 @@ Step 4 (the remainder):
 
 ⇒ remainder 2.
 
-174
+185
 
 10.
 
@@ -10682,7 +12016,7 @@ Check yourself
 
 1. If a ≡ 3 and b ≡ 5 (mod 7) , what is a2 b mod 7?
 
-175
+186
 
 2. From 2x ≡ 2y (mod 6) can we conclude x ≡ y (mod 6) ?
 3. (From Lesson 1) What is the units digit of 1234567892 ?
@@ -10747,7 +12081,7 @@ B) 0
 C) 1
 D) 4
 
-176
+187
 
 Answer key
 1. True — The power property.
@@ -10789,7 +12123,7 @@ The idea
 The question: what is the remainder of 250 on division by 7? The number 250 is huge (16 digits). We
 do not compute it!
 
-177
+188
 
 The trick: look for a small power of 2 whose remainder is 1:
 
@@ -10883,7 +12217,7 @@ Step by step The method
 full-mark solution is written.
 5. The final answer is between 0 and m − 1 .
 
-178
+189
 
 Worked example 1
 
@@ -10953,7 +12287,7 @@ Step 3 (even exponent):
 = (43 )2
 = 642
 
-179
+190
 
 ​
 
@@ -11013,7 +12347,7 @@ Remainder 1.
 −1 + 11 = 10
 
 ⇒ remainder 10.
-180
+191
 
 3700 mod 13 :
 33 = 27 = 2 × 13 + 1
@@ -11063,7 +12397,7 @@ Step 5:
 
 ⇒ 641 ∣ (232 + 1) ■
 
-181
+192
 
 Common mistakes
 
@@ -11119,7 +12453,7 @@ Multiple choice: the remainder of 32026 on division by 8 is:
 (C) 5
 (D) 7
 
-182
+193
 
 Solutions to Lesson 3 (open after you try)
 1. Reduce the base:
@@ -11168,7 +12502,7 @@ Substitute:
 
 ⇒ remainder 3.
 
-183
+194
 
 5. Look for a power that gives ±1 modulo 11:
 
@@ -11220,7 +12554,7 @@ Divide the exponent:
 ⇒ 740 = (712 )3 ⋅ 74 ≡ 1 ⋅ 9
 The remainder is 9.
 
-184
+195
 
 8. Compute 211 :
 
@@ -11278,7 +12612,7 @@ The last digit is 1.
 84 = 4096 ≡ 6 (mod 10)
 and 6 × 6 = 36 ≡ 6
 
-185
+196
 
 ⇒ 6k ≡ 6 for every k ≥ 1
 8300 = (84 )75 ≡ 675 ≡ 6
@@ -11326,7 +12660,7 @@ Check yourself
 2. What is the last digit of 72026 ?
 3. (From Lesson 2) Why can we replace 34 by 1 inside (34 )100 ?
 
-186
+197
 
 Answers
 1.
@@ -11388,7 +12722,7 @@ B) 43
 C) 49
 D) 07
 
-187
+198
 
 Answer key
 1. True — 23 = 8 ≡ 1 , and 30 = 3 × 10 .
@@ -11427,7 +12761,7 @@ The idea
 The typical question: "Prove that 11 ∣ (32n+2 + 26n+1 ) for every n ". We cannot try every n !
 The trick: make the two terms have the same base after reducing, then factor it out, and 11 appears.
 
-188
+199
 
 1. Rearrange the exponents until n appears alone as an exponent: 26n+1 = 26n ⋅ 2
 
@@ -11484,7 +12818,7 @@ Step 1 (rearrange the exponents):
 32n+2 = (32 )n+1
 = 9n+1 = 9n ⋅ 9
 
-189
+200
 
 26n+1 = 26n ⋅ 2
 = (26 )n ⋅ 2 = 64n ⋅ 2
@@ -11540,7 +12874,7 @@ and 16 = 3 × 5 + 1
 ⇒ 16n ≡ 1
 24n + 4 ≡ 1 + 4 = 5 ≡ 0 ✓
 11 ∣ (73n+1 + 2n+2 ) :
-190
+201
 
 73n+1 = (73 )n ⋅ 7
 = 343n ⋅ 7
@@ -11589,7 +12923,7 @@ Exercises Lesson 4
 
 Show that 3 ∣ (4n − 1) for all n ≥ 1 .
 
-191
+202
 
 2. Easy
 
@@ -11649,7 +12983,7 @@ Result:
 ⇒ 6n ≡ 1
 ⇒ 6n − 1 ≡ 0 ■
 
-192
+203
 
 3. Reduce:
 
@@ -11706,7 +13040,7 @@ Add:
 
 9 ⋅ 9n + 2 ⋅ 9n = 11 ⋅ 9n ≡ 0 (mod 11) ■
 
-193
+204
 
 8. Rearrange:
 
@@ -11766,7 +13100,7 @@ Check at n = 1 :
 
 43 + 33 = 64 + 27 = 91 = 13 × 7 ✓
 
-194
+205
 
 In the sample exams
 
@@ -11824,7 +13158,7 @@ True
 
 False
 
-195
+206
 
 3.
 
@@ -11864,7 +13198,7 @@ Study tip
 If you cannot turn the terms into the same base, try induction. But congruences are faster and clearer
 in the exam.
 
-196
+207
 
 Unit 2 · Lesson 5 of 9
 In this lesson
@@ -11906,7 +13240,7 @@ Modulo 4: squares are only 0 or 1.
 Modulo 8: squares are only 0, 1 or 4, and the square of an odd number is always 1.
 Modulo 9: cubes are only 0, 1 or 8.
 
-197
+208
 
 How to use them: if a problem leads you to "a square ≡ 2 (mod 3) " or "a square ≡ 3 (mod 4) ", it is
 impossible ⇒ no solution.
@@ -11960,7 +13294,7 @@ The idea: prove that 3 always divides p2 + 2 , and since p2 + 2 > 3 it is compos
 Step 1: p is prime and p > 3 , so 3 ∤ p , hence p ≡ 1 or p ≡ 2 (mod 3) .
 Case p ≡ 1 :
 
-198
+209
 
 p2 ≡ 1
 
@@ -12012,7 +13346,7 @@ The sum with n3 : N = 3n3 + 6n = 3n(n2 + 2) .
 Step 2: it has a factor 3, so it is enough to prove 3 ∣ n(n2 + 2) (then 9 ∣ N ).
 The cases:
 
-199
+210
 
 n≡0
 
@@ -12070,7 +13404,7 @@ p ≡ 1 : p2 ≡ 1
 ⇒ p2 − 1 ≡ 0
 p ≡ 2 : p2 ≡ 4 ≡ −1
 
-200
+211
 
 ⇒ p2 + 1 ≡ 0
 p ≡ 3 : p2 ≡ 9 ≡ −1
@@ -12172,7 +13506,7 @@ Worked example 5 (three proofs)
 
 Show that 11, 111, 1111, … are not perfect squares.
 
-201
+212
 
 Rn = 11 ⋯ 1 ( n digits) = 1 + 10 + 102 + ⋯ + 10n−1 .
 ​
@@ -12239,7 +13573,7 @@ Show that 4 ∤ (n2 + 2) .
 
 Show that n3 ≡ 0, 1 or 8 (mod 9) .
 
-202
+213
 
 5. Medium
 
@@ -12292,7 +13626,7 @@ never 0
 
 ⇒ 3 ∤ n2 + 1 ■
 
-203
+214
 
 3. From the table:
 
@@ -12340,7 +13674,7 @@ n ≡ 4 : 45 − 4 = 1024 − 4 = 1020
 = 204 × 5 ✓
 In all cases n5 − n ≡ 0 . ■
 
-204
+215
 
 7. Squares modulo 7:
 
@@ -12396,7 +13730,7 @@ Try x = 1, 2, … and compute x2 + 1 :
 
 x=1
 
-205
+216
 
 ⇒ 2, x = 2
 ⇒ 5, x = 3
@@ -12439,7 +13773,7 @@ Check yourself
 2. Prove that n3 ≡ 0, 1, −1 (mod 9) .
 3. (From Lesson 2) Why is it enough to square 0, … , 9 mod 19 and not 0, … , 18 ?
 
-206
+217
 
 Answers
 1. Squares mod 5: 0, 1, 4, 4, 1 . There is no 2.
@@ -12495,7 +13829,7 @@ B) Because it is ≡ 3 (mod 4)
 C) Because it is ≡ 1 (mod 4)
 D) Because it is odd
 
-207
+218
 
 Answer key
 1. True — 12 , 32 , 52 , 72 ≡ 1 (mod 8) .
@@ -12532,7 +13866,7 @@ ak 10k + ⋯ + a0 at x = 10 .
 
 ​
 
-208
+219
 
 The idea
 
@@ -12612,7 +13946,7 @@ n ≡ ∑ di
 
 i=0
 
-209
+220
 
 Example. 2718 ≡ 2 + 7 + 1 + 8 = 18 ≡ 0 (mod 9) , so 9 ∣ 2718 .
 
@@ -12670,7 +14004,7 @@ Prove: 9 ∣ (n − S(n)) where S(n) is the sum of the digits of n .
 
 Prove that a number and its digit-reversal differ by a multiple of 9.
 
-210
+221
 
 9. Hard
 
@@ -12719,7 +14053,7 @@ Check:
 5. The same proof: 10 = 9 + 1 ≡ 1 (mod 3) too, so every 10i ≡ 1 (mod 3) , and the number is
 congruent to its digit sum modulo 3. ■
 
-211
+222
 
 6. Reduce each factor by its digit sum:
 
@@ -12783,7 +14117,7 @@ Step 2:
 10 ≡ −1 (mod 11)
 
 ⇒ 10i ≡ (−1)i
-212
+223
 
 ​
 
@@ -12851,7 +14185,7 @@ True
 
 False
 
-213
+224
 
 3.
 
@@ -12886,7 +14220,7 @@ Study tip
 The rule for 9 is useful for checking large calculations in the exam: if the digit sums of the two sides
 differ mod 9, there is a mistake in your calculation.
 
-214
+225
 
 Unit 2 · Lesson 7 of 9
 In this lesson
@@ -12933,7 +14267,7 @@ gcd(7, 10) = 1 ⇒ x ≡ 3 (mod 10) .
 Congruence with two moduli: if a ≡ b modulo 4 and modulo 6, then it holds modulo lcm(4, 6) = 12
 (not necessarily 4 × 6 = 24 ).
 
-215
+226
 
 21 − 6 = 15
 
@@ -13022,7 +14356,7 @@ d shares nothing with d , so it divides a − b .
 
 ​
 
-216
+227
 
 Theorem Congruence modulo an lcm
 
@@ -13108,7 +14442,7 @@ For example 2 ⋅ 3 ≡ 2 ⋅ 6 (mod 6) but 3 
 ≡ 6 (mod 6) .
 The resulting modulus in the lcm theorem is lcm , not the product unless gcd = 1 .
 
-217
+228
 
 Exercises Lesson 7
 
@@ -13178,7 +14512,7 @@ Multiple choice: if 12a ≡ 12b (mod 18) then necessarily:
 (C) a ≡ b (mod 3)
 (D) a ≡ b (mod 2)
 
-218
+229
 
 Solutions to Lesson 7 (open after you try)
 1. Write the right side with a factor 7:
@@ -13232,7 +14566,7 @@ b=0
 But 24 does not divide 12 ✗
 The correct modulus is lcm(4, 6) = 12 .
 
-219
+230
 
 7. Write with a factor 5:
 
@@ -13316,7 +14650,7 @@ s theorem rests (Unit 3): the only numbers that are their own inverses are 1 and
 Why do we need p to be prime? mod 8: 32 = 9 ≡ 1 but 3 
 ≡ ±1 (mod 8) .
 
-220
+231
 
 Worked example Cancellation with a non-prime modulus (applying the cancellation rule)
 
@@ -13376,7 +14710,7 @@ True
 
 False
 
-221
+232
 
 2.
 
@@ -13423,7 +14757,7 @@ Study tip
 Before any cancellation write: " gcd(a, m) = 1 , so cancellation is allowed". The grader gives a mark
 for stating the reason.
 
-222
+233
 
 Unit 2 · Lesson 8 of 9
 In this lesson
@@ -13470,7 +14804,7 @@ Check: 2 × 6 = 12 ≡ 4 ✓
 
 For large numbers: trial is long, so we use Euclid and back substitution to find the inverse.
 
-223
+234
 
 3x ≡ 2 (mod 7)
 x
@@ -13590,7 +14924,7 @@ x ≡ x0 , x0 + md , x0 + 2 md , … , x0 + (d − 1) md
 
 so (1) has exactly d solutions modulo m .
 
-224
+235
 
 ​
 
@@ -13701,7 +15035,7 @@ By trial:
 
 4x ≡ 6 (mod 10) :
 
-225
+236
 
 gcd(4, 10) = 2 and 2 ∣ 6
 
@@ -13772,7 +15106,7 @@ Answer:
 
 x ≡ 7, 47, 87 (mod 120)
 
-226
+237
 
 Check ( x = 7 ):
 
@@ -13826,7 +15160,7 @@ Step 1 (Euclid):
 34 = 3(9) + 7
 9 = 1(7) + 2
 
-227
+238
 
 7 = 3(2) + 1
 
@@ -13885,7 +15219,7 @@ Solve 25x ≡ 15 (mod 120) .
 
 Solve 11x ≡ 7 (mod 29) by Euclid's method.
 
-228
+239
 
 6. Medium
 
@@ -13930,7 +15264,7 @@ Answer:
 
 x ≡ 6 (mod 7)
 
-229
+240
 
 2.
 
@@ -13994,7 +15328,7 @@ Step 4: the step is 120
 
 ⇒ 15, 39, 63, 87, 111
 
-230
+241
 
 5. Euclid:
 
@@ -14053,7 +15387,7 @@ Check:
 
 13 × 29 = 377 = 12 × 31 + 5 ✓
 
-231
+242
 
 8. Step 1 (gcd):
 
@@ -14115,7 +15449,7 @@ In all three:
 ⇒ 6 solutions.
 (b)
 
-232
+243
 
 6 ∤ 20
 
@@ -14171,7 +15505,7 @@ Sample A: 5x ≡ 3 (mod 12) ⇒ x ≡ 3 ; 3x ≡ 4 (mod 17) ⇒ x ≡ 7 . Sample
 The method: add multiples of the modulus to the right-hand side until it is divisible by the
 coefficient, then divide (allowed because the coefficient is coprime to the modulus).
 
-233
+244
 
 Check yourself
 
@@ -14230,7 +15564,7 @@ True
 
 False
 
-234
+245
 
 3.
 
@@ -14275,7 +15609,7 @@ Know what to do if the moduli are not relatively prime.
 9
 
 Lesson 9: The Chinese Remainder Theorem
-235
+246
 
 Where this fits
 
@@ -14306,7 +15640,7 @@ Add the pieces, and each modulus "sees" only its own piece.
 How do we make a piece zero modulo 5 and 7? We make it a multiple of 5 × 7 = 35 . Then we
 multiply it by a number b that makes its remainder 1 modulo 3, and then by the required remainder.
 
-236
+247
 
 remainder mod 3
 
@@ -14440,7 +15774,7 @@ where each bi is chosen with Mi bi ≡ 1 (mod mi ) (it exists because gcd(Mi , m
 
 ​
 
-237
+248
 
 ​
 
@@ -14602,7 +15936,7 @@ M2 = 140
 ⇒ b2 = 2
 ​
 
-238
+249
 
 M3 = 140
 7 = 20 . 20 = 2 × 7 + 6 ≡ 6 ≡ −1 (mod 7) . Solve −b3 ≡ 1
@@ -14683,7 +16017,7 @@ M3 = 63
 ⇒ b3 = 7
 ​
 
-239
+250
 
 Step 3 (the formula):
 
@@ -14755,7 +16089,7 @@ p2100 ∣ r + 100
 Result: the numbers r + 1, … , r + 100 are consecutive, and each is divisible by a square greater
 than 1. (The same proof works for any length instead of 100.) ■
 
-240
+251
 
 Common mistakes
 
@@ -14818,7 +16152,7 @@ Show that there are three consecutive integers each divisible by a perfect squar
 
 (use 4, 9, 25 ).
 
-241
+252
 
 Solutions to Lesson 9 (open after you try)
 1.
@@ -14887,7 +16221,7 @@ x ≡ 3 (mod 9)
 ⇒ x ≡ 0 (mod 3)
 The remainder on division by 3 cannot be both 1 and 0.
 
-242
+253
 
 4.
 
@@ -14965,7 +16299,7 @@ Check:
 58 = 14 × 4 + 2 ✓
 58 = 11 × 5 + 3 ✓
 
-243
+254
 
 6. Step 1 (convert):
 
@@ -15019,7 +16353,7 @@ Check:
 73 = 10 × 7 + 3 ✓
 73 = 18 × 4 + 1 ✓
 
-244
+255
 
 7. The system:
 
@@ -15080,7 +16414,7 @@ The numbers:
 688 + 4158 = 4846 and 688 + 4851 = 5539
 9. See "Why does the formula work?" above.
 
-245
+256
 
 10. The idea: we want x + 1 to be a multiple of 4, x + 2 a multiple of 9, and x + 3 a multiple of 25.
 The system:
@@ -15156,7 +16490,7 @@ Step 3 (compute the bi ):
 ⇒ 2b3 ≡ 1 ≡ 10
 ​
 
-246
+257
 
 ⇒ b3 = 5
 ​
@@ -15211,7 +16545,7 @@ Check:
 59 = 19 ⋅ 3 + 2 ✓
 = 14 ⋅ 4 + 3 ✓
 
-247
+258
 
 = 11 ⋅ 5 + 4 ✓
 =9⋅6+5 ✓
@@ -15265,7 +16599,7 @@ and 11 ≡ 24 (mod 13)
 ⇒ 3x ≡ 24
 ⇒ x ≡ 8 (mod 13)
 
-248
+259
 
 4.
 
@@ -15355,7 +16689,7 @@ moduli.
 
 ​
 
-249
+260
 
 ​
 
@@ -15413,7 +16747,7 @@ Answers
 
 ⇒ 250 ≡ 22 = 4
 
-250
+261
 
 ​
 
@@ -15472,7 +16806,7 @@ No zero remainder
 
 ⇒ prime.
 
-251
+262
 
 Unit 2 Test
 
@@ -15552,7 +16886,7 @@ B) 2
 C) 4
 D) 1
 
-252
+263
 
 8.
 
@@ -15609,7 +16943,7 @@ B) x ≡ 5 (mod 36)
 C) x ≡ 32 (mod 36)
 D) x ≡ 15 (mod 36)
 
-253
+264
 
 Answer key
 1. True — The subtraction property.
@@ -15626,7 +16960,621 @@ D) x ≡ 15 (mod 36)
 contradiction.
 12. A) x ≡ 23 (mod 36) — 23 = 5 ⋅ 4 + 3 ✓ and 23 = 2 ⋅ 9 + 5 ✓
 
-254
+265
+
+Remainders of large powers
+
+Divisibility for every n
+
+Proof by cases
+
+Visual Guide · Number Theory
+
+key idea in one line.
+
+The unit on one page: 9 lessons, each with its
+
+What you see
+
+n2 ≡ 0 or 1 (mod 4)
+
+5
+
+e.g. 7 ∣ 32n+1 + 2n+2
+
+4
+
+find a power ≡ ±1, then split the exponent
+
+3
+
+2 Properties
+a ≡ b ⇒ ac ≡ bc, ak ≡ bk
+
+1 Definition
+a ≡ b (mod m) ⟺ m ∣ a − b
+
+Mind map of Unit 2
+
+Unit 2 · Congruences
+
+write it from memory.
+
+Unit 2 · Lesson 9
+
+Unit 2 · Lesson 1
+
+book, in order.
+Try this: cover the second line of each card and
+
+In the book
+
+​
+
+​
+
+​
+
+Chinese Remainder Theorem
+one solution modulo m1 m2 ⋯ mk
+
+9
+
+8 Linear congruences
+ax ≡ b: solvable
+d ∣ b; d solutions
+
+The numbers are the lesson numbers in the
+
+Congruences
+
+Unit 2
+
+​
+
+7 Cancellation, lcm modulus
+m
+ca ≡ cb (mod m) ⇒ a ≡ b (mod gcd(c,m)
+)
+
+6 Divisibility by 9
+n ≡ its digit sum (mod 9)
+
+⟺
+
+266
+
+p. 246
+
+p. 171
+
+Plate 10
+
+Visual Guide · Number Theory
+
+from ax + my = 1 (Unit 1)
+
+​
+
+​
+
+uniqueness
+
+divide by d
+
+exactly one solution
+
+Chinese Remainder Theorem
+
+for each one
+
+pairwise coprime moduli
+
+Mi bi ≡ 1
+
+ax ≡ b: solvable
+d∣b
+
+Linear congruence
+
+Inverse mod m
+
+n2 ≡ 0, 1 (mod 4)
+
+multiply by it
+
+Divisibility
+
+Proof by cases
+for every n; by 9
+
+Properties
+
+add, multiply, raise to a power
+
+⇒
+
+0, 1, … , m − 1
+
+Residue classes
+
+a ≡ b (mod m) ⟺ m ∣ a − b
+
+Congruence
+
+Concept map: arithmetic modulo m
+
+Unit 2 · Congruences
+
+⟺
+
+267
+​
+
+a ≡ b (m), (n) ⇒ (lcm)
+
+Modulo an lcm
+
+ca ≡ cb ⇒ a ≡ b (mod md )
+
+Cancellation
+
+Powers
+
+a power ≡ ±1
+
+p. 171
+p. 181
+p. 234
+p. 246
+
+Unit 2 · Lesson 1
+Unit 2 · Lesson 2
+Unit 2 · Lesson 8
+Unit 2 · Lesson 9
+
+In the book
+
+a.
+
+ax + my = 1 then x is an inverse of
+
+The inverse comes from Unit 1: if
+
+congruence → CRT.
+
+systems: inverse → linear
+
+The lower half is the road to
+
+and multiplication.
+
+congruence respecting addition
+
+everything after it rests on
+
+The definition is at the top;
+
+What you see
+
+Plate 11
+
+268
+
+32
+
+21
+
+20
+
+22
+
+31
+
+9
+
+Visual Guide · Number Theory
+
+33
+
+34
+
+35
+
+19
+
+8
+
+10
+
+23
+
+7
+
+11
+
+30
+
+18
+
+6
+
+one turn
+
+mod 12
+
+0
+
+12
+
+24
+
+5
+
+1
+
+17
+
+4
+
+2
+
+13
+
+29
+
+3
+
+25
+
+16
+
+14
+
+15
+
+28
+
+26
+
+27
+29 − (−7) = 36 = 12 × 3
+
+−7, 5, 17, 29, …
+
+The class of 5
+
+Congruence is a clock: numbers wrap around the modulus
+
+Unit 2 · Congruences
+
+p. 171
+p. 181
+
+Unit 2 · Lesson 1
+Unit 2 · Lesson 2
+
+In the book
+
+12 rays.
+
+The residue classes mod 12 are the
+
+way: −7 lands on 5.
+
+Negative numbers go the other
+
+of 12.
+
+difference of any two is a multiple
+
+5 ≡ 17 ≡ 29 ≡ −7 (mod 12): the
+
+congruent mod 12.
+
+numbers on the same ray are
+
+One full turn is 12 steps, so
+
+What you see
+
+Plate 12
+
+269
+
+1
+k=2
+
+k=5
+
+5
+
+1
+
+100 = 6 × 16 + 4 ⇒ 2100 ≡ 24 ≡ 7 (mod 9)
+
+k=4
+
+7
+
+2k mod 9
+
+2026 = 4 × 506 + 2 ⇒ 72026 ≡ 72 ≡ 9 (mod 10)
+
+9
+
+k=6
+
+2
+
+k=1
+
+The rule: divide the exponent by the cycle length; the remainder gives the position.
+
+k=3
+
+3
+
+7k mod 10
+
+Visual Guide · Number Theory
+
+k=4
+
+7
+
+k=1
+
+Powers go round in cycles
+
+Unit 2 · Congruences
+
+8
+
+4
+
+k=3
+
+k=2
+
+p. 188
+p. 462
+
+Unit 2 · Lesson 3
+Unit 5 · Lesson 1
+
+In the book
+
+called the “order”.
+
+In Unit 5 the length of this cycle is
+
+computed.
+
+again: this is how large powers are
+
+Once we reach 1 the cycle starts
+
+every 6 steps.
+
+The remainders of 2k mod 9 repeat
+
+9, 3, 1.
+
+last digit) repeat every 4 steps: 7,
+
+The remainders of 7k mod 10 (the
+
+What you see
+
+Plate 13
+
+270
+
+1
+
+11
+
+10
+
+5
+
+1
+
+2
+
+Visual Guide · Number Theory
+
+6
+
+0
+
+0
+
+2
+
+7
+
+12
+
+2
+
+x mod 5 →
+
+8
+
+13
+
+3
+
+3
+
+14
+
+4
+
+9
+
+4
+
+×
+
+1
+
+×
+
+1
+
+3
+
+×
+
+3
+
+2 and 4 are not coprime: half of the cells are empty
+
+2
+
+×
+
+0
+
+0
+
+2
+
+1
+
+x mod 4 →
+
+0
+
+x mod 2 ↓
+
+3 and 5 are coprime: every cell has exactly one number
+
+1
+
+0
+
+x mod 3 ↓
+
+Why the Chinese Remainder Theorem works
+
+Unit 2 · Congruences
+
+p. 246
+p. 564
+
+Unit 2 · Lesson 9
+Answer Templates
+
+In the book
+
+must be coprime.
+
+solution. This is why the moduli
+
+empty: some systems have no
+
+With 2 and 4 some cells stay
+
+x ≡ 8 (mod 15).
+
+x ≡ 3 (mod 5) is one cell:
+
+Example: x ≡ 2 (mod 3) and
+
+all 15 cells, each exactly once.
+
+x mod 5. The numbers 0 to 14 fill
+
+The row is x mod 3 and the column
+
+What you see
+
+Plate 14
+
+​
+
+Visual Guide · Number Theory
+
+​
+
+​
+
+solutions: x0 + k m
+, k = 0, … , d − 1
+d
+
+​
+
+x ≡ 4, 9, 14 (mod 15)
+
+2−1 ≡ 3 : x ≡ 9 ≡ 4 (mod 5)
+
+​
+
+multiply by the inverse of ad to get x0
+
+​
+
+2x ≡ 3 (mod 5)
+
+​
+
+divide by d: ad x ≡ db (mod m
+d)
+
+3∣9
+
+d = gcd(6, 15) = 3
+
+compute d = gcd(a, m)
+
+does d ∣ b? if not: no solution
+
+6x ≡ 9 (mod 15)
+
+Example
+
+ax ≡ b (mod m)
+
+Solving a linear congruence step by step
+
+Unit 2 · Congruences
+
+✓
+
+271
+
+p. 226
+p. 234
+
+Unit 2 · Lesson 7
+Unit 2 · Lesson 8
+
+In the book
+
+3 solutions modulo 15.
+
+In the example d = 3, so there are
+
+an inverse.
+
+coprime to the modulus, so it has
+
+After dividing by d the coefficient is
+
+there are solutions and how many.
+
+d = gcd(a, m): it decides whether
+
+The whole method depends on
+
+What you see
+
+Plate 15
 
 Unit 3
 
@@ -15674,7 +17622,7 @@ Computing Remainders
 
 Theorem
 
-255
+272
 
 Theorem
 
@@ -15744,7 +17692,7 @@ Lesson 5: Applications of Wilson
 
 x2 ≡ −1
 
-256
+273
 
 Strand 3: Divisor functions
 Lesson 6: d(n) and σ(n)
@@ -15832,7 +17780,7 @@ d(n) the number of divisors and σ(n) their sum.
 After this part you will be able to: compute ak mod p quickly, prove " p divides np − n ",
 compute products like 12 ⋅ 32 ⋯ (p − 2)2 mod p , compute d(n) and σ(n) , and solve d(n) = k .
 
-257
+274
 
 A suggested study plan (4 sessions):
 1. Session 1: Lesson 1 (the residue lemma) and Lesson 2 (Fermat).
@@ -15862,7 +17810,7 @@ quotient and remainder, and each simplification on its own line.
 A reminder that comes up often: " a ≡ r (mod m) " means: when a is divided by m the
 remainder is r . For example 16 = 1 × 13 + 3 , so 16 ≡ 3 (mod 13) .
 
-258
+275
 
 Unit 3 · Lesson 1 of 8
 In this lesson
@@ -15937,7 +17885,7 @@ Remainder on division by 7
 
 The remainders are 3, 6, 2, 5, 1, 4 . Notice: they are exactly 1, 2, 3, 4, 5, 6 , but shuffled, with no zero
 and no repetition.
-259
+276
 
 This is exactly what Lemma 3.1 says. It works on condition that the number we multiply by (here 3)
 has no common factor with the modulus (here 7), i.e. gcd(3, 7) = 1 .
@@ -16013,7 +17961,7 @@ modulo m . The remainders obtained are
 
 1, 2, 3, … , m − 1
 
-260
+277
 
 (2)
 
@@ -16056,7 +18004,7 @@ Proof. The only positive divisors of p are 1 and p . And p does not divide (p �
 Euclid's lemma (Lemma 1.7) it would have to divide one of the factors, all of which are smaller than p . So the
 gcd is 1 . ■
 
-261
+278
 
 In simple words: (p − 1)! is a product of numbers that are all smaller than p . And the prime p
 cannot divide a product of numbers smaller than itself (because it does not split into smaller factors).
@@ -16110,7 +18058,7 @@ The remainders on division by 8:
 ⇒4
 18 = 2 × 8 + 2
 
-262
+279
 
 ⇒2
 24 = 3 × 8 + 0
@@ -16166,7 +18114,7 @@ Prove: if gcd(a, m) = 1 , no two of a, 2a, … , (m − 1)a are congruent modulo
 
 Use Lemma 3.1 (without Fermat) to prove that 36 ≡ 1 (mod 7) .
 
-263
+280
 
 9. Hard
 
@@ -16204,7 +18152,7 @@ Solutions to Lesson 1 (open after you try)
 ⇒9
 The remainders: 2, 4, 6, 8, 10, 1, 3, 5, 7, 9 , which are 1, … , 10 in a different order ✓
 
-264
+281
 
 2. The condition:
 
@@ -16260,7 +18208,7 @@ step by step").
 7. They are the first and second parts of the proof of Lemma 3.1 above (see "The proof explained
 step by step").
 
-265
+282
 
 8. The idea: multiply all the numbers together, so 36 appears on one side and 6! on both sides.
 Step 1: gcd(3, 7) = 1 , so by Lemma 3.1 the remainders of 3 ⋅ 1, 3 ⋅ 2, … , 3 ⋅ 6 are 1, 2, … , 6 in
@@ -16307,7 +18255,7 @@ Compute the powers of 2 mod 11 (multiply by 2 at each step):
 210 ≡ 12 ≡ 1
 The answer: 2, 22 , … , 210 , with remainders 2, 4, 8, 5, 10, 9, 7, 3, 6, 1 : all the remainders 1, … , 10 .
 
-266
+283
 
 Link to Unit 5: since the powers of 2 run through every remainder, we say that 2 is a primitive root
 mod 11.
@@ -16360,7 +18308,7 @@ B) 1
 C) 6
 D) 720
 
-267
+284
 
 Choose
 
@@ -16401,7 +18349,7 @@ Where this fits
 You need first: Lesson 1, and large powers (Unit 2, Lesson 3).
 You will use it in: Lesson 3, Euler (Unit 4), and Euler's criterion a(p−1)/2 ≡ ±1 (Unit 5).
 
-268
+285
 
 Recall From Unit 2 (Lesson 3)
 
@@ -16461,7 +18409,7 @@ The big benefit: since 36 ≡ 1 , every 6 powers "disappear". For example 3100 :
 100 = 16 × 6 + 4 , so 3100 = (36 )16 ⋅ 34 ≡ 116 ⋅ 34 ≡ 4 . We computed the remainder of a huge
 number in two lines!
 
-269
+286
 
 a1
 
@@ -16587,7 +18535,7 @@ product), the two products are congruent:
 
 a ⋅ 2a ⋅ 3a ⋯ (p − 1)a ≡ 1 ⋅ 2 ⋅ 3 ⋯ (p − 1)
 
-270
+287
 
 3. Rearrange the left side: it contains p − 1 copies of a , and the rest is 1 ⋅ 2 ⋯ (p − 1) = (p − 1)!
 :
@@ -16635,7 +18583,7 @@ The two conditions: 13 is prime
 and 13 ∤ 2 ✓
 Fermat:
 
-271
+288
 
 212 ≡ 1 (mod 13)
 Divide the exponent:
@@ -16682,7 +18630,7 @@ so 26 ≡ 0
 and 26100 ≡ 0 (mod 13)
 Modulo 7:
 
-272
+289
 
 26 = 3 × 7 + 5
 so 26 ≡ 5
@@ -16751,7 +18699,7 @@ Simplify the exponents:
 ⇒ x103 ≡ x
 (Exponents are always reduced with respect to p − 1 = 102 , not p .)
 
-273
+290
 
 Simplify the coefficients:
 
@@ -16799,7 +18747,7 @@ The sum:
 
 1 + (−1) = 0 (mod 7) ■
 
-274
+291
 
 Worked example 6
 
@@ -16850,7 +18798,7 @@ Find the remainder of 21000 on division by 31.
 
 Find the remainder of 7100 on division by 77.
 
-275
+292
 
 7. Medium
 
@@ -16893,7 +18841,7 @@ Simplification:
 
 ⇒ remainder 3.
 
-276
+293
 
 2. Fermat:
 
@@ -16949,7 +18897,7 @@ Simplification:
 
 ⇒ remainder 1.
 
-277
+294
 
 6. 77 is not prime:
 
@@ -17015,7 +18963,7 @@ Check x = 1 :
 
 1+2−3=0 ✓
 
-278
+295
 
 8. 85 is not prime:
 
@@ -17073,7 +19021,7 @@ Check:
 
 67 = 13 × 5 + 2 ✓ and 67 = 3 × 17 + 16 ✓
 
-279
+296
 
 9. The first term: Fermat 212 ≡ 1 (mod 13) .
 
@@ -17131,7 +19079,7 @@ Step 3:
 
 31000 = (312 )83 ⋅ 34 ≡ 34 = 81
 
-280
+297
 
 Step 4:
 
@@ -17186,7 +19134,7 @@ True
 
 False
 
-281
+298
 
 3.
 
@@ -17221,7 +19169,7 @@ Study tip
 Always write: "13 is prime and 13 ∤ 5 , so by Fermat 512 ≡ 1 ". Stating the two conditions earns a
 mark.
 
-282
+299
 
 Unit 3 · Lesson 3 of 8
 In this lesson
@@ -17262,7 +19210,7 @@ n2 ≡ n (mod 2) ⇒ n3 = n2 ⋅ n ≡ n ⋅ n
 = n2 ≡ n ⇒ 2 ∣ n3 − n .
 gcd(2, 3) = 1 ⇒ 6 ∣ n3 − n ✓
 
-283
+300
 
 n5 − n
 
@@ -17324,7 +19272,7 @@ An example in numbers:
 p = 5 and k = 4 : 1 + 16 + 81 + 256 = 354
 and 354 = 70 × 5 + 4
 
-284
+301
 
 i.e. ≡ 4 ≡ −1 (mod 5) ✓
 
@@ -17413,7 +19361,7 @@ S5 = 12201 = 1743 × 7
 ​
 
 ⇒ ≡0✓
-285
+302
 
 So 7 divides the sum. ■
 
@@ -17470,7 +19418,7 @@ Show that 35 ∣ (36n − 26n ) for all n ∈ Z+ .
 
 Show that 30 ∣ (n5 − n) for every integer n .
 
-286
+303
 
 6. Medium
 
@@ -17521,7 +19469,7 @@ Result:
 
 35 ∣ (36n − 26n ) ■
 
-287
+304
 
 5. Tool 3: 30 = 2 × 3 × 5 , and the numbers 2, 3, 5 are pairwise relatively prime.
 Modulo 5: n5 ≡ n (Tool 2) ✓
@@ -17559,7 +19507,7 @@ The expression:
 ≡ ap − ap − a + a = 0 ✓
 Result: pq divides the expression. ■
 
-288
+305
 
 9. Step 1: np ≡ n and mp ≡ m , so 0 ≡ np + mp ≡ n + m (mod p) .
 That is p ∣ n + m
@@ -17621,7 +19569,7 @@ Step 5: 2, 3 and 11 are pairwise coprime
 
 ⇒ 66 ∣ n11 − n ■
 
-289
+306
 
 7
 
@@ -17708,7 +19656,7 @@ True
 
 False
 
-290
+307
 
 2.
 
@@ -17753,7 +19701,7 @@ Study tip
 Factor the required number into primes, prove divisibility by each factor on a separate line, then
 combine with the sentence: "and they are pairwise relatively prime".
 
-291
+308
 
 Unit 3 · Lesson 4 of 8
 In this lesson
@@ -17810,7 +19758,7 @@ So 6!
 This is Wilson's theorem: (p − 1)! ≡ −1 (mod p) for every prime p . The reason is that all the
 numbers cancel in pairs, leaving only 1 and p − 1 .
 
-292
+309
 
 Why are only 1 and p − 1 their own inverses? Because "its own inverse" means x ⋅ x ≡ 1 , i.e.
 
@@ -17868,7 +19816,7 @@ The proof explained:
 
 r2 ≡ 1 means p ∣ r2 − 1 .
 
-293
+310
 
 Factor the difference of squares: r2 − 1 = (r − 1)(r + 1) .
 If a prime divides a product, it divides one of the two factors (Unit 1).
@@ -17909,7 +19857,7 @@ a is one of the numbers 1, 2, … , p − 1 , so it is a factor of (p − 1)! , 
 From (1) and (2): a divides the difference [(p − 1)! + 1] − (p − 1)! = 1 , i.e. a ∣ 1 .
 But a ≥ 2 , a contradiction. So p is prime.
 
-294
+311
 
 Proof The written proof
 
@@ -17957,7 +19905,7 @@ Worked example 2
 For n = 8 (composite): 7! = 5040 = 630 × 8 + 0 ≡ 0 , not −1 ≡ 7 . So 8 is not prime, in agreement
 with Wilson.
 
-295
+312
 
 Common mistakes
 
@@ -18016,7 +19964,7 @@ Multiple choice with reasons: if n > 4 is composite then (n − 1)! mod n equals
 (C) 1
 (D) n − 1
 
-296
+313
 
 Solutions to Lesson 4 (open after you try)
 1.
@@ -18059,7 +20007,7 @@ So there are 4 solutions:
 There is no contradiction because 8 is not prime: from 8 ∣ (r − 1)(r + 1) we cannot conclude
 that 8 divides one of the factors (for example r = 3 : 8 ∣ 2 × 4 but 8 ∤ 2 and 8 ∤ 4 ).
 
-297
+314
 
 6. Find the pairs modulo 13:
 
@@ -18115,7 +20063,7 @@ Find the inverse of each number from 2 to 11 mod 13:
 ⇒ the pair (2, 7)
 3 × 9 = 27 = 2 × 13 + 1
 
-298
+315
 
 ⇒ the pair (3, 9)
 4 × 10 = 40 = 3 × 13 + 1
@@ -18166,7 +20114,7 @@ Check yourself
 3. (From Unit 2) Find the inverse of 5 mod 13.
 4. (From Lesson 2) What is 1212 mod 13 ?
 
-299
+316
 
 Answers
 1.
@@ -18242,7 +20190,7 @@ p+1
 C) 1 and p − 1
 D) 1 and 2
 
-300
+317
 
 Answer key
 1. True — Wilson with p = 11 .
@@ -18284,7 +20232,7 @@ Recall From Lesson 4 and from Unit 2 (Lesson 1)
 (p − 1)! ≡ −1 (mod p) . And the basic trick: p − k ≡ −k (mod p) . For example mod 11: 10 ≡ −1 ,
 9 ≡ −2 , 8 ≡ −3 . This way we turn half of the factors into small negative numbers.
 
-301
+318
 
 The idea
 
@@ -18348,7 +20296,7 @@ a negative).
 if p is large).
 6. Turn a negative answer into a positive one by adding p .
 
-302
+319
 
 Worked example 1
 
@@ -18406,7 +20354,7 @@ We need the inverse of 8 modulo 89 (by Euclid):
 8=8×1+0
 (Euclid ends quickly because the first remainder is 1.)
 
-303
+320
 
 Working back:
 
@@ -18468,7 +20416,7 @@ ap ≡ a (mod p)
 The second term (Wilson): (p − 1)! ≡ −1 , so (p − 1)! a ≡ −a .
 The sum: a + (−a) = 0 , so p divides the expression. ■
 
-304
+321
 
 Worked example 5
 
@@ -18546,7 +20494,7 @@ Find the remainder of 15! on division by 17.
 
 Find the remainder of 8! on division by 11.
 
-305
+322
 
 4. Medium
 
@@ -18615,7 +20563,7 @@ so 16! ≡ −15!
 ⇒ multiply by −1 : 15! ≡ 1 .
 The remainder is 1.
 
-306
+323
 
 3. Wilson:
 
@@ -18653,7 +20601,7 @@ The remainder is 14.
 ⇒ 40! ≡ 21
 The remainder is 21.
 
-307
+324
 
 6. Wilson:
 
@@ -18698,7 +20646,7 @@ y ≡ −39
 = 2(p − 3)!
 So 2(p − 3)! ≡ −1 (mod p) . ■
 
-308
+325
 
 9. Step 1: split (p − 1)! into two halves:
 
@@ -18808,7 +20756,7 @@ Step 2 ( 36! ):
 
 40! = 36! × 37 × 38 × 39 × 40
 
-309
+326
 
 37 ≡ −4, 38 ≡ −3, 39 ≡ −2, 40 ≡ −1 (four factors)
 37 ⋅ 38 ⋅ 39 ⋅ 40 ≡ (−1)4 ⋅ 4! = 24
@@ -18893,7 +20841,7 @@ p+1
 
 12 ⋅ 32 ⋯ (p − 2)2 ≡ (−1) 2
 
-310
+327
 
 ​
 
@@ -18993,7 +20941,7 @@ True
 
 False
 
-311
+328
 
 3.
 
@@ -19051,7 +20999,7 @@ In any "Use Wilson’s theorem" question start with the line (p − 1)! ≡ −1
 
 (p − 1)! into the required parts. This structure alone earns half the marks.
 
-312
+329
 
 Unit 3 · Lesson 6 of 8
 In this lesson
@@ -19174,7 +21122,7 @@ choose a power of 3 from {0, 1} (2 choices):
 The table has 3 × 2 = 6 cells = 6 divisors. This is the formula for d(n) : (exponent + 1) for each
 prime, then multiply.
 
-313
+330
 
 And for the sum: each row = (1 + 3)× (a power of 2), so the sum is
 
@@ -19242,7 +21190,7 @@ Prime power decomposition: n = pα1 1 pα2 2 ⋯ pαk k (Unit 1).
 
 The geometric series: 1 + p + p2 + ⋯ + pk =
 
-314
+331
 
 4
 pk+1 − 1
@@ -19315,7 +21263,7 @@ Why? Each divisor is built by choosing an exponent for each prime: for p1 we hav
 
 table in the simple explanation).
 
-315
+332
 
 Step by step The proof explained (by induction on the number of primes k)
 
@@ -19431,7 +21379,7 @@ i=1
 How to use it: for each prime p with exponent α compute
 it is small), then multiply the results.
 
-316
+333
 
 pα+1 −1
 α
@@ -19540,7 +21488,7 @@ d : the exponents 3, 2, 1
 σ(32 ) = 1 + 3 + 9 = 13
 σ(7) = 1 + 7 = 8
 
-317
+334
 
 σ(504) = 15 × 13 × 8 = 195 × 8
 = 1560
@@ -19616,7 +21564,7 @@ e
 
 ​
 
-318
+335
 
 10. Hard
 
@@ -19672,7 +21620,7 @@ d = (4 + 1)(2 + 1)(1 + 1)
 σ(5) = 6
 σ = 31 × 13 × 6 = 403 × 6 = 2418
 
-319
+336
 
 5. Factorization:
 
@@ -19714,7 +21662,7 @@ Step 3: the smallest is 48 .
 Check: the divisors of 48 are 1, 2, 3, 4, 6, 8, 12, 16, 24, 48 : there are 10 ✓
 Rule: for the smallest number, give the largest exponent to the smallest prime.
 
-320
+337
 
 Worked example Prove that the number of divisors of n is odd if and only if n is a perfect
 
@@ -19787,7 +21735,7 @@ True
 
 False
 
-321
+338
 
 3.
 
@@ -19822,7 +21770,7 @@ Study tip
 Write the factorization first on its own line, then the formula, then the substitution. Even if you make
 an arithmetic slip, you get the marks for the method.
 
-322
+339
 
 Unit 3 · Lesson 7 of 8
 In this lesson
@@ -19860,7 +21808,7 @@ d(6) × d(6) = 4 × 4 = 16 =
 9✗
 Why does it fail? Because the two numbers share factors, so some divisors are counted twice.
 
-323
+340
 
 1
 
@@ -19933,7 +21881,7 @@ The calculation explained:
 = 18 .
 100 = 22 ⋅ 52 ⇒ d(100) = 3 × 3 = 9 and σ(100)
 
-324
+341
 
 = (1 + 2 + 4)(1 + 5 + 25)
 = 7 × 31 = 217 .
@@ -20023,7 +21971,7 @@ A simple counterexample: d(3 ⋅ 3) = d(9) = 3 (the divisors 1, 3, 9), but d(3) 
 because gcd(3, 3) = 3 =
  1.
 
-325
+342
 
 Common mistakes
 
@@ -20085,7 +22033,7 @@ Multiple choice: which function is not multiplicative?
 (C) f (n) = n2
 (D) f (n) = 2n
 
-326
+343
 
 Solutions to Lesson 7 (open after you try)
 1.
@@ -20135,7 +22083,7 @@ f (360) = 5 × 5 × 6 = 150
 9. False
 the counterexample m = n = 10 is explained above.
 
-327
+344
 
 10. (D)
 
@@ -20178,7 +22126,7 @@ Answers
 2. Directly: 1 + 3 + 5 + 15 = 24 . By multiplicativity: σ(3)σ(5) = 4 × 6 = 24 ✓
 3. Its divisors are 1, p, p2 , … , pa , and there are a + 1 of them.
 
-328
+345
 
 Lesson 7 quiz 4 questions
 
@@ -20235,7 +22183,7 @@ Study tip
 When you use multiplicativity, state the condition explicitly: "because gcd(2k−1 , 2k − 1) = 1 ".
 Without it the proof is incomplete.
 
-329
+346
 
 Unit 3 · Lesson 8 of 8
 In this lesson
@@ -20276,7 +22224,7 @@ write 12 as a product of numbers greater than 1?
 The smallest n : put the largest exponent on the smallest prime (2), the next on 3, and so on. Then
 compare the forms.
 
-330
+347
 
 write 12 = (exponent + 1) × (exponent + 1) × … in every way
 
@@ -20382,7 +22330,7 @@ The product of all positive divisors of n is nd(n)/2 .
 Odd and even divisors explained:
 An odd divisor does not contain 2, i.e. the exponent of 2 in it is zero (only one choice), so we multiply
 
-331
+348
 
 (mi + 1) for the other primes only.
 ​
@@ -20455,7 +22403,7 @@ k∣n
 
 Since P > 0 , P = nd(n)/2 . ■
 
-332
+349
 
 The idea: arrange the divisors in pairs (d, n/d) , and the product of each pair is n .
 Example: the divisors of 12: (1, 12) , (2, 6) , (3, 4) , three pairs, each with product 12, so the product
@@ -20520,7 +22468,7 @@ n = p7 ,
 p31 p2 ,
 ​
 
-333
+350
 
 ​
 
@@ -20582,7 +22530,7 @@ Find all n such that d(n) = 6 and σ(n) = 28 .
 
 ​
 
-334
+351
 
 Solutions to Lesson 8 (open after you try)
 1. 3 is prime, so its only factorization is 3 itself.
@@ -20637,7 +22585,7 @@ Check:
 
 6 + 18 = 24 = d(360) ✓
 
-335
+352
 
 4. Factorizations of 15:
 
@@ -20720,7 +22668,7 @@ p51 p2 : 25 × 3 = 96
 The smallest is 60.
 9. See the proof and its explanation above.
 
-336
+353
 
 10. Step 1: d(n) = 6 gives n = p5 or n = p2 q .
 The form p5 : the smallest value of σ is at p = 2 : 1 + 2 + 4 + 8 + 16 + 32 = 63 > 28 .
@@ -20775,7 +22723,7 @@ Step 2 (the forms):
 
 ⇒ n = p3 q 2
 
-337
+354
 
 3×2×2
 
@@ -20826,7 +22774,7 @@ d(12) = 6
 ⇒ 123 = 1728
 3. 0 (Wilson).
 
-338
+355
 
 4.
 
@@ -20889,7 +22837,7 @@ Answer key
 3. D) 12 — p2 q has smallest 22 ⋅ 3 = 12 , and p5 has smallest 32.
 4. D) 4 — p11 , p5 q , p3 q 2 , p2 qr .
 
-339
+356
 
 Study tip
 
@@ -20958,7 +22906,7 @@ Answers
 
 ⇒ 6 ∣ n3 − n
 
-340
+357
 
 3.
 
@@ -21007,7 +22955,7 @@ M2 = 3 ≡ 3 (mod 4)
 5=4+1 ✓
 ​
 
-341
+358
 
 Unit 3 Test
 
@@ -21086,7 +23034,7 @@ B) 4
 C) 1
 D) 10
 
-342
+359
 
 8.
 
@@ -21145,7 +23093,7 @@ B) 30
 C) 24
 D) 16
 
-343
+360
 
 Answer key
 1. True — 11 is prime and 11 ∤ 2 .
@@ -21165,7 +23113,615 @@ p+1
 11. B) 217 — (1 + 2 + 4)(1 + 5 + 25) = 7 × 31 = 217 .
 12. C) 24 — The forms p7 , p3 q and pqr : the smallest are 128, 24 and 30.
 
-344
+361
+
+Unit 3
+
+Proofs using Fermat
+
+Visual Guide · Number Theory
+
+key idea in one line.
+
+The unit on one page: 8 lessons, each with its
+
+What you see
+
+4
+
+U (p) and Wilson's theorem
+(p − 1)! ≡ −1 (mod p)
+
+ap ≡ a (mod p) for every a
+
+3
+
+write it from memory.
+
+Unit 3 · Lesson 8
+
+Unit 3 · Lesson 1
+
+book, in order.
+Try this: cover the second line of each card and
+
+In the book
+
+n a perfect square
+
+Problems on d and σ
+
+d(n) odd
+
+8
+
+7 Multiplicative functions
+gcd(m, n) = 1 ⇒ f (mn) = f (m)f (n)
+
+The numbers are the lesson numbers in the
+
+Functions
+
+Fermat, Wilson and Divisor
+
+​
+
+6 d(n) and σ(n)
+d(n) = (a1 + 1) ⋯ (ak + 1)
+
+2 Fermat's little theorem
+p ∤ a ⇒ ap−1 ≡ 1 (mod p)
+​
+
+5 Applications of Wilson
+(p − 2)! ≡ 1 (mod p)
+
+1 The residue lemma
+p ∤ a: a, 2a, … , (p − 1)a leave 1, … , p − 1
+
+Mind map of Unit 3
+
+Unit 3 · Fermat, Wilson and Divisor Functions
+
+⟺
+
+362
+
+p. 347
+
+p. 276
+
+Plate 16
+
+Fermat's little theorem
+
+Wilson's theorem
+
+square
+
+Visual Guide · Number Theory
+
+d(n) odd
+
+Problems
+
+(p − 2)! ≡ 1 (mod p)
+
+Applications
+
+(p − 1)! ≡ −1 (mod p)
+
+a+1
+
+σ(pa ) = p p−1−1
+
+d(n), σ(n)
+​
+
+compute p^a only
+
+f (mn) = f (m)f (n)
+
+Multiplicative function
+
+ap−1 ≡ 1 (mod p)
+
+a, 2a, … , (p − 1)a rearrange 1, … , p − 1
+
+multiply all
+
+⇒ x ≡ ±1
+
+pair each number with its inverse
+
+2
+
+Residue lemma 3.1
+
+(Unit 2)
+
+Complete residue system
+
+x ≡ 1 (mod p)
+
+(Unit 2)
+
+Inverses
+
+Concept map: Fermat, Wilson and divisors
+
+Unit 3 · Fermat, Wilson and Divisor Functions
+
+⟺
+
+363
+(Unit 1)
+
+Unique factorization
+
+ap ≡ a (mod p)
+
+Proofs, remainders
+
+p. 309
+p. 340
+
+Unit 3 · Lesson 7
+
+p. 285
+
+Unit 3 · Lesson 2
+Unit 3 · Lesson 4
+
+p. 276
+
+Unit 3 · Lesson 1
+
+In the book
+
+enough.
+
+multiplicative, so prime powers are
+
+The divisor functions are
+
+its inverse, except 1 and p − 1.
+
+Wilson: each number cancels with
+
+mod p.
+
+a does not change their product
+
+Fermat: multiplying 1, … , p − 1 by
+
+divisor functions.
+
+lines: Fermat, Wilson, and the
+
+The unit has three almost separate
+
+What you see
+
+Plate 17
+
+364
+
+Visual Guide · Number Theory
+
+1
+
+6
+
+a=6
+
+6
+
+6
+
+1
+
+6
+
+1
+
+1
+
+k=3
+
+1
+
+2
+
+4
+
+4
+
+2
+
+1
+
+k=4
+
+6
+
+3
+
+2
+
+5
+
+4
+
+1
+
+k=5
+
+The last column is all 1: a6 ≡ 1 (mod 7)
+
+4
+
+5
+
+a=5
+
+2
+
+3
+
+a=3
+
+2
+
+4
+
+2
+
+a=2
+
+4
+
+1
+
+1
+
+a=1
+
+a=4
+
+k=2
+
+k=1
+
+Powers modulo 7: Fermat at a glance
+
+Unit 3 · Fermat, Wilson and Divisor Functions
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+k=6
+
+2
+
+6
+
+3
+
+6
+
+3
+
+1
+
+ord
+
+Unit 5 · Lesson 1
+
+Unit 3 · Lesson 2
+
+In the book
+
+primitive roots.
+
+remainder: Unit 5 calls them
+
+p. 462
+
+p. 285
+
+Rows 3 and 5 pass through every
+
+appears; it always divides 6.
+
+column (ord) is where 1 first
+
+Some rows reach 1 earlier. The last
+
+Fermat’s theorem for p = 7.
+
+Column k = 6 is all 1: this is
+
+mod 7.
+
+The cell in row a, column k is ak
+
+What you see
+
+Plate 18
+
+365
+
+9
+
+Visual Guide · Number Theory
+
+10
+
+11
+
+8
+
+12
+
+​
+
+6
+
+2
+
+5
+
+3
+
+5
+
+12! ≡ 1 ⋅ 12 ⋅ 1 ⋯ 1 ≡ −1 (mod 13)
+
+7
+
+1
+
+4
+1 and 12 are their own inverses
+
+6 × 11 = 66 ≡ 1
+
+5 × 8 = 40 ≡ 1
+
+Unit 3 · Lesson 5
+
+Unit 3 · Lesson 4
+
+In the book
+
+so 12! ≡ 12 ≡ −1.
+
+p. 318
+
+p. 309
+
+x2 ≡ 1 has only the solutions ±1;
+
+Only 1 and 12 remain, because
+
+pairs disappear from 12!.
+
+Each pair multiplies to ≡ 1, so the
+
+3 × 9 = 27 ≡ 1
+4 × 10 = 40 ≡ 1
+
+to its inverse mod 13.
+
+circle; each chord joins a number
+
+The numbers 1 to 12 are on the
+
+What you see
+
+Plate 19
+
+2 × 7 = 14 ≡ 1
+
+Wilson's theorem: each number with its inverse
+
+Unit 3 · Fermat, Wilson and Divisor Functions
+
+366
+
+36
+
+12
+
+4
+
+22
+
+72
+
+24
+
+8
+
+23
+
+Visual Guide · Number Theory
+
+Every divisor picks a power of 2 (column) and a power of 3 (row) independently.
+
+σ(72) = (1 + 2 + 4 + 8)(1 + 3 + 9) = 15 × 13 = 195
+
+d(72) = (3 + 1)(2 + 1) = 4 × 3 = 12
+
+18
+
+6
+
+3
+
+31
+
+9
+
+2
+
+1
+
+30
+
+32
+
+21
+
+20
+
+The divisors of 72 in a grid
+
+Unit 3 · Fermat, Wilson and Divisor Functions
+
+Σ = 135
+
+Σ = 45
+
+Σ = 15
+
+p. 330
+p. 340
+
+Unit 3 · Lesson 6
+Unit 3 · Lesson 7
+
+In the book
+
+this is why σ is multiplicative.
+
+of a row sum and a column sum:
+
+The sum of all cells is the product
+
+​
+
+d(n) = ∏(ai + 1).
+
+There are 4 × 3 = 12 cells: this is
+
+with 0 ≤ i ≤ 3, 0 ≤ j ≤ 2.
+
+72 = 23 ⋅ 32 : every divisor is 2i 3j
+
+What you see
+
+Plate 20
+
+367
+
+1
+
+1
+
+4
+
+9
+
+10
+
+perfect square: d(n) odd
+
+5
+
+Visual Guide · Number Theory
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+d(n)
+
+15
+
+16
+
+25
+
+not a square: d(n) even
+
+n
+
+20
+
+25
+
+The number of divisors d(n) for 1 to 40
+
+Unit 3 · Fermat, Wilson and Divisor Functions
+
+30
+
+prime: d(p) = 2
+
+35
+
+36
+
+40
+
+​
+
+n pairs with
+
+p. 330
+p. 347
+
+Unit 3 · Lesson 6
+Unit 3 · Lesson 8
+
+In the book
+
+the shortest bars after 1.
+
+Primes have exactly two divisors:
+
+coloured bars).
+
+itself, so the count is odd (the
+
+In a perfect square
+
+of them.
+
+so there is usually an even number
+
+Divisors come in pairs k and n/k ,
+
+What you see
+
+Plate 21
 
 Unit 4
 
@@ -21218,7 +23774,7 @@ Proof)
 
 9
 
-345
+368
 
 Applications of Euler's Theorem
 
@@ -21280,7 +23836,7 @@ Lesson 6: Properties of ϕ
 
 ★ n = 2ϕ(n) ⇒ n = 2j
 
-346
+369
 
 Strand 3: Euler's theorem
 Lesson 7: Groups and Lagrange
@@ -21368,7 +23924,7 @@ remainder of nested exponents like 117
 
 mod 100 .
 
-347
+370
 
 Suggested study order (4 sessions):
 1. Session 1: Lessons 1, 2 and 3 (perfect numbers). One of the most important problem types.
@@ -21395,7 +23951,7 @@ Then the formal statement, then an explanation of the proof in plain words, then
 In the examples and solutions every step is on its own line, with its reason.
 The sign ⇒ means "so" or "hence".
 
-348
+371
 
 Unit 4 · Lesson 1 of 9
 In this lesson
@@ -21437,7 +23993,7 @@ In the language of σ : σ(n) adds all the divisors including n itself. If the s
 Example: σ(6) = 1 + 2 + 3 + 6 = 12 = 2 × 6 ✓
 A strange fact: perfect numbers are very rare: 6, 28, 496, 8128, … , and all the known ones are even.
 
-349
+372
 
 6
 
@@ -21513,7 +24069,7 @@ Proof. If k ∣ n , then n = k ⋅ nk , so nk ∣ n . Applying the map k ↦ nk 
 
 one correspondence from the set of positive divisors of n to itself. ■
 
-350
+373
 
 1
 
@@ -21610,7 +24166,7 @@ For it to be perfect we need 1 + p = 2p
 ⇒ p=1
 and 1 is not prime
 
-351
+374
 
 Or: 1 + p < p + p = 2p because p > 1
 
@@ -21672,7 +24228,7 @@ Common mistakes
 The definition excludes n itself; the formula with σ is σ(n) = 2n , not σ(n) = n .
 In the proof of the reciprocal formula do not forget to cite Lemma 4.1 ( d ∣ n ⟺ n/d ∣ n ).
 
-352
+375
 
 Exercises Lesson 1
 
@@ -21725,7 +24281,7 @@ Multiple choice: the number of perfect numbers between 1 and 100:
 (C) 3
 (D) 4
 
-353
+376
 
 Solutions to Lesson 1 (open after you try)
 1. The divisors of 28:
@@ -21807,7 +24363,7 @@ The sum:
 7. See Example 1 and its explanation.
 8. See the proof and its explanation above.
 
-354
+377
 
 ​
 
@@ -21873,7 +24429,7 @@ The answer: 6, 28, 496, 8128 . Check for 8128:
 
 σ(8128) = σ(26 )σ(127) = 127 × 128 = 16256 = 2 × 8128 ✓
 
-355
+378
 
 Why skip k = 4 ? 23 ⋅ 15 = 120 and σ(120) = 360 =
  240 , so 120 is not perfect.
@@ -21944,7 +24500,7 @@ True
 
 False
 
-356
+379
 
 3.
 
@@ -21980,7 +24536,7 @@ Study tip
 In "Is N perfect?" first check: is N a multiple of a known perfect number (6, 28, 496, 8128)? If so, the
 answer is "no" in one line.
 
-357
+380
 
 Unit 4 · Lesson 2 of 9
 In this lesson
@@ -22060,7 +24616,7 @@ Why does it work? σ(2k−1 )
 = 2k (because 2k − 1 is prime). Multiply: (2k − 1) × 2k
 = 2 × [2k−1 (2k − 1)] = 2n ✓
 
-358
+381
 
 When is 2k − 1 prime? Only if k is prime (but not always!). For example k = 4 is composite ⇒
 
@@ -22138,7 +24694,7 @@ Proof. The two factors are coprime (Lemma 4.2) and σ is multiplicative. Also
 
 σ(2k−1 ) = 1 + 2 + ⋯ + 2k−1 = 2k − 1 , and since 2k − 1 is prime, σ(2k − 1) = 2k . Therefore
 
-359
+382
 
 σ(n) = (2k − 1) ⋅ 2k = 2 ⋅ 2k−1 (2k − 1) = 2n. ■
 The proof explained step by step:
@@ -22218,7 +24774,7 @@ The perfect numbers (multiply by 2p−1 ):
 
 21 × 3 = 6
 22 × 7 = 28
-360
+383
 
 24 × 31 = 496
 26 × 127 = 8128
@@ -22268,7 +24824,7 @@ Show that 211 − 1 is composite using congruences.
 
 Prove: if 2k − 1 is prime then k is prime.
 
-361
+384
 
 10. Hard
 
@@ -22317,7 +24873,7 @@ With a = 5 ( b = 3 ): 215 − 1 = (25 )3 − 1 is divisible by 25 − 1 = 31 .
 
 = 7 × 31 × 151 .)
 
-362
+385
 
 8. Compute 211 modulo 23:
 
@@ -22369,7 +24925,7 @@ and 1 < 2a − 1 < 2k − 1
 
 ⇒ composite. So 2k − 1 prime ⟹ k prime ■
 
-363
+386
 
 Worked example The converse is false: k prime does not mean 2k − 1 is prime
 
@@ -22418,7 +24974,7 @@ True
 
 False
 
-364
+387
 
 2.
 
@@ -22463,7 +25019,7 @@ Study tip
 Euclid's proof is four lines: σ(2k−1 ) , then σ(2k − 1) , then the gcd, then the product. Learn them in this
 order.
 
-365
+388
 
 Unit 4 · Lesson 3 of 9
 In this lesson
@@ -22499,7 +25055,7 @@ m odd, and check: does m equal 2k − 1 and is it prime? If not ⇒ not perfect.
 A nice observation: every even perfect number ends in the digit 6 or 8: 6, 28, 496, 8128, 33550336, …
 (the proof uses congruences modulo 10.)
 
-366
+389
 
 last digit
 
@@ -22608,7 +25164,7 @@ k ≥ 2 because n is even).
 is no other divisor, i.e. m has only two divisors ⇒ m is prime and M = 1 .
 8. So m = 2k − 1 is prime, and n = 2k−1 (2k − 1) .
 
-367
+390
 
 Proof
 
@@ -22653,7 +25209,7 @@ Theorem
 
 Theorem. The last decimal digit of an even perfect number is 6 or 8 .
 
-368
+391
 
 Proof. By Euler's theorem, n = 2p−1 (2p − 1) with 2p − 1 prime, so p is prime. If p = 2 , n = 6 . Otherwise p
 is odd, so p leaves remainder 1 or 3 on division by 4. Observe that 16 ≡ 6 (mod 10) , so by Lemma 4.3
@@ -22708,7 +25264,7 @@ For p = 13 (of the form 4k + 1 ), use the proof to predict the last digit of the
 
 corresponding perfect number, and check.
 
-369
+392
 
 7. Medium
 
@@ -22757,7 +25313,7 @@ Check:
 = 4096 × 8191 = 33550336
 ends in 6 ✓
 
-370
+393
 
 7. Let M = 2k − 1 , so 2k = M + 1 and 2k−1 = M2+1 .
 ​
@@ -22817,7 +25373,7 @@ The rule:
 
 p ≡ 1 (mod 4) ⇒ 6, and p ≡ 3 (mod 4) ⇒ 8 (and p = 2 ⇒ 6).
 
-371
+394
 
 Worked example Prove that every even perfect number ends in the digit 6 or 8.
 
@@ -22872,7 +25428,7 @@ True
 
 False
 
-372
+395
 
 2.
 
@@ -22917,7 +25473,7 @@ Study tip
 In the 6-or-8 proof do not forget the case p = 2 (the number 6). Many students go straight to the two
 cases and lose a mark.
 
-373
+396
 
 Unit 4 · Lesson 4 of 9
 In this lesson
@@ -22955,7 +25511,7 @@ pk there are pk−1 multiples of p . Subtract them:
 ϕ(pk ) = pk − pk−1
 Example: ϕ(9) = ϕ(32 ) = 9 − 3 = 6 . Check: 1, 2, 4, 5, 7, 8 (we crossed out 3, 6, 9) ✓
 
-374
+397
 
 1
 
@@ -23025,7 +25581,7 @@ Remark. For n ≥ 2 , U (n) has exactly ϕ(n) elements: x = n is never coprime t
 nothing. Hence ϕ(n) = ∣U (n)∣ for n ≥ 2 .
 Example. U (9) = {1, 2, 4, 5, 7, 8} and U (10) = {1, 3, 7, 9} , so ϕ(9) = 6 and ϕ(10) = 4 .
 
-375
+398
 
 Theorem
 
@@ -23074,7 +25630,7 @@ Write U (10) and find ϕ(10) .
 
 Write U (9) and find ϕ(9) .
 
-376
+399
 
 3. Easy
 
@@ -23132,7 +25688,7 @@ U (9) = {1, 2, 4, 5, 7, 8}
 
 ⇒ by the theorem ϕ(13) = 13 − 1 = 12 .
 4. See the two proofs and their explanations above.
-377
+400
 
 5. See the two proofs and their explanations above.
 6. 81 = 34 :
@@ -23169,7 +25725,7 @@ p(p − 1) = 42 . Look for two consecutive numbers with product 42: 7 × 6 = 42
 
 ⇒ ϕ = 49 − 7 = 42
 
-378
+401
 
 Worked example Compute ϕ(m) for m = 13, … , 24 .
 
@@ -23263,7 +25819,7 @@ Answers
 2. When n is prime.
 3. Complete: 0, … , 7 (8 numbers). Reduced: 1, 3, 5, 7 (4 numbers, ϕ(8) = 4 ).
 
-379
+402
 
 Lesson 4 quiz 4 questions
 
@@ -23321,7 +25877,7 @@ In "Define Euler’s ϕ " write the definition exactly: ϕ(n) is the number of i
 
 gcd(x, n) = 1 . Then give a small example.
 
-380
+403
 
 Unit 4 · Lesson 5 of 9
 In this lesson
@@ -23393,7 +25949,7 @@ A nice fact: the sum of ϕ(d) over all the divisors of n equals n . Example n = 
 
 1, 2, 5, 10 ⇒ 1 + 1 + 4 + 4 = 10 ✓
 
-381
+404
 
 1/12
 
@@ -23503,7 +26059,7 @@ Theorem φ is multiplicative
 
 Theorem. ϕ is multiplicative: ϕ(ab) = ϕ(a)ϕ(b) whenever gcd(a, b) = 1 .
 
-382
+405
 
 Proof idea The idea of the proof (the table of numbers)
 
@@ -23619,7 +26175,7 @@ Proof. Sort the numbers 1, 2, … , n according to their gcd with n . A number x
 
 x = gy with 1 ≤ y ≤ n/g and gcd(y, n/g) = 1 ; so there are ϕ(n/g) such x . Each x lands in exactly one
 
-383
+406
 
 group, so n = ∑g∣n ϕ(n/g) . By Lemma 4.1, as g runs over the divisors of n so does n/g , giving
 ​
@@ -23672,7 +26228,7 @@ Factor:
 ϕ = 16 × 18 × 20 × 42
 = 241920
 
-384
+407
 
 Worked example 2
 
@@ -23731,7 +26287,7 @@ Find all n with ϕ(n) = 4 .
 
 ​
 
-385
+408
 
 8. Hard
 
@@ -23788,7 +26344,7 @@ Or:
 
 ⇒ ϕ = 6 × 10 × 12 = 720
 
-386
+409
 
 6. The divisors of 12:
 
@@ -23848,7 +26404,7 @@ other prime lowers the product).
 2
 ​
 
-387
+410
 
 ​
 
@@ -23902,7 +26458,7 @@ Check yourself
 3. (From Unit 3) Why is ϕ(4 ⋅ 6) =
  ϕ(4)ϕ(6) ?
 
-388
+411
 
 Answers
 1.
@@ -23967,7 +26523,7 @@ B) 12
 C) 24
 D) 18
 
-389
+412
 
 Answer key
 1. False — It needs gcd(m, n) = 1 . Example: ϕ(4) = 2 =
@@ -24017,7 +26573,7 @@ Recall From Lessons 4 and 5
 ϕ(2k ) = 2k−1 and ϕ(2) = 1 . And if n = 2k m with m odd then gcd(2k , m) = 1 , so we use
 multiplicativity: ϕ(n) = ϕ(2k )ϕ(m) .
 
-390
+413
 
 The idea
 
@@ -24125,7 +26681,7 @@ Case 2 ( n = pk11 , p1 odd): ϕ = pk11 −1 (p1 − 1) , and p1 − 1 is even (o
 
 ⇒ even.
 
-391
+414
 
 Case 3 ( r ≥ 2 ): two different primes, so at least one of them is odd pi , and (pi − 1) is even and is a
 ​
@@ -24168,7 +26724,7 @@ a contradiction ■
 
 ​
 
-392
+415
 
 n odd
 n even
@@ -24227,7 +26783,7 @@ Show that 4 ∣ ϕ(n) if n has two distinct odd prime factors.
 
 Is σ(n) + ϕ(n) = n d(n) true for n = 4 ? What do you conclude?
 
-393
+416
 
 10. Hard
 
@@ -24278,7 +26834,7 @@ Both are even (odd minus 1)
 ⇒ their product is divisible by 2 × 2 = 4
 ⇒ 4 ∣ ϕ(n) ■
 
-394
+417
 
 9. n = 4 : its divisors are 1, 2, 4 .
 
@@ -24328,7 +26884,7 @@ Step 4: if m > 1 then ϕ(m) ≤ m − 1 < m (the number m itself is not relative
 ⇒ m=1
 ⇒ n = 2j ■
 
-395
+418
 
 In the sample exams
 
@@ -24388,7 +26944,7 @@ True
 
 False
 
-396
+419
 
 3.
 
@@ -24423,7 +26979,7 @@ Study tip
 Every proof about ϕ(2n) and ϕ(3n) starts with the same line: "write n = 2k m where m is odd". Write
 it first, then think.
 
-397
+420
 
 Unit 4 · Lesson 7 of 9
 In this lesson
@@ -24471,7 +27027,7 @@ aϕ(n) ≡ 1
 Example: ϕ(10) = 4 ⇒ 34 = 81 ≡ 1 (mod 10) ✓
 Euler generalizes Fermat: if n = p is prime, ϕ(p) = p − 1 , so we get ap−1 ≡ 1 .
 
-398
+421
 
 U(7) = {1, 2, 3, 4, 5, 6}
 
@@ -24527,7 +27083,7 @@ Recall. U (n) = {x : 1 ≤ x ≤ n − 1, gcd(x, n) = 1} , with multiplication m
 
 ϕ(n) .
 
-399
+422
 
 Remark. For n ≥ 2 , U (n) has exactly ϕ(n) elements: x = n is never coprime to n , so leaving it out changes
 nothing.
@@ -24599,7 +27155,7 @@ How did we get the order of 2?
 24 = 16 ≡ 7
 25 ≡ 7 × 2 = 14 ≡ 5
 26 ≡ 5 × 2 = 10 ≡ 1
-400
+423
 
 ⇒ order 6.
 How did we get the order of 8?
@@ -24654,7 +27210,7 @@ Can U (15) contain an element of order 3? Explain.
 In the proof of Euler’s theorem, explain why r =
  0 and why r ∈ U (n) when a > n − 1 .
 
-401
+424
 
 10. Hard
 
@@ -24702,7 +27258,7 @@ and 1 ≤ r ≤ n − 1
 
 ⇒ r ∈ U (n)
 
-402
+425
 
 10.
 
@@ -24751,7 +27307,7 @@ Answers
 ⇒ αa + βm = 1
 ⇒ αa ≡ 1
 
-403
+426
 
 Lesson 7 quiz 4 questions
 
@@ -24809,7 +27365,7 @@ The sentence that sums up the first proof of Euler: " U (m) is a group of order 
 
 aϕ(m) = 1 in U (m) ".
 
-404
+427
 
 Unit 4 · Lesson 8 of 9
 In this lesson
@@ -24848,7 +27404,7 @@ set ✓
 The second proof of Euler uses this exactly like the proof of Fermat: multiply all the residues before and
 after multiplying by a , to get aϕ(n) × P ≡ P (where P is the product of the residues), and cancel P .
 
-405
+428
 
 1
 
@@ -24910,7 +27466,7 @@ The canonical residues: from 1 to 9 cross out what shares a factor with 10 (mult
 2, 4, 5, 6, 8 . Left: 1, 3, 7, 9
 and ϕ(10) = 4 ✓
 
-406
+429
 
 The set {−9, 13, 17, 29} — check the three conditions:
 Count: 4 elements = ϕ(10) ✓
@@ -25007,7 +27563,7 @@ aϕ(n) (r1 r2 ⋯ rϕ(n) ) ≡ r1 r2 ⋯ rϕ(n)
 
 ​
 
-407
+430
 
 ​
 
@@ -25088,7 +27644,7 @@ conclude about Corollary 4.8.1?
 
 Prove Euler’s theorem using reduced residue systems.
 
-408
+431
 
 9. Hard
 
@@ -25139,7 +27695,7 @@ Check: the remainders 5
 
 ⇒ {1, 5, 7, 11} ✓
 
-409
+432
 
 6. See the proof and its explanation above.
 7. The set:
@@ -25198,7 +27754,7 @@ Step 4:
 
 ⇒ 85 ∣ n16 − a16 ■
 
-410
+433
 
 Why not use Euler directly? ϕ(85) = 4 × 16 = 64 , and Euler only gives n64 ≡ 1 . Working modulo each
 prime factor gives a smaller exponent.
@@ -25252,7 +27808,7 @@ B) a = 1
 C) m = 2
 D) m = p is prime
 
-411
+434
 
 4.
 
@@ -25297,7 +27853,7 @@ Recall From Lessons 5 and 8
 nested exponent ab we need bc mod ϕ(m) , and we compute it the same way.
 c
 
-412
+435
 
 The idea
 
@@ -25353,7 +27909,7 @@ mod 100 we only need the exponent 31000
 mod ϕ(100) = 40 , and for that we need 1000 mod ϕ(40) = 16 . Go down the chain, then climb back
 up with the results.
 
-413
+436
 
 Step by step The methods
 
@@ -25413,7 +27969,7 @@ Last two digits of 33
 
 Step 1: 340 ≡ 1 (mod 100) , so we need the exponent 31000 modulo 40.
 
-414
+437
 
 Step 2 (Euler again, modulo 40):
 
@@ -25487,7 +28043,7 @@ Step 5:
 Worked example 4
 
 Let gcd(63, a) = 1 . Show (1) a36 ≡ 1 and (2) a6 ≡ 1 (mod 63) .
-415
+438
 
 ϕ(63) :
 63 = 32 ⋅ 7
@@ -25548,7 +28104,7 @@ and 97 = 12 × 8 + 1
 ⇒ 997 = (98 )12 ⋅ 9 ≡ 9
 ak(p−1)(q−1)+1 ≡ a (mod pq) ( p =
  q primes, and a < p, q ):
-416
+439
 
 ϕ(pq) = (p − 1)(q − 1)
 and gcd(a, pq) = 1
@@ -25604,7 +28160,7 @@ Find the remainder of 11100 on division by 72.
 
 Show that if gcd(a, 35) = 1 then a12 ≡ 1 (mod 35) .
 
-417
+440
 
 7. Medium
 
@@ -25657,7 +28213,7 @@ and ϕ(12) = 4
 ⇒ 5100 = (54 )25 ≡ 1
 ⇒ remainder 1.
 
-418
+441
 
 4. Euler:
 
@@ -25699,7 +28255,7 @@ and ϕ(72) = 24
 
 ⇒ remainder 25.
 
-419
+442
 
 6. Split:
 
@@ -25750,7 +28306,7 @@ Step 3:
 = (340 )q ⋅ 3 ≡ 3 (mod 100)
 The last two digits are 03.
 
-420
+443
 
 9.
 
@@ -25816,7 +28372,7 @@ Step 4: compute 239 modulo 100.
 239 = 238 ⋅ 231 ≡ 81 × 23 = 1863 ≡ 63 (mod 100)
 The last two digits are 63.
 
-421
+444
 
 Worked example Prove that 10 ∣ 74n + 9 for every n ≥ 0 .
 
@@ -25877,7 +28433,7 @@ and 3 ∣ 3100
 3. Because ϕ(100) = 40 , so we need the exponent mod 40. If the exponent is itself a power, we
 compute it mod 40 using ϕ(40) = 16 .
 
-422
+445
 
 Lesson 9 quiz 4 questions
 
@@ -25946,7 +28502,7 @@ Lesson summary Unit 4 in ten lines
 
 ​
 
-423
+446
 
 2. Euclid: 2k − 1 prime ⟹ 2k−1 (2k − 1) perfect.
 3. 2k − 1 prime ⟹ k prime (the converse is false: 211 − 1 = 23 ⋅ 89 ).
@@ -26005,7 +28561,7 @@ a multiple of a perfect number
 
 d(26 ⋅ 127) = 7 ⋅ 2 = 14
 
-424
+447
 
 Unit 4 Test
 
@@ -26087,7 +28643,7 @@ B) 1920
 C) 960
 D) 2400
 
-425
+448
 
 8.
 
@@ -26146,7 +28702,7 @@ B) 20
 C) 10
 D) 19
 
-426
+449
 
 Answer key
 1. True — 496 = 24 (25 − 1) and 31 is prime.
@@ -26172,7 +28728,703 @@ n
 11. C) 43 — 74 ≡ 1 (mod 100) . 77 mod 4 : 7 ≡ −1 ⇒ −1 ≡ 3 ⇒ 73 = 343 ≡ 43 .
 12. A) 8 — ϕ(20) = 8 .
 
-427
+450
+
+Even perfect numbers
+
+ϕ is multiplicative
+
+​
+
+Visual Guide · Number Theory
+
+key idea in one line.
+
+The unit on one page: 9 lessons, each with its
+
+What you see
+
+​
+
+ϕ(n) = n ∏p∣n (1 − 1p )
+
+5
+
+4 Euler's function ϕ(n)
+ϕ(pk ) = pk − pk−1
+
+n = 2k−1 (2k − 1); it ends in 6 or 8
+
+3
+
+2 Euclid and Mersenne numbers
+2k − 1 prime 2k−1 (2k − 1) perfect
+
+1 Perfect numbers
+σ(n) = 2n : 6, 28, 496, 8128
+
+Mind map of Unit 4
+
+Unit 4 · Perfect Numbers and Euler's Function
+
+⇒
+
+451
+8
+
+Reduced residue system
+
+Applications of Euler
+
+write it from memory.
+
+Unit 4 · Lesson 9
+
+Unit 4 · Lesson 1
+
+book, in order.
+Try this: cover the second line of each card and
+
+In the book
+
+last two digits, nested exponents
+
+9
+
+the second proof of Euler's theorem
+
+The numbers are the lesson numbers in the
+
+Function
+
+Perfect Numbers and Euler's
+
+Unit 4
+
+7 Groups and Euler's theorem
+gcd(a, m) = 1 ⇒ aϕ(m) ≡ 1 (mod m)
+
+6 More properties
+ϕ(n) is even for n ≥ 3
+
+p. 435
+
+p. 372
+
+Plate 22
+
+Visual Guide · Number Theory
+
+and Lagrange
+
+aϕ(m)
+
+≡ 1 (mod m)
+
+Euler's theorem
+
+first proof
+
+second proof
+
+∑d∣n ϕ(d) = n
+
+The group U (m)
+​
+
+every even perfect number has this form
+
+Euclid
+
+2k−1 (2k − 1)
+
+Euler
+
+even
+
+gives
+
+if prime
+
+k prime
+
+Mersenne number
+
+2k − 1 prime
+
+Ends in 6 or 8
+
+σ(n) = 2n
+
+Perfect number
+
+(Unit 3)
+
+σ(n)
+
+Applications
+
+last digits, nested powers; Fermat is
+m=p
+
+ϕ(m) elements
+
+Reduced residue system
+
+​
+
+ϕ(n) = n ∏(1 − p1 )
+
+ϕ multiplicative
+
+with CRT
+
+ϕ(pk ) = pk − pk−1
+
+count of 1 ≤ x ≤ n, gcd(x, n) = 1
+
+ϕ(n)
+
+Concept map: perfect numbers and Euler's function
+
+Unit 4 · Perfect Numbers and Euler's Function
+
+⇒
+
+452
+
+p. 421
+
+Unit 4 · Lesson 7
+
+p. 428
+
+p. 397
+
+Unit 4 · Lesson 4
+
+Unit 4 · Lesson 8
+
+p. 372
+
+Unit 4 · Lesson 1
+
+In the book
+
+two ways.
+
+theorem, which the book proves in
+
+The two lines meet at Euler’s
+
+general formula.
+
+definition, prime powers, then the
+
+The other column is about ϕ: the
+
+Mersenne, then Euclid–Euler.
+
+perfect numbers: σ, then
+
+The first two columns are about
+
+What you see
+
+Plate 23
+
+453
+
+1
+
+6
+
+10
+
+20
+
+28
+
+abundant: σ(n) > 2n
+
+Visual Guide · Number Theory
+
+-60
+
+-50
+
+-40
+
+-30
+
+-20
+
+-10
+
+0
+
+30
+
+40
+
+50
+
+60
+
+perfect: σ(n) = 2n
+
+n
+deficient: σ(n) < 2n
+
+Unit 4 · Lesson 1
+
+In the book
+
+σ(p) − 2p = 1 − p.
+
+p. 372
+
+Primes give the deepest bars:
+
+20
+
+10
+
+are 6 and 28 (on the zero line).
+
+The only perfect numbers up to 60
+
+is abundant, below is deficient.
+
+The height is σ(n) − 2n: above zero
+
+What you see
+
+Plate 24
+
+30
+
+40
+
+50
+
+σ(n) − 2n
+
+Perfect, abundant or deficient? 1 to 60
+
+Unit 4 · Perfect Numbers and Euler's Function
+
+524,287
+
+19
+
+Visual Guide · Number Theory
+
+8
+6
+8
+
+28
+496
+8,128
+—
+
+6
+6
+8
+
+2047 = 23 × 89
+
+33,550,336
+8,589,869,056
+137,438,691,328
+
+2k − 1 composite, e.g. 24 − 1 = 15 = 3 × 5. The converse fails: k = 11.
+
+131,071
+
+17
+
+k composite
+
+8,191
+
+13
+
+127
+
+7
+
+2,047
+
+31
+
+5
+
+⇒
+
+11
+
+7
+
+3
+
+6
+
+6
+
+✓
+
+3
+
+✓
+
+2
+
+last digit
+
+2k−1 (2k − 1)
+
+prime?
+
+✓
+
+2k − 1
+
+✓
+
+k
+
+✓
+
+From Mersenne numbers to perfect numbers
+
+Unit 4 · Perfect Numbers and Euler's Function
+
+✓
+
+✗
+
+✓
+
+454
+
+p. 381
+p. 389
+
+Unit 4 · Lesson 2
+Unit 4 · Lesson 3
+
+In the book
+
+2024.
+
+2136279841 − 1, found in October
+
+from the Mersenne prime
+
+known so far; the latest comes
+
+Fifty-two perfect numbers are
+
+end in 6 or 8.
+
+The perfect numbers in the table
+
+arises this way (Euler).
+
+and every even perfect number
+
+an even perfect number (Euclid),
+
+Every Mersenne prime 2k − 1 gives
+
+What you see
+
+Plate 25
+
+455
+
+0
+
+10
+
+20
+
+30
+
+40
+
+n
+
+50
+
+60
+
+70
+
+80
+
+90
+
+ϕ(2k ) = n/2
+
+ϕ(p) = p − 1
+
+Primes lie on the top line; powers of 2 on the half line; no point is above the top line.
+
+Visual Guide · Number Theory
+
+0
+
+10
+
+20
+
+30
+
+40
+
+50
+
+60
+
+70
+
+80
+
+90
+
+100
+
+ϕ(n)
+
+The values of ϕ(n) for 1 to 100
+
+Unit 4 · Perfect Numbers and Euler's Function
+
+100
+
+p. 397
+p. 404
+p. 413
+
+Unit 4 · Lesson 4
+Unit 4 · Lesson 5
+Unit 4 · Lesson 6
+
+In the book
+
+lower the point.
+
+The more small prime factors, the
+
+Half line: ϕ(2k ) = 2k−1 .
+
+is on it.
+
+Top line: ϕ(p) = p − 1; every prime
+
+and gcd(x, n) = 1.
+
+ϕ(n) counts the x with 1 ≤ x ≤ n
+
+What you see
+
+Plate 26
+
+456
+​
+
+ϕ(4) = 2
+
+3
+4
+
+1
+4
+
+d=4
+
+​
+
+1 2
+, , … , 12
+12 12
+12 in lowest terms, grouped by denominator
+
+​
+
+​
+
+​
+
+ϕ(3) = 2
+
+2
+3
+
+1
+3
+
+d=3
+
+​
+
+​
+
+ϕ(6) = 2
+
+5
+6
+
+1
+6
+
+d=6
+
+ϕ(1) + ϕ(2) + ϕ(3) + ϕ(4) + ϕ(6) + ϕ(12) = 1 + 1 + 2 + 2 + 2 + 4 = 12
+
+ϕ(2) = 1
+
+Visual Guide · Number Theory
+
+ϕ(1) = 1
+
+1
+2
+
+1
+1
+
+​
+
+d=2
+
+d=1
+
+Why the sum of ϕ(d) over the divisors of n is n
+
+Unit 4 · Perfect Numbers and Euler's Function
+
+​
+
+​
+
+​
+
+​
+
+ϕ(12) = 4
+
+11
+12
+
+7
+12
+
+5
+12
+
+1
+12
+
+d = 12
+​
+
+Unit 4 · Lesson 5
+
+In the book
+
+columns add up to 12.
+
+p. 404
+
+There are 12 fractions in all, so the
+
+there are ϕ(d).
+
+are the numbers coprime to d:
+
+12, and the possible numerators
+
+Each denominator is a divisor d of
+
+, in lowest terms.
+
+k
+Write the fractions 12
+, k = 1, … , 12
+
+What you see
+
+Plate 27
+
+457
+
+Visual Guide · Number Theory
+
+37 = 2187 ≡ 87
+
+compute ae mod N
+
+5
+
+37 ≡ 37 (mod 100)
+
+Euler: ab ≡ ae (mod N )
+
+c
+
+74 ≡ 1 ⇒ 75 ≡ 7 (mod 40)
+
+ϕ(100) = 40
+
+compute ϕ(N )
+
+reduce the exponent: bc ≡ e (mod ϕ(N ))
+
+37 mod 100
+
+5
+
+Example
+
+ab mod N , gcd(a, N ) = 1
+
+c
+
+Nested exponents: the last two digits
+
+Unit 4 · Perfect Numbers and Euler's Function
+
+p. 435
+p. 564
+
+Unit 4 · Lesson 9
+Answer Templates
+
+In the book
+
+of 37 are 87.
+
+5
+
+In the example the last two digits
+
+ϕ(100) = 40.
+
+remainder mod 100, and
+
+The last two digits are the
+
+modulo ϕ(N ), not modulo N .
+
+The key: the exponent is reduced
+
+What you see
+
+Plate 28
 
 Unit 5
 
@@ -26222,7 +29474,7 @@ The Primitive-Root Test
 Quadratic Congruences Ax² + Bx
 + C ≡ 0 (mod p)
 
-428
+458
 
 Mind map
 
@@ -26278,7 +29530,7 @@ A residue ⟺ +1
 
 Half the residues are quadratic residues
 
-429
+459
 
 Strand 3: The Legendre symbol
 Lesson 6: The Legendre symbol and its properties
@@ -26370,7 +29622,7 @@ Lesson goals Unit 5 as a book: what you will learn and why
 The topic: the order of a number, primitive roots, quadratic residues (when a is a square mod p
 ), and the Legendre symbol and the law of quadratic reciprocity.
 
-430
+460
 
 After this part you will be able to: compute the order, test whether a is a primitive root, find all
 the primitive roots, compute (a∣p) for a large prime, and decide whether x2 ≡ a (mod p) has a
@@ -26408,7 +29660,7 @@ proof.
 In the examples and solutions every step is on its own line, with its reason.
 The sign ⇒ means "so" or "hence".
 
-431
+461
 
 Unit 5 · Lesson 1 of 8
 In this lesson
@@ -26454,7 +29706,7 @@ And why does the order divide ϕ(m) ? Because Euler says 2ϕ(7) = 26 ≡ 1 , so 
 order 3 ✓
 The benefit: to compute the order we do not try every number, only the divisors of ϕ(m) .
 
-432
+462
 
 order
 
@@ -26532,7 +29784,7 @@ Proof. If S = hk , then aS = (ah )k ≡ 1 . Conversely, suppose aS ≡ 1 and div
 
 0 ≤ r < h . Then 1 ≡ aS = (ah )q ar ≡ ar . Since h is the least positive exponent giving 1 and r < h , we
 
-433
+463
 
 must have r = 0 , i.e. h ∣ S . ■
 Theorem 2. With h = ordm (a) : as ≡ at (mod m) exactly when s ≡ t (mod h) .
@@ -26576,7 +29828,7 @@ Step by step How to compute the order quickly
 3. Try the divisors in order. The first divisor h satisfying ah ≡ 1 is the order.
 4. A trick: if you reach −1 at exponent h , then exponent 2h gives 1.
 
-434
+464
 
 Worked example 1
 
@@ -26632,7 +29884,7 @@ The proof explained:
 
 ⇒ the order divides p − 1 , i.e. the order is ≤ p − 1 .
 
-435
+465
 
 4. The order is not 1 (because 21 = 2 
 ≡ 1 when p ≥ 3 )
@@ -26708,7 +29960,7 @@ Prove that there is no n > 1 with n ∣ (2n − 1) .
 
 ​
 
-436
+466
 
 10. Hard
 
@@ -26755,7 +30007,7 @@ Exponent 2:
 (−1)2 = 1 ✓
 Answer: the order is 2.
 
-437
+467
 
 4. The candidates: ϕ(13) = 12 , with divisors 1, 2, 3, 4, 6, 12 .
 For 3:
@@ -26814,7 +30066,7 @@ By Theorem 2:
 ⇒ 17 ≡ 5 (mod 12)
 ⇒ yes a17 ≡ a5 .
 
-438
+468
 
 9. See Example 2 and its explanation.
 10.
@@ -26900,7 +30152,7 @@ The result: 2, 6, 7, 8 have order 10, so
 they are the primitive roots mod 11.
 There are ϕ(10) = 4 of them ✓
 
-439
+469
 
 Worked example Let p be an odd prime. Prove that the only number mod p of order 2 is −1 .
 
@@ -26958,7 +30210,7 @@ True
 
 False
 
-440
+470
 
 3.
 
@@ -27005,7 +30257,7 @@ Know the number of primitive roots mod p : ϕ(p − 1) .
 Find all the primitive roots from one root g : they are g k with (k, p − 1) = 1 .
 
 2
-441
+471
 
 Lesson 2: Primitive Roots
 Where this fits
@@ -27043,7 +30295,7 @@ Comparison: the powers of 2 modulo 7: only 2, 4, 1 ⇒ order 3 ⇒ not a primiti
 Not every number has a primitive root: modulo 8 every odd number has square ≡ 1 , so the largest
 order is 2, while ϕ(8) = 4 .
 
-442
+472
 
 1
 
@@ -27111,7 +30363,7 @@ ord13 (6) = 12 (Lesson 1, Example 1) and ϕ(13) = 12
 
 ⇒ equal ✓
 1 is a primitive root of 2:
-443
+473
 
 ϕ(2) = 1
 and 11 = 1
@@ -27175,7 +30427,7 @@ a2 ≡ 1
 
 ⇒ there is no number of order 4.
 
-444
+474
 
 12 has no primitive roots:
 
@@ -27228,7 +30480,7 @@ Example: 3 is a primitive root of 7 ( ϕ = 6 ). 32 : gcd(6, 2) = 2 ⇒ its order
 
 35 : gcd(6, 5) = 1 ⇒ its order is 6 ⇒ a root ✓
 
-445
+475
 
 The second fact explained: take a primitive root a ; then all the elements of U (p) are a1 , … , ap−1 .
 The primitive roots among them are only those whose exponent k is relatively prime to p − 1 , and
@@ -27279,7 +30531,7 @@ Prove: if a is a primitive root of m then ak is a primitive root iff gcd(ϕ(m), 
 
 (given the order formula).
 
-446
+476
 
 10. Hard
 
@@ -27337,7 +30589,7 @@ with divisors 1, 2, 3, 6
 ⇒ 2 is a primitive root. ■
 (Check: 26 = 64 = 7 × 9 + 1 ✓)
 
-447
+477
 
 5. ϕ(15) = 8 . We prove that a4 ≡ 1 for every a relatively prime to 15:
 Modulo 3: Fermat a2 ≡ 1
@@ -27389,7 +30641,7 @@ Step 2: the reduced residues mod 18: 1, 5, 7, 11, 13, 17
 and ϕ(18) = 6
 Step 3 (test 5): the proper divisors of 6: 1, 2, 3 .
 
-448
+478
 
 52 = 25 ≡ 7
 53 ≡ 35 ≡ 17 ≡ −1
@@ -27436,7 +30688,7 @@ Answers
 ⇒ 35 = 243 ≡ 5 . The other root is 5.
 3. Because the order divides p − 1 . If it is not a proper divisor, it is p − 1 .
 
-449
+479
 
 Lesson 2 quiz 4 questions
 
@@ -27493,7 +30745,7 @@ Study tip
 To find all the primitive roots: find one root g , then write the k relatively prime to ϕ(m) , and
 compute g k . Do not test each number separately.
 
-450
+480
 
 Unit 5 · Lesson 3 of 8
 In this lesson
@@ -27549,7 +30801,7 @@ Example ( m = 13 ): ϕ = 12 = 22 ⋅ 3 . The primes: 2 and 3. We check only 12 �
 12 ÷ 3 = 4 :
 The smaller divisors 1, 2, 3, 4, 6 : each divides 6 or 4. So instead of 5 checks, two are enough.
 
-451
+481
 
 12
 
@@ -27600,7 +30852,7 @@ Together: the test is passed exactly by the primitive roots. ■
 The proof explained:
 ( ⇒ ): a primitive root has order ϕ(m) . If aϕ(m)/q gave 1, the order would be ≤
 
-452
+482
 
 ϕ(m)
 q , which is smaller
@@ -27667,7 +30919,7 @@ Is 2 a primitive root of 13?
 
 Is 3 a primitive root of 13?
 
-453
+483
 
 4. Medium
 
@@ -27724,7 +30976,7 @@ we check a6 and a4 .
 ⇒ not 1
 Answer: yes.
 
-454
+484
 
 3.
 
@@ -27779,7 +31031,7 @@ Answer: yes.
 Answer: yes.
 8. See the proof and its explanation above.
 
-455
+485
 
 9. ϕ(31) = 30 = 2 ⋅ 3 ⋅ 5
 
@@ -27838,7 +31090,7 @@ Step 2 (compute):
 310 ≡ (−5)2 = 25 
 ≡1
 
-456
+486
 
 315 ≡ (−5)3 = −125 = −4 × 31 − 1 ≡ −1 
 ≡1
@@ -27891,7 +31143,7 @@ Check yourself
 2. Is 2 a primitive root mod 13? (Use the test.)
 3. (From Lesson 2) Why does 8 have no primitive root?
 
-457
+487
 
 Answers
 1.
@@ -27959,7 +31211,7 @@ B) a1 , … , a16
 C) a16 only
 D) a2 , a4 , a8
 
-458
+488
 
 Answer key
 1. True — ϕ(19) = 18 = 2 ⋅ 32 ⇒ q = 2, 3 ⇒ a9 and a6 .
@@ -27999,7 +31251,7 @@ The idea
 The equation x2 ≡ a (mod p) asks: is a a "square" modulo p ?
 The easiest way to understand it: a table of squares. Modulo 7:
 
-459
+489
 
 x
 
@@ -28088,7 +31340,7 @@ Completing the square: x2 + bx = (x + 2b ) − b4 , and we need b to be even.
 
 ​
 
-460
+490
 
 Step by step Turning the equation into the form y 2 ≡ a (mod p) (as in the lesson)
 
@@ -28151,7 +31403,7 @@ Check:
 
 x = 5 : 100 + 15 + 6 = 121 = 11 × 11 ✓. x = 8 : 256 + 24 + 6 = 286 = 26 × 11 ✓
 
-461
+491
 
 Worked example 2
 
@@ -28198,7 +31450,7 @@ The values of a that make x2 ≡ a (mod 5) solvable:
 
 02 = 0
 
-462
+492
 
 12 = 1
 22 = 4
@@ -28254,7 +31506,7 @@ Show that x2 ≡ 1 (mod 15) has four solutions. Why does this not contradict the
 
 theorem?
 
-463
+493
 
 8. Hard
 
@@ -28314,7 +31566,7 @@ Is 3 a square modulo 7? The squares are {1, 2, 4}
 ⇒ no.
 Answer: y 2 ≡ 3 where y = x + 2 , and there is no solution.
 
-464
+494
 
 4. The inverse of 2:
 
@@ -28372,7 +31624,7 @@ x = 2 : 4 + 2 + 1 = 7 ✓. x = 4 : 16 + 4 + 1 = 21 = 3 × 7 ✓
 142 = 196 = 13 × 15 + 1 ✓
 Why no contradiction? The theorem is for a prime modulus, and 15 = 3 × 5 is not prime.
 
-465
+495
 
 8. The inverse of 3:
 
@@ -28434,7 +31686,7 @@ Step 3: the squares mod 7 are 0, 1, 2, 4 , and 6 is not among them
 
 ⇒ no solution.
 
-466
+496
 
 Link: in Lesson 6 we write this as (6∣7) = (−1∣7) = −1 .
 
@@ -28487,7 +31739,7 @@ B) 1
 C) 6
 D) 0
 
-467
+497
 
 Choose
 
@@ -28534,7 +31786,7 @@ Where this fits
 You need first: Fermat (Unit 3), x2 ≡ 1 ⇒ x ≡ ±1 (Unit 2), and primitive roots (Lesson 2).
 You will use it in: Lesson 6 ( (a∣p) ≡ a(p−1)/2 ), and Lesson 7 ( (−1∣p) = (−1)(p−1)/2 ).
 
-468
+498
 
 Recall From Unit 3 (Lesson 2) and from Unit 2 (Lesson 7)
 2
@@ -28617,7 +31869,7 @@ p−1
 x2 ≡ a (mod p) is solvable exactly when a 2 ≡ 1 (mod p) , and
 ​
 
-469
+499
 
 p−1
 
@@ -28704,7 +31956,7 @@ Step 5 (find it by adding 29):
 
 ⇒ 5 ≡ 112
 
-470
+500
 
 The answer: x ≡ 11 and x ≡ 29 − 11 = 18 , i.e. x ≡ 11, 18 (mod 29) .
 Check:
@@ -28762,7 +32014,7 @@ and 3 + 23 = 26
 = 142
 The answer:
 
-471
+501
 
 x ≡ 14 and 23 − 14 = 9
 
@@ -28825,7 +32077,7 @@ Show that if x2 ≡ a has a solution r , then a(p−1)/2 ≡ 1 (one direction of
 
 criterion).
 
-472
+502
 
 Solutions to Lesson 5 (open after you try)
 1. The exponent:
@@ -28878,7 +32130,7 @@ x ≡ 4, 7 (mod 11)
 
 ⇒ no solution.
 
-473
+503
 
 5. Exponent 6:
 
@@ -28937,7 +32189,7 @@ Answer:
 
 x ≡ 7, 12 (mod 19)
 
-474
+504
 
 8. Existence (exponent 8):
 
@@ -29015,7 +32267,7 @@ mod 13:
 52 = 25 ≡ −1
 
 ⇒ 56 ≡ (−1)3 = −1
-475
+505
 
 ⇒ not a residue.
 Check: the squares mod 13: 1, 4, 9, 3, 12, 10 . There is no 5 ✓
@@ -29083,7 +32335,7 @@ True
 
 False
 
-476
+506
 
 2.
 
@@ -29135,7 +32387,7 @@ Study tip
 Euler's criterion is useful for small primes. With large ones (1409, 1597) use the Legendre symbol
 and reciprocity.
 
-477
+507
 
 Unit 5 · Lesson 6 of 8
 In this lesson
@@ -29180,7 +32432,7 @@ Three rules that make computing easier:
 = 1 × (−1) = −1 .
 An analogy: like the sign rule: (positive)(negative) = negative. "Square × non-square = non-square".
 
-478
+508
 
 sign
 
@@ -29333,7 +32585,7 @@ In the form of Euler's criterion: (a∣p) ≡ a 2
 
 (mod p) .
 
-479
+509
 
 ​
 
@@ -29407,7 +32659,7 @@ p−1
 
 ​
 
-480
+510
 
 ​
 
@@ -29463,7 +32715,7 @@ Is (6∣9) defined?
 
 Find (12∣13) .
 
-481
+511
 
 5. Medium
 
@@ -29507,7 +32759,7 @@ Solutions to Lesson 6 (open after you try)
 ⇒ (2∣7) = 1
 3. No. The denominator 9 is not prime.
 
-482
+512
 
 4. (C):
 
@@ -29558,7 +32810,7 @@ Answer:
 7. See the proofs and their explanations above.
 8. See the proofs and their explanations above.
 
-483
+513
 
 9. (C):
 
@@ -29609,7 +32861,7 @@ Answers
 
 3. Because x = a is a solution of x2 ≡ a2 .
 
-484
+514
 
 Lesson 6 quiz 4 questions
 
@@ -29666,7 +32918,7 @@ Study tip
 The first step is always: reduce the numerator mod p , then factor it. Remove squares immediately
 because their symbol is 1.
 
-485
+515
 
 Unit 5 · Lesson 7 of 8
 In this lesson
@@ -29731,7 +32983,7 @@ Remainder 3 or 5 (i.e. ±3 ) ⇒ (2∣p) = −1 .
 Example: 7 ≡ 7 (mod 8) ⇒ (2∣7) = 1 ✓ ( 32 ≡ 2 ). And 5 ≡ 5 (mod 8) ⇒ (2∣5) = −1 ✓ (the
 squares mod 5: 1, 4 ).
 
-486
+516
 
 p ≡ 1 (mod 8)
 
@@ -29864,7 +33116,7 @@ Worked example 1
 ⇒ (−1∣89) = 1
 (10∣11) :
 
-487
+517
 
 10 ≡ −1 (mod 11)
 
@@ -29966,7 +33218,7 @@ The solutions of x2 ≡ 1 :
 
 ±1
 
-488
+518
 
 ​
 
@@ -30030,7 +33282,7 @@ Solutions to Lesson 7 (open after you try)
 
 ⇒ 13 ≡ 1 (mod 4)
 ⇒ (−1∣13) = 1
-489
+519
 
 2. 19 = 4 × 4 + 3
 
@@ -30087,7 +33339,7 @@ The check at p = 7 :
 ​
 
 ⇒ 3! = 6 ≡ −1 (mod 7) ✓
-490
+520
 
 Worked example Which of the following congruences have solutions?
 
@@ -30140,7 +33392,7 @@ Answers
 13 ≡ 5 (mod 8)
 
 ⇒ (2∣13) = −1
-491
+521
 
 2.
 
@@ -30199,7 +33451,7 @@ B) x2 ≡ −1 (mod 13)
 C) x2 ≡ 2 (mod 17)
 D) x2 ≡ −1 (mod 7)
 
-492
+522
 
 Answer key
 1. True — 13 ≡ 1 (mod 4) .
@@ -30246,7 +33498,7 @@ p . (2) Factor the numerator. (3)
 Separate (−1 ∣ p) and (2 ∣ p) with their rules. What is left is only (q ∣ p) for odd primes q , and these
 we flip with reciprocity.
 
-493
+523
 
 The idea
 
@@ -30299,7 +33551,7 @@ lattice points, 8 below the diagonal and 7 above it. Each count is tied to one o
 
 (7∣11)(11∣7) = (−1)3⋅5 = −1 .
 
-494
+524
 
 Theorem
 
@@ -30353,7 +33605,7 @@ Worked example 2
 Decide whether x2 ≡ 65 (mod 83) has a solution.
 Step 1 (factor):
 
-495
+525
 
 65 = 5 × 13
 
@@ -30413,7 +33665,7 @@ Decide whether x2 ≡ 385 (mod 1987) has solutions ( 1987 prime).
 
 (5∣1987) = (1987∣5) = (2∣5) (reciprocity: 5 ≡ 1 (mod 4); 1987 = 397×5 + 2)
 
-496
+526
 
 (2∣5) = −1 (since 5 ≡ 5 (mod 8))
 (7∣1987) = −(1987∣7) = −(6∣7) (reciprocity with a minus sign: 7 ≡ 1987 ≡ 3 (mod 4); 1987 = 283×7
@@ -30464,7 +33716,7 @@ Cancel 2 ( gcd(2, 19) = 1 )
 
 use the Legendre symbol for the other.
 
-497
+527
 
 Common mistakes
 
@@ -30519,7 +33771,7 @@ Multiple choice: for which prime is (2∣p) = 1 ?
 (C) 23
 (D) 29
 
-498
+528
 
 Solutions to Lesson 8 (open after you try)
 1. The sign:
@@ -30563,7 +33815,7 @@ Answer:
 
 1
 
-499
+529
 
 4. The sign:
 
@@ -30617,7 +33869,7 @@ Answer:
 
 (−1)(−1) = 1
 
-500
+530
 
 6. Factor:
 
@@ -30676,7 +33928,7 @@ Answer:
 
 ⇒ there is no solution.
 
-501
+531
 
 8. Factor:
 
@@ -30717,7 +33969,7 @@ Answer:
 
 (−1)(−1) = 1
 
-502
+532
 
 9. Modulo 11:
 
@@ -30778,7 +34030,7 @@ Step 3 (reciprocity):
 
 ⇒ (103∣5) = (3∣5) = (5∣3) = (2∣3) = −1
 
-503
+533
 
 Step 4:
 
@@ -30832,7 +34084,7 @@ Check yourself
 
 1. Compute (3∣11) by reciprocity.
 
-504
+534
 
 2. Compute (5∣19) .
 3. (From Lesson 7) Compute (−2∣17) .
@@ -30897,7 +34149,7 @@ B) 0
 C) 1
 D) −1
 
-505
+535
 
 4.
 
@@ -30949,7 +34201,7 @@ Check yourself Comprehensive review of Unit 5 and the whole book (short test)
 1. Find the order of 3 mod 11.
 2. Is 3 a primitive root mod 7? Find all the primitive roots mod 7.
 
-506
+536
 
 3. Compute (30∣11) .
 4. Does x2 ≡ 5 (mod 29) have a solution?
@@ -31000,7 +34252,7 @@ Answers
 
 ⇒ x ≡ 27 ≡ 5 . Check: 25 = 2 × 11 + 3 ✓
 
-507
+537
 
 Unit 5 Test
 
@@ -31079,7 +34331,7 @@ B) 3
 C) 4
 D) 10
 
-508
+538
 
 8.
 
@@ -31143,7 +34395,7 @@ C) a 2 ≡ 1
 
 D) a2 ≡ 1
 
-509
+539
 
 Answer key
 1. True — Lagrange.
@@ -31164,7 +34416,1224 @@ p−1
 
 ​
 
-510
+540
+
+541
+
+The primitive-root test
+
+2
+
+2
+
+Quadratic congruences
+
+Visual Guide · Number Theory
+
+key idea in one line.
+
+The unit on one page: 8 lessons, each with its
+
+What you see
+
+(2Ax + B) ≡ B − 4AC (mod p)
+
+4
+
+g ϕ(m)/q 
+≡ 1 for each prime q ∣ ϕ(m)
+
+3
+
+​
+
+write it from memory.
+
+Unit 5 · Lesson 8
+
+Unit 5 · Lesson 1
+
+book, in order.
+Try this: cover the second line of each card and
+
+In the book
+
+​
+
+p−1 q−1
+​
+
+Quadratic reciprocity
+
+(p∣q)(q∣p) = (−1) 2 ⋅ 2
+
+8
+
+7 (−1∣p) and (2∣p)
+(−1∣p) = 1 ⟺ p ≡ 1 (mod 4)
+
+The numbers are the lesson numbers in the
+
+Residues
+
+Primitive Roots and Quadratic
+
+6 The Legendre symbol
+(ab∣p) = (a∣p)(b∣p)
+
+2 Primitive roots
+ordm (g) = ϕ(m)
+
+Unit 5
+
+5 Euler's criterion
+a(p−1)/2 ≡ (a∣p) (mod p)
+
+​
+
+1 The order of a number
+ordm (a) ∣ ϕ(m)
+
+Mind map of Unit 5
+
+Unit 5 · Primitive Roots and Quadratic Residues
+
+p. 523
+
+p. 462
+
+Plate 29
+
+542
+
+Visual Guide · Number Theory
+
+used without proof
+
+A primitive root mod p exists
+
+guarantees
+
+g ϕ(m)/q 
+≡1
+
+Primitive-root test
+
+​
+
+ordm (g) = ϕ(m)
+
+Primitive root
+
+largest order
+
+​
+
+ordm (a) ∣ ϕ(m)
+
+Order
+
+(Unit 4)
+
+Euler's theorem
+
+p−1 q−1
+2
+
+​
+
+​
+
+p ≡ ±1 (mod 8)
+
+p ≡ 1 (mod 4)
+
+(p∣q)(q∣p) = (−1) 2
+
+(2∣p)
+
+​
+
+a 2 ≡ ±1
+
+(−1∣p)
+
+Quadratic reciprocity
+
+(ab∣p) = (a∣p)(b∣p)
+
+Legendre symbol (a∣p)
+
+is a a residue?
+
+x2 ≡ a (mod p)
+
+p−1
+
+Euler's criterion
+
+Complete the square
+
+(Unit 3)
+
+Fermat
+
+Ax2 + Bx + C ≡ 0
+
+Quadratic congruence
+
+Concept map: primitive roots and quadratic residues
+
+Unit 5 · Primitive Roots and Quadratic Residues
+
+p. 498
+p. 523
+
+Unit 5 · Lesson 8
+
+p. 471
+
+Unit 5 · Lesson 2
+Unit 5 · Lesson 5
+
+p. 462
+
+Unit 5 · Lesson 1
+
+In the book
+
+from Euler’s criterion.
+
+(−1∣p) is proved: it comes straight
+
+primitive roots.
+
+, reciprocity, and the existence of
+
+the book states without proof: (2∣p)
+
+The three dashed cards are results
+
+residues and the Legendre symbol.
+
+primitive roots, then quadratic
+
+The unit has two roads: order and
+
+What you see
+
+Plate 30
+
+543
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+1
+
+4
+
+9
+
+5
+
+3
+
+3
+
+5
+
+9
+
+4
+
+1
+
+2
+
+10
+
+3
+
+6
+
+2
+
+7
+
+4
+
+9
+
+5
+
+8
+
+1
+
+3
+
+1
+
+5
+
+4
+
+3
+
+9
+
+9
+
+3
+
+4
+
+5
+
+1
+
+4
+
+10
+
+1
+
+10
+
+10
+
+10
+
+1
+
+1
+
+1
+
+10
+
+1
+
+5
+
+1
+
+9
+
+3
+
+4
+
+5
+
+5
+
+4
+
+3
+
+9
+
+1
+
+6
+
+10
+
+4
+
+2
+
+6
+
+8
+
+3
+
+5
+
+9
+
+7
+
+1
+
+7
+
+1
+
+3
+
+5
+
+9
+
+4
+
+4
+
+9
+
+5
+
+3
+
+1
+
+8
+
+10
+
+5
+
+7
+
+8
+
+2
+
+9
+
+3
+
+4
+
+6
+
+1
+
+9
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+10
+
+Framed rows are primitive roots: 2, 6, 7, 8; there are ϕ(10) = 4 of them
+
+Visual Guide · Number Theory
+
+1
+
+1
+
+1
+
+k→
+
+Powers modulo 11: orders and primitive roots
+
+Unit 5 · Primitive Roots and Quadratic Residues
+
+2
+
+5
+
+10
+
+10
+
+10
+
+5
+
+5
+
+5
+
+10
+
+1
+
+ord
+
+p. 481
+
+p. 471
+
+Unit 5 · Lesson 2
+Unit 5 · Lesson 3
+
+p. 462
+
+Unit 5 · Lesson 1
+
+In the book
+
+).
+
+g5 
+≡ 1 and g 2 
+≡ 1 (since 10 = 2 ⋅ 5
+
+Quick test for g : it is enough that
+
+to 10 before returning to 1.
+
+passes through every remainder 1
+
+A primitive root is a row that
+
+ϕ(11) = 10: 1, 2, 5, 10.
+
+ak ≡ 1; its values all divide
+
+The ord column is the first k with
+
+What you see
+
+Plate 31
+
+544
+Powers of 2 mod 7: only three
+2→4→1
+
+Powers of 3 mod 7: visit all
+
+3→2→6→4→5→1
+
+5
+
+6
+
+4
+
+3
+
+2
+
+1
+
+4
+
+Visual Guide · Number Theory
+
+5
+
+6
+
+1
+
+A primitive root visits every remainder
+
+Unit 5 · Primitive Roots and Quadratic Residues
+
+3
+
+2
+
+p. 462
+p. 471
+
+Unit 5 · Lesson 1
+Unit 5 · Lesson 2
+
+In the book
+
+divides 6.
+
+The length of a cycle always
+
+root.
+
+​
+
+ord7 (2) = 3, so 2 is not a primitive
+
+The powers of 2 visit only three:
+
+is a primitive root.
+
+​
+
+numbers: ord7 (3) = 6 = ϕ(7), so 3
+
+The powers of 3 mod 7 visit all six
+
+What you see
+
+Plate 32
+
+545
+
+9
+
+Visual Guide · Number Theory
+
+10
+
+11
+
+−1
+
+7
+
+6
+
+2
+
+2
+
+5
+
+3
+
+4
+
+6 residues (filled) and 6 non-residues: (−1∣13) = 1, (2∣13) = −1
+
+8
+
+12
+
+1
+
+Quadratic residues modulo 13
+
+Unit 5 · Primitive Roots and Quadratic Residues
+
+(±6) = 36 ≡ 10
+
+2
+
+(±5)2 = 25 ≡ 12
+
+(±4) = 16 ≡ 3
+
+p. 489
+p. 508
+p. 516
+
+Unit 5 · Lesson 4
+Unit 5 · Lesson 6
+Unit 5 · Lesson 7
+
+In the book
+
+13 ≡ 5 (mod 8).
+
+13 ≡ 1 (mod 4); 2 is not, because
+
+−1 ≡ 12 is a residue because
+
+squaring 1 to 6 is enough.
+
+(±3)2 = 9 ≡ 9
+2
+
+x and −x have the same square, so
+
+half are residues: (13 − 1)/2 = 6.
+
+that is a square mod 13. Exactly
+
+A quadratic residue is a number
+
+What you see
+
+(±2) = 4 ≡ 4
+
+2
+
+(±1) = 1 ≡ 1
+
+2
+
+The squares
+
+Plate 33
+
+546
+
+Visual Guide · Number Theory
+
++1
+
+−1
+
+−1
+
++1
+
+(2∣p)
+
+7, 23, 31, 47, 71, 79, 103
+
+5, 13, 29, 37, 53, 61, 101, 109
+
+3, 11, 19, 43, 59, 67, 83, 107
+
+17, 41, 73, 89, 97
+
+examples
+
+odd primes up to 109
+
+(−1∣p) = 1 ⟺ p ≡ 1 (mod 4) · (2∣p) = 1 ⟺ p ≡ ±1 (mod 8)
+
+−1
+
+7
+
+−1
+
+3
+
++1
+
++1
+
+1
+
+5
+
+(−1∣p)
+
+p mod 8
+
+(−1∣p) and (2∣p) depend only on p mod 8
+
+Unit 5 · Primitive Roots and Quadratic Residues
+
+Unit 5 · Lesson 7
+
+In the book
+
+that is p ≡ ±1 (mod 8).
+
+p. 516
+
+(2∣p) is positive in rows 1 and 7,
+
+positive.
+
+remainder mod 4: rows 1 and 5 are
+
+(−1∣p) depends only on the
+
+the same remainder mod 8.
+
+Each row collects the primes with
+
+What you see
+
+Plate 34
+
+547
+
++
+
+−
+
+−
+
++
+
+−
+
++
+
++
+
+−
+
++
+
+−
+
+−
+
++
+
+−
+
++
+
+−
+
+−
+
++
+
++
+
+−
+
++
+
+11
+
+13
+
+17
+
+19
+
+23
+
+29
+
+31
+
+37
+
+41
+
+43
+
++
+
+−
+
++
+
+−
+
++
+
++
+
+−
+
+−
+
+−
+
++
+
+−
+
+−
+
++
+
++
+
+−
+
++
+
+−
+
+−
+
+−
+
+−
+
++
+
++
+
+11
+
++
+
+−
+
+−
+
+−
+
++
+
++
+
+−
+
++
+
+−
+
+−
+
+−
+
++
+
+13
+
++
+
+−
+
+−
+
+−
+
+−
+
+−
+
++
+
++
+
+−
+
+−
+
+−
+
+−
+
+17
+
++
+
+−
+
+−
+
+−
+
+−
+
++
+
++
+
+−
+
++
+
++
+
++
+
+−
+
+19
+
+−
+
++
+
+−
+
++
+
++
+
+−
+
+−
+
++
+
+−
+
+−
+
+−
+
++
+
+23
+
+−
+
+−
+
+−
+
+−
+
++
+
+−
+
+−
+
++
+
+−
+
++
+
++
+
+−
+
+29
+
+−
+
++
+
+−
+
+−
+
+−
+
++
+
+−
+
+−
+
+−
+
++
+
++
+
+−
+
+31
+
+−
+
++
+
+−
+
+−
+
+−
+
+−
+
+−
+
+−
+
++
+
++
+
+−
+
++
+
+37
+
++
+
++
+
++
+
+−
+
++
+
+−
+
+−
+
+−
+
+−
+
+−
+
++
+
+−
+
+41
+
++
+
+−
+
++
+
+−
+
++
+
+−
+
++
+
++
+
++
+
+−
+
+−
+
+−
+
+43
+
+Visual Guide · Number Theory
+
+Red labels: primes with p ≡ 3 (mod 4)
+
+The table is symmetric about the diagonal, except in the red-framed cells: there p ≡ q ≡ 3 (mod 4) and the sign flips.
+
+−
+
++
+
+7
+
+−
+
+−
+
+−
+
+7
+
+5
+
+−
+
+3
+
+3
+
+5
+
+(p∣q) : p ↓, q →
+
+Quadratic reciprocity in a table
+
+Unit 5 · Primitive Roots and Quadratic Residues
+
+Unit 5 · Lesson 8
+
+In the book
+
+p ≡ q ≡ 3 (mod 4).
+
+The sign changes only when
+
+a reflection in the diagonal.
+
+p. 523
+
+Flipping the symbol (p∣q) → (q∣p) is
+
+is p a square mod q ?
+
+The cell in row p, column q is (p∣q):
+
+What you see
+
+Plate 35
+
+(3∣43) = −(43∣3) = −(1∣3) = −1
+(5∣43) = (43∣5) = (3∣5) = −1
+
+(30∣43) = (−1)(−1)(−1) = −1
+
+(q∣p): flip; minus if p ≡ q ≡ 3 (mod 4)
+
+repeat until each symbol is easy, then multiply
+
+Visual Guide · Number Theory
+
+43 ≡ 3 (mod 8) ⇒ (2∣43) = −1
+
+(2∣43)(3∣43)(5∣43)
+
+30 < 43
+
+(30∣43)
+
+Example
+
+(2∣p): look at p mod 8
+
+factor a and use (ab∣p) = (a∣p)(b∣p)
+
+reduce: a → a mod p
+
+(a∣p)
+
+Computing a Legendre symbol step by step
+
+Unit 5 · Primitive Roots and Quadratic Residues
+
+✓
+
+548
+
+p. 508
+p. 523
+p. 564
+
+Unit 5 · Lesson 6
+Unit 5 · Lesson 8
+Answer Templates
+
+In the book
+
+has no solution.
+
+The result is −1: x2 ≡ 30 (mod 43)
+
+changes the sign.
+
+and 3 ≡ 3 (mod 4), so flipping
+
+In the example 43 ≡ 3 (mod 4)
+
+reduce, factor, flip.
+
+Keep making the top smaller:
+
+What you see
+
+Plate 36
 
 Part Two
 
@@ -31242,7 +35711,7 @@ m to b until it becomes a multiple of a , then cancel a . Example: 3x ≡ 25 (mo
 gcd(25, 26) = gcd(25, 27)
 = gcd(26, 27) = 1 ".
 
-512
+550
 
 M
 3. M = m1 m2 m3 and Mi = m
@@ -31344,7 +35813,7 @@ Worked example Example: a Legendre symbol
 (2∣1453) = −1 (since 1453 ≡ 5 (mod 8))
 (3∣1453) = (1453∣3) = (1∣3) (reciprocity: 1453 ≡ 1 (mod 4); 1453 = 484×3 + 1)
 
-513
+551
 
 (7∣1453) = (1453∣7) = (4∣7) (reciprocity: 1453 ≡ 1 (mod 4); 1453 = 207×7 + 4)
 (4∣7) = 1 (4 is a square)
@@ -31398,7 +35867,7 @@ divides N but not m , so ∑d∣N d1 > ∑d∣m d1 = 2 . So N is not perfect.
 
 ​
 
-514
+552
 
 Common mistakes Memorize
 
@@ -31476,7 +35945,7 @@ to the number of replacements.
 2 . Move the sign to the other side.
 ​
 
-515
+553
 
 Table The forms that have come up or could come up
 
@@ -31582,7 +36051,7 @@ multiplicative.
 ϕ(2n) , n even. n = 2k m , k ≥ 1 , m odd. ϕ(2n) = ϕ(2k+1 )ϕ(m) = 2k ϕ(m) and
 2ϕ(n) = 2 ⋅ 2k−1 ϕ(m) = 2k ϕ(m) . So ϕ(2n) = 2ϕ(n) . ■
 
-516
+554
 
 Common mistakes Trap
 
@@ -31634,7 +36103,7 @@ p−1 .
 6 ⋅ 2 , 4 ⋅ 3 , 3 ⋅ 2 ⋅ 2 ⇒ p11 , p5 q , p3 q 2 , p2 qr .
 3. The smallest n : put the largest exponent on the smallest prime.
 
-517
+555
 
 9. Bonus: Short Proofs from Unit 1
 
@@ -31676,7 +36145,7 @@ Step by step
 9. CRT (the solution method, not the proof).
 10. ϕ(pk ) , and ϕ(n) = n − 1 ⟺ prime, and ϕ(n) even.
 
-518
+556
 
 Key Proofs
 16 proofs in order of priority, with the idea and the steps
@@ -31720,7 +36189,7 @@ k
 
 Case p = 4k + 1 :
 
-519
+557
 
 n = 24k (24k+1 − 1) = 16k (2 ⋅ 16k − 1)
 n ≡ 6 (2 ⋅ 6 − 1) = 6 ⋅ 11 ≡ 6 (mod 10)
@@ -31772,7 +36241,7 @@ A2 ⋅ (−1)(p−1)/2 ≡ −1
 ⇒ A2 ≡ −(−1)(p−1)/2 = (−1)(p+1)/2
 B 2 = A2 ≡ (−1)(p+1)/2 (mod p) ■
 
-520
+558
 
 5. The Half-Factorial when p ≡ 3 (mod 4)
 
@@ -31831,7 +36300,7 @@ j≥1
 m is odd
 2j m = 2 ⋅ 2j−1 ϕ(m)
 
-521
+559
 
 ⇒ m = ϕ(m)
 If m > 1 then ϕ(m) ≤ m − 1 < m
@@ -31867,7 +36336,7 @@ If k = ab with 1 < a < k
 
 ⇒ 2k − 1 is composite, a contradiction ■
 
-522
+560
 
 10. Wilson
 
@@ -31918,7 +36387,7 @@ If r > 0 it would contradict the minimality of d
 ⇒ r=0
 ⇒ d∣S ■
 
-523
+561
 
 13
 
@@ -31984,7 +36453,7 @@ Let x = n2 + 3n
 
 ⇒ x(x + 2) + 1 = (x + 1)2 = (n2 + 3n + 1)2 ■
 
-524
+562
 
 16
 
@@ -32000,7 +36469,7 @@ Only this is true:
 
 gcd(a, b) ∣ d
 
-525
+563
 
 Answer Templates
 A written template for each type of question, with a solved example
@@ -32147,7 +36616,7 @@ Step 4: the inverses bi with Mi bi ≡ 1 (mod mi ) .
 
 ​
 
-526
+564
 
 M3 = 72
 ​
@@ -32235,7 +36704,7 @@ Worked example Example: a Legendre symbol
 
 770 = 2 × 5 × 7 × 11
 (770∣1483) = (2∣1483)(5∣1483)(7∣1483)(11∣1483) (the symbol is multiplicative)
-527
+565
 
 1483 = 370 × 4 + 3 ≡ 3 (mod 4),
 
@@ -32365,7 +36834,7 @@ aϕ(m)/q1 = [ ] 
 
 By the primitive root test, a is a primitive root of m . (If one of them ≡ 1 , then a is not a primitive root.)
 
-528
+566
 
 All primitive roots. If a is a primitive root of m , then ai is a primitive root iff gcd(i, ϕ(m)) = 1 . So the primitive
 roots are ai mod m for i = [ ] ; there are ϕ(ϕ(m)) of them.
@@ -32434,7 +36903,7 @@ Euclid. Let n = 2k−1 (2k − 1) with q = 2k − 1 prime.
 σ(2k−1 ) = 1 + 2 + ⋯ + 2k−1 = 2k − 1 (1); σ(q) = q + 1 = 2k since q is prime (2).
 If d ∣ 2k−1 and d ∣ 2k − 1 then d ∣ 2 ⋅ 2k−1 − (2k − 1) = 1 , so gcd(2k−1 , 2k − 1) = 1 .
 
-529
+567
 
 σ is multiplicative, so σ(n) = (2k − 1)2k = 2n . Hence n is perfect. ■
 Application: k = 5 : 25 − 1 = 31 is prime, so 24 ⋅ 31 = 496 is perfect.
@@ -32516,7 +36985,7 @@ gcd(11, 100) = 1,
 
 ⇒ 1140 ≡ 1 (mod 100) ...(1)
 
-530
+568
 
 Step 2 (the exponent modulo 40):
 
@@ -32559,7 +37028,7 @@ n
 
 n
 
-531
+569
 
 Formula Sheet
 All the formulas and methods in one place
@@ -32602,7 +37071,7 @@ This consequence is the basis of proof by cases: for example every number has th
 
 3k + 1 or 3k + 2 .
 
-532
+570
 
 Ready-made facts: a perfect square has the form 4k or 4k + 1 . And if p > 3 is prime then
 
@@ -32644,7 +37113,7 @@ Warning: ax + by = d does not mean gcd(a, b) = d , unless d = 1 .
 Corollary 1.4.3 is used to prove divisibility by a composite number; for example for 6 ∣ m , 2 ∣ m
 and 3 ∣ m are enough.
 
-533
+571
 
 Definition lcm and relatively prime numbers
 
@@ -32736,7 +37205,7 @@ max(ei ,fi )
 ,
 ​
 
-534
+572
 
 ​
 
@@ -32835,7 +37304,7 @@ Step by step The solution steps (two variables)
 3. Write the general solution. Remark: division by d , and the two signs are opposite.
 4. Positive solutions: solve the inequalities x > 0 and y > 0 to find the values of n .
 
-535
+573
 
 Step by step With three variables ax + by + cz = e
 
@@ -32866,7 +37335,7 @@ Lemma 2.1. (1) a ≡ a . (2) a ≡ b ⇒ b ≡ a . (3) a ≡ b, b ≡ c ⇒ a �
 Addition, subtraction, multiplication and powers are always allowed. Division is not, except
 through the cancellation theorem (below).
 
-536
+574
 
 Concept Computing remainders and proof by cases
 
@@ -32933,7 +37402,7 @@ d ) , and solve it to get x0 .
 
 3. Write all d solutions modulo m .
 
-537
+575
 
 Example: 6x ≡ 4 (mod 10) : d = 2 ⇒ 3x ≡ 2 (mod 5) ⇒ x0 = 4 ⇒ the two solutions
 ​
@@ -33030,7 +37499,7 @@ Fact. For a prime p , gcd(p, (p − 1)!) = 1 .
 These are the tools of the proof of Fermat: multiply the numbers a, 2a, … , (p − 1)a together and
 cancel (p − 1)! .
 
-538
+576
 
 Theorem Fermat's little theorem
 
@@ -33060,7 +37529,7 @@ A factorial missing more terms: write (p − 1)! = (p − 1)(p − 2) ⋯ (k + 1
 
 p − j ≡ −j .
 
-539
+577
 
 Definition d(n) and σ(n)
 
@@ -33165,7 +37634,7 @@ Examples: d(36) = 9 (odd because 36 is a square). The product of the divisors of
 
 = 123 = 1728 .
 
-540
+578
 
 4
 
@@ -33239,7 +37708,7 @@ Example: ϕ(360) = 360 ⋅ 12 ⋅ 23 ⋅ 45 = 96 .
 
 ​
 
-541
+579
 
 ​
 
@@ -33311,7 +37780,7 @@ To compute the order: try only the divisors of ϕ(m) from smallest to largest. E
 ord7 (2) = 3 because 23 = 8 ≡ 1 .
 ​
 
-542
+580
 
 Definition Primitive roots
 
@@ -33371,7 +37840,7 @@ Quadratic Reciprocity. For odd primes p =
  q : (p∣q) = −(q∣p) if p ≡ q ≡ 3 (mod 4) , and (p∣q) = (q∣p)
 otherwise.
 
-543
+581
 
 Step by step The steps for computing (a∣p)
 
@@ -33418,7 +37887,7 @@ the two solutions r and p − r .
 Prove m ∣ f (n) for every n ⇒ cases modulo m , or induction, or Fermat.
 Prove gcd = 1 ⇒ a linear combination equal to 1.
 
-544
+582
 
 7
 
@@ -33464,7 +37933,340 @@ A remainder is always between 0 and m − 1 : convert a negative remainder in th
 In proofs: when you write b = a(… ) , state that what is in the brackets is an integer, and finish
 with ■ .
 
-545
+583
+
+584
+
+ord ∣ ϕ(m) + the test
+
+Wilson + inverses
+Unit 3
+
+Chinese Remainder Theorem
+
+Primitive roots and orders
+
+A factorial modulo a prime
+
+A system of congruences
+
+Euler twice
+Unit 4
+
+congruences, Fermat, cases
+
+d(n) = ∏(ai + 1)
+
+Last digits of a tower
+
+A divisibility or gcd proof
+
+Numbers with k divisors
+
+Visual Guide · Number Theory
+
+Unit 4
+
+Unit 3
+
+​
+
+factorization + product formula
+
+Compute ϕ(n) or solve ϕ(n) = k
+
+Unit 1
+
+Unit 4
+
+A proof about perfect numbers
+
+n = 2k−1 (2k − 1)
+
+Unit 2
+
+Unit 5
+
+Unit 5
+
+Legendre symbol + reciprocity
+
+The tool
+
+Is x2 ≡ a (mod p) solvable?
+
+Question type
+
+Which tool for which question?
+
+Review and exams
+
+p. 587
+p. 603
+
+Practice Exams
+
+p. 564
+Solved Sample Final Exams
+
+Answer Templates
+
+In the book
+
+Templates” chapter.
+
+template in the “Answer
+
+Each type has a written answer
+
+the tool is taught.
+
+The card colour is the unit where
+
+frequent first.
+
+in the book’s twelve exams, most
+
+These are the nine question types
+
+What you see
+
+Plate 37
+
+585
+5
+
+4
+
+5
+
+5
+
+4
+
+6
+
+4
+
+5
+
+5
+
+1
+
+4
+
+5
+
+4
+
+7
+
+5
+
+6
+
+2
+
+4
+
+6
+
+4
+
+6
+
+6
+
+3
+
+4
+
+6
+
+5
+
+7
+
+6
+
+4
+
+3
+
+6
+
+6
+
+6
+
+6
+
+5
+
+Practice exams
+
+The number in a cell: the marks for that type in that exam. Grey: the type does not appear.
+
+Visual Guide · Number Theory
+
+d(n) = k
+
+3
+
+Unit 1 proofs
+
+5
+
+5
+
+6
+
+6
+
+6
+
+6
+
+6
+
+D
+
+3
+
+5
+
+Nested exponents
+
+6
+
+6
+
+6
+
+5
+
+5
+
+6
+
+C
+
+3
+
+5
+
+5
+
+6
+
+ϕ(n)
+
+7
+
+CRT
+
+7
+
+6
+
+5
+
+Wilson
+
+7
+
+5
+
+4
+
+Primitive roots
+
+6
+
+B
+
+Perfect numbers
+
+7
+
+Legendre
+
+A
+
+Solved samples
+
+Exam map: where does each type appear?
+
+Review and exams
+
+6
+
+4
+
+5
+
+5
+
+6
+
+6
+
+5
+
+4
+
+6
+
+4
+
+5
+
+6
+
+7
+
+4
+
+3
+
+6
+
+5
+
+5
+
+6
+
+8
+
+p. 587
+p. 603
+
+Solved Sample Final Exams
+Practice Exams
+
+In the book
+
+frequent types, then do the rest.
+
+Start your review with the most
+
+all twelve exams.
+
+Legendre and primitive roots are in
+
+φ.
+
+Wilson, CRT, perfect numbers and
+
+samples: Legendre, primitive roots,
+
+Six types appear in all four
+
+What you see
+
+Plate 38
 
 Part Three
 
@@ -33595,7 +38397,7 @@ solvability
 Wilson's theorem (a factorial modulo p, or a
 proof)
 
-547
+587
 
 Step by step What to focus on
 
@@ -33646,7 +38448,7 @@ Q1:
 So it is enough to try the primes up to 37.
 2: 1409 is odd. 3: the digit sum is 14, not a multiple of 3. 5: the last digit is 9.
 
-548
+588
 
 1409 = 201 × 7 + 2 1409 = 128 × 11 + 1 1409 = 108 × 13 + 5
 1409 = 82 × 17 + 15 1409 = 74 × 19 + 3 1409 = 61 × 23 + 6
@@ -33714,7 +38516,7 @@ Step 4: the inverses bi with Mi bi ≡ 1 (mod mi ) .
 
 221 = 18 × 12 + 5
 
-549
+589
 
 ​
 
@@ -33786,7 +38588,7 @@ Q6:
 
 ϕ(20) = ϕ(4)ϕ(5) = 2 × 4 = 8 . A primitive root would need order 8.
 
-550
+590
 
 Let gcd(a, 20) = 1 . Then a is odd, so a2 ≡ 1 (mod 4) (an odd square is ≡ 1 (mod 8) , hence mod
 4), and therefore a4 ≡ 1 (mod 4) .
@@ -33847,7 +38649,7 @@ Q2 (6 marks) Solve the system 4x ≡ 1 (mod 9), 3x ≡ 7 (mod 10), x ≡ 2 (mod 
 Q3 (3+4 marks) (a) Using the primitive-root test, show that 2 is a primitive root modulo 29. (b) Deduce the
 complete list of primitive roots modulo 29.
 
-551
+591
 
 Q4 (1+4+1 marks) (a) Verify that 1153 is prime. (b) Find (455∣1153) . (c) Does x2 ≡ 455 (mod 1153)
 have a solution?
@@ -33920,7 +38722,7 @@ Step 4: the inverses bi with Mi bi ≡ 1 (mod mi ) .
 
 ​
 
-552
+592
 
 63 = 6 × 10 + 3
 
@@ -33988,7 +38790,7 @@ k = 1, 3, 5, 9, 11, 13, 15, 17, 19, 23, 25, 27
 219 = 217 ⋅ 22 ≡ 21 × 4 = 84 ≡ 26
 223 = 219 ⋅ 24 ≡ 26 × 16 = 416 ≡ 10
 
-553
+593
 
 225 = 223 ⋅ 22 ≡ 10 × 4 = 40 ≡ 11
 227 = 225 ⋅ 22 ≡ 11 × 4 = 44 ≡ 15
@@ -34040,7 +38842,7 @@ Case 5 ∤ n . Then gcd(5, n) = 1 and ϕ is multiplicative: ϕ(5n) = ϕ(5)ϕ(n) 
 Case 5 ∣ n . Write n = 5k m with k ≥ 1 and 5 ∤ m . Then 5n = 5k+1 m with gcd(5k+1 , m) = 1 , so
 
 ϕ(5n) = ϕ(5k+1 )ϕ(m) = 5k ⋅ 4 ⋅ ϕ(m) .
-554
+594
 
 Also 5ϕ(n) = 5 ϕ(5k )ϕ(m) = 5 ⋅ 5k−1 ⋅ 4 ⋅ ϕ(m) = 5k ⋅ 4 ⋅ ϕ(m) .
 The two values agree: ϕ(5n) = 5ϕ(n) . ■
@@ -34111,7 +38913,7 @@ Q7 (5 marks) Find the remainder of 23
 
 on division by 25.
 
-555
+595
 
 Detailed solution of Sample Exam C
 Q1:
@@ -34158,7 +38960,7 @@ No remainder is 0, so 1597 is prime.
 Q3:
 Step 1: write each congruence as x ≡ r.
 
-556
+596
 
 2x ≡ 5 ≡ 5 + 9 = 14 (mod 9)
 
@@ -34242,7 +39044,7 @@ with x = 2a :
 
 2k − 1 = (2a )b − 1 = (2a − 1)(2a(b−1) + 2a(b−2) + ⋯ + 2a + 1) .
 
-557
+597
 
 Here 2a − 1 ≥ 3 and the second factor is greater than 1, so 2k − 1 is composite. Hence if 2k − 1 is
 prime, k is prime. ■
@@ -34307,7 +39109,7 @@ Exercises The questions (150 minutes, 45 marks + 3 bonus)
 
 Q1 (6 marks) Solve: 5x ≡ 2 (mod 7), 3x ≡ 5 (mod 11), 2x ≡ 7 (mod 15) .
 
-558
+598
 
 Q2 (3+3 marks) (a) Prove that n is perfect if and only if ∑d∣n d1 = 2 . (b) Is 56896 = 7 × 8128 perfect?
 ​
@@ -34385,7 +39187,7 @@ Step 4: the inverses bi with Mi bi ≡ 1 (mod mi ) .
 
 ​
 
-559
+599
 
 77 = 5 × 15 + 2
 
@@ -34475,7 +39277,7 @@ No remainder is 0, so 1879 is prime.
 
 (9∣11) = 1 (9 is a square)
 
-560
+600
 
 (13∣1879) = (1879∣13) = (7∣13) (reciprocity: 13 ≡ 1 (mod 4); 1879 = 144×13 + 7)
 (7∣13) = (13∣7) = (6∣7) (reciprocity: 13 ≡ 1 (mod 4); 13 = 1×7 + 6)
@@ -34570,7 +39372,7 @@ Step 1 (Euler):
 
 gcd(13, 100) = 1,
 
-561
+601
 
 ϕ(100) = 40
 
@@ -34638,7 +39440,7 @@ p = 3 : n3 ≡ n , so n5 = n3 ⋅ n2 ≡ n ⋅ n2 = n3 ≡ n (mod 3) .
 p = 2 : n5 and n have the same parity, so n5 ≡ n (mod 2) .
 Hence 30 ∣ n5 − n . ■
 
-562
+602
 
 Practice Exams
 Eight exams with model answers
@@ -34681,7 +39483,7 @@ Step 1: write each congruence as x ≡ r.
 5x ≡ 1 ≡ 1 + 9 = 10 (mod 9)
 
 ⇒ x ≡ 2 (mod 9) (divide by 5: gcd(5,9) = 1)
-563
+603
 
 Step 2: check that the moduli are pairwise coprime.
 
@@ -34770,7 +39572,7 @@ No remainder is 0, so 1061 is prime.
 42 = 2 × 3 × 7
 (42∣1061) = (2∣1061)(3∣1061)(7∣1061) (the symbol is multiplicative)
 
-564
+604
 
 1061 = 265 × 4 + 1 ≡ 1 (mod 4),
 
@@ -34865,7 +39667,7 @@ Step 2 (the exponent modulo 40):
 ⇒ 72026 = (74 )506 ⋅ 72 ≡ 72 ≡ 9 (mod 40)
 ⇒ 72026 = 40k + 9 ...(2)
 
-565
+605
 
 Step 3: from (1) and (2)
 2026
@@ -34917,7 +39719,7 @@ So it is enough to try the primes up to 38.
 1489 = 212 × 7 + 5 1489 = 135 × 11 + 4 1489 = 114 × 13 + 7
 1489 = 87 × 17 + 10 1489 = 78 × 19 + 7 1489 = 64 × 23 + 17
 
-566
+606
 
 1489 = 51 × 29 + 10 1489 = 48 × 31 + 1 1489 = 40 × 37 + 9
 No remainder is 0, so 1489 is prime.
@@ -34996,7 +39798,7 @@ Step 4: the inverses bi with Mi bi ≡ 1 (mod mi ) .
 
 117 = 23 × 5 + 2
 
-567
+607
 
 ⇒ 2b2 ≡ 1 ≡ 6 (mod 5)
 ⇒ b2 ≡ 3
@@ -35088,7 +39890,7 @@ Step 4: compute 9331 modulo 1000.
 
 92 ≡ 92 = 81 (mod 1000)
 
-568
+608
 
 94 ≡ 812 = 6561 ≡ 561 (mod 1000)
 98 ≡ 5612 = 314721 ≡ 721 (mod 1000)
@@ -35140,7 +39942,7 @@ M (M +1)
 
 Examples: 6 = 1 + 2 + 3 , 28 = 1 + ⋯ + 7 , 496 = 1 + ⋯ + 31 .
 
-569
+609
 
 Q3:
 (a)
@@ -35197,7 +39999,7 @@ Step 1: write each congruence as x ≡ r.
 x ≡ 6 (mod 8)
 2x ≡ 7 ≡ 7 + 9 = 16 (mod 9)
 
-570
+610
 
 ⇒ x ≡ 8 (mod 9) (divide by 2: gcd(2,9) = 1)
 3x ≡ 5 ≡ 5 + 2 × 11 = 27 (mod 11)
@@ -35274,7 +40076,7 @@ Check:
 2 × 350 = 700 = 77 × 9 + 7 ✓
 3 × 350 = 1050 = 95 × 11 + 5 ✓
 
-571
+611
 
 4
 
@@ -35349,7 +40151,7 @@ Step 4: the inverses bi with Mi bi ≡ 1 (mod mi ) .
 
 ​
 
-572
+612
 
 Step 5: the sum ∑ Mi bi ri .
 ​
@@ -35414,7 +40216,7 @@ Q4:
 = 22−1
 ​
 
-573
+613
 
 = 15 × 4 × 6 = 360
 So σ(120) = 360 = 3 × 120 : the divisors of 120 add up to three times 120, so 120 is not perfect (it
@@ -35453,7 +40255,7 @@ No remainder is 0, so 1747 is prime.
 (429∣1747) = (−1)(−1)(−1) = −1
 (3) (429|1747) = −1, so 429 is not a quadratic residue: the congruence has no solution.
 
-574
+614
 
 Practice Exam 5
 
@@ -35528,7 +40330,7 @@ Suppose
 
 ​
 
-575
+615
 
 So 3 ∣ a2 ; 3 is prime, so by Euclid's lemma (Lemma 1.7) 3 ∣ a . Write a = 3c .
 Then 9c2 = 3b2 , i.e. b2 = 3c2 , so in the same way 3 ∣ b .
@@ -35585,7 +40387,7 @@ so the Chinese Remainder Theorem applies.
 Step 3: the numbers M and Mi .
 ​
 
-576
+616
 
 M = 5 × 8 × 21 = 840
 M1 = 168,
@@ -35669,7 +40471,7 @@ Q4 (6 marks) Find the last three digits of 73
 Q5 (1+4+1 marks) (a) Prove that 1951 is prime. (b) Compute (105∣1951) . (c) Is x2 ≡ 105 (mod 1951)
 solvable?
 
-577
+617
 
 Model answers: Practice Exam 6
 Q1:
@@ -35726,7 +40528,7 @@ Step 2 (the exponent modulo 400):
 2026 = 101 × 20 + 6
 
 ⇒ 32026 = (320 )101 ⋅ 36 ≡ 36 ≡ 329 (mod 400)
-578
+618
 
 ⇒ 32026 = 400k + 329 ...(2)
 Step 3: from (1) and (2)
@@ -35781,7 +40583,7 @@ No remainder is 0, so 1951 is prime.
 (105∣1951) = (−1)(1)(1) = −1
 (3) (105|1951) = −1, so 105 is not a quadratic residue: the congruence has no solution.
 
-579
+619
 
 7
 
@@ -35854,7 +40656,7 @@ So it is enough to try the primes up to 44.
 2003 = 286 × 7 + 1 2003 = 182 × 11 + 1 2003 = 154 × 13 + 1
 2003 = 117 × 17 + 14 2003 = 105 × 19 + 8 2003 = 87 × 23 + 2
 
-580
+620
 
 2003 = 69 × 29 + 2 2003 = 64 × 31 + 19 2003 = 54 × 37 + 5
 2003 = 48 × 41 + 35 2003 = 46 × 43 + 25
@@ -35940,7 +40742,7 @@ Step 5: the sum ∑ Mi bi ri .
 
 ​
 
-581
+621
 
 ​
 
@@ -35993,7 +40795,7 @@ Q5 (1+4+1 marks) (a) Show that 2083 is prime. (b) Evaluate (210∣2083) . (c) De
 
 x2 ≡ 210 (mod 2083) is solvable.
 
-582
+622
 
 Q6 (6 marks) Find all integers x with 5x ≡ 3 (mod 6), 2x ≡ 9 (mod 11), 3x ≡ 1 (mod 7) .
 
@@ -36053,7 +40855,7 @@ Q5:
 
 452 = 2025 < 2083 < 2116 = 462
 
-583
+623
 
 So it is enough to try the primes up to 45.
 2: 2083 is odd. 3: the digit sum is 13, not a multiple of 3. 5: the last digit is 3.
@@ -36125,7 +40927,7 @@ Step 4: the inverses bi with Mi bi ≡ 1 (mod mi ) .
 
 ⇒ 5 ≡ −1 (mod 6)
 
-584
+624
 
 ​
 
@@ -36170,7 +40972,7 @@ Check:
 2 × 285 = 570 = 51 × 11 + 9 ✓
 3 × 285 = 855 = 122 × 7 + 1 ✓
 
-585
+625
 
 Glossary (English – Arabic)
 The main terms of the book in alphabetical order, with the Arabic term used in the Arabic edition.
@@ -36288,7 +41090,7 @@ last two digits
 
 ‫آخر رقمين‬
 
-586
+626
 
 Term
 
@@ -36422,7 +41224,7 @@ sieve of Eratosthenes
 
 ‫غربال إراتوستينس‬
 
-587
+627
 
 Term
 
@@ -36463,422 +41265,468 @@ inversion).
 version is available from the author's website.
 Free; also shows how to check computations by computer.
 
-588
+628
 
 Index
 Numbers are page numbers. The first page is usually where the term is defined or first used.
 
-Euler's theorem (‫)مبرهنة أويلر‬: 186, 345, 366, 369, 398,
+Euler's theorem (‫)مبرهنة أويلر‬: 197, 368, 389, 392, 421,
 
 C
 
-406, 433, 542
+429, 463, 580
 
-cancellation law (‫)قانون الحذف في التطابق‬: 215, 223, 258,
-259, 536
+cancellation law (‫)قانون الحذف في التطابق‬: 226, 234, 275,
+276, 574
 
 F
 
 Chinese Remainder Theorem (CRT) (‫)مبرهنة الباقي الصينية‬:
 
-Fermat's little theorem (‫)مبرهنة فيرما الصغرى‬: 255, 260,
+Fermat's little theorem (‫)مبرهنة فيرما الصغرى‬: 272, 277,
 
-157, 237, 271, 526, 538, 549, 552, 557, 559, 564,
+168, 248, 288, 564, 576, 589, 592, 597, 599, 604,
 
-270, 400, 539
+287, 423, 577
 
-567, 572, 576, 581
+607, 612, 616, 621
 
 fundamental theorem of arithmetic (‫المبرهنة الأساسية في‬
 
-complete residue system (‫)نظام بواقي كامل‬: 160, 168, 259
+complete residue system (‫)نظام بواقي كامل‬: 171, 179, 276
 
-‫)الحساب‬: 114
+‫)الحساب‬: 119
 
-composite number (‫)عدد مركّب‬: 80, 90, 104, 117, 155,
+composite number (‫)عدد مركّب‬: 85, 95, 109, 122, 160,
 
 G
 
-185, 198, 263, 283, 294, 332, 359, 368, 376, 414,
+196, 209, 280, 300, 311, 349, 382, 391, 399, 437,
 
-Gauss's lemma (‫)تمهيدية غاوس‬: 383, 541
+Gauss's lemma (‫)تمهيدية غاوس‬: 406, 579
 
-462, 488, 522, 533, 541, 543, 544, 552, 557, 569,
+492, 518, 560, 571, 579, 581, 582, 592, 597, 609,
 
-greatest common divisor (gcd) (‫)القاسم المشترك الأكبر‬: 49,
+greatest common divisor (gcd) (‫)القاسم المشترك الأكبر‬: 54,
 
-582
+622
 
-68, 81
+73, 86
 
-congruence (‫)تطابق‬: 24, 25, 68, 71, 79, 126, 141, 157,
+congruence (‫)تطابق‬: 29, 30, 73, 76, 84, 131, 146, 168,
 
-group (‫)زمرة‬: 125, 141, 178, 384, 398, 407, 433, 443,
+group (‫)زمرة‬: 130, 146, 189, 407, 421, 430, 463, 473,
 
-161, 171, 188, 196, 197, 209, 215, 224, 236, 262,
-270, 292, 301, 361, 366, 382, 406, 436, 460, 478,
+172, 182, 199, 207, 208, 220, 226, 235, 247, 279,
+287, 309, 318, 384, 389, 405, 429, 466, 490, 508,
 
-542
+580
 
-491, 497, 512, 514, 526, 527, 536, 543, 544, 545,
+521, 527, 550, 552, 564, 565, 574, 581, 582, 583,
 
 I
 
-547, 548, 552, 556, 559, 563, 567, 572, 576, 579,
+587, 588, 592, 596, 599, 603, 607, 612, 616, 619,
 
-infinitude of primes (‫)لانهائية الأعداد الأولية‬: 89, 90, 488, 534
+infinitude of primes (‫)لانهائية الأعداد الأولية‬: 94, 95, 518, 572
 
-581
+621
 
-inverse modulo m (‫)المعكوس بالمقياس‬: 24, 56, 220, 223,
+inverse modulo m (‫)المعكوس بالمقياس‬: 29, 61, 231, 234,
 
 D
 
-238, 275, 292, 302, 398, 431, 459, 523, 526, 539,
+249, 292, 309, 319, 421, 461, 489, 561, 564, 577,
 
-Diophantine equation (‫)معادلة ديوفانتية‬: 21, 58, 126, 223,
+Diophantine equation (‫)معادلة ديوفانتية‬: 26, 63, 131, 234,
 
-543, 548, 549, 552, 557, 559, 564, 567, 572, 577,
+581, 588, 589, 592, 597, 599, 604, 607, 612, 617,
 
-497, 535, 545
+527, 573, 583
 
-581
+621
 
-divisibility (‫)قابلية القسمة‬: 24, 27, 36, 62, 71, 89, 102,
+divisibility (‫)قابلية القسمة‬: 29, 32, 41, 67, 76, 94, 107,
 
 L
 
-123, 129, 150, 159, 161, 170, 188, 198, 209, 215,
+128, 134, 155, 170, 172, 181, 199, 209, 220, 226,
 
-Lagrange's theorem (‫)مبرهنة لاغرانج‬: 345, 398, 424, 431,
+Lagrange's theorem (‫)مبرهنة لاغرانج‬: 368, 421, 447, 461,
 
-233, 237, 267, 269, 283, 348, 355, 358, 371, 374,
+244, 248, 284, 286, 300, 371, 378, 381, 394, 397,
 
-432, 542
+462, 580
 
-394, 414, 445, 460, 526, 532
+417, 437, 475, 490, 564, 570
 
-last two digits (‫)آخر رقمين‬: 177, 186, 205, 413, 426, 548,
+last two digits (‫)آخر رقمين‬: 188, 197, 216, 436, 449, 588,
 
-divisibility by 9 (9 ‫)قابلية القسمة على‬: 160, 210
+divisibility by 9 (9 ‫)قابلية القسمة على‬: 171, 221
 
-559, 563
+599, 603
 
-division algorithm (‫)خوارزمية القسمة‬: 24, 36, 48, 58, 160,
+division algorithm (‫)خوارزمية القسمة‬: 29, 41, 53, 63, 171,
 
-law of quadratic reciprocity (‫)قانون التبادل التربيعي‬: 430,
+law of quadratic reciprocity (‫)قانون التبادل التربيعي‬: 460,
 
-163, 177
+174, 188
 
-494, 544
+524, 582
 
-divisor (‫)قاسم‬: 27, 36, 48, 62, 71, 80, 90, 102, 142,
+divisor (‫)قاسم‬: 32, 41, 53, 67, 76, 85, 95, 107, 147,
 
-least common multiple (lcm) (‫)المضاعف المشترك الأصغر‬: 72
+least common multiple (lcm) (‫)المضاعف المشترك الأصغر‬: 77
 
-167, 247, 257, 261, 313, 323, 331, 349, 359, 367,
-376, 381, 393, 402, 430, 432, 444, 451, 514, 524,
+178, 258, 274, 278, 330, 340, 348, 372, 382, 390,
+399, 404, 416, 425, 460, 462, 474, 481, 552, 562,
 
-Legendre symbol (‫)رمز ليجندر‬: 89, 428, 459, 477, 478,
+Legendre symbol (‫)رمز ليجندر‬: 94, 458, 489, 507, 508,
 
-528, 530, 533, 540, 541, 542, 544, 545, 552, 559,
+566, 568, 571, 578, 579, 580, 582, 583, 592, 599,
 
-493, 512, 513, 527, 543, 545, 547, 548, 566
+523, 550, 551, 565, 581, 583, 587, 588, 606
 
-566, 574, 582
+606, 614, 622
 
-linear combination (‫)تركيب خطي‬: 32, 50, 58, 73, 79, 126,
-144, 225, 532, 544
+linear combination (‫)تركيب خطي‬: 37, 55, 63, 78, 84, 131,
+149, 236, 570, 582
 
 E
 
-linear congruence (‫)تطابق خطي‬: 139, 160, 233, 293,
+linear congruence (‫)تطابق خطي‬: 144, 171, 244, 310,
 
-Euclidean algorithm (‫)خوارزمية إقليدس‬: 24, 48, 60, 81,
+Euclidean algorithm (‫)خوارزمية إقليدس‬: 29, 53, 65, 86,
 
-302, 537, 545
+319, 575, 583
 
-107, 544
-Euclid–Euler theorem (‫)مبرهنة إقليدس–أويلر‬: 544, 550, 578
+112, 582
+Euclid–Euler theorem (‫)مبرهنة إقليدس–أويلر‬: 582, 590, 618
 
 M
 
-Euclid's lemma (‫)تمهيدية إقليدس‬: 58, 101, 220, 261, 293,
+Euclid's lemma (‫)تمهيدية إقليدس‬: 63, 106, 231, 278, 310,
 
-mathematical induction (‫)الاستقراء الرياضي‬: 86, 91, 102,
+mathematical induction (‫)الاستقراء الرياضي‬: 91, 96, 107,
 
-311, 382, 462, 534, 576
+328, 405, 492, 572, 616
 
-142, 171, 220, 316, 325, 368, 537, 544, 575
+147, 182, 231, 333, 342, 391, 575, 582, 615
 
-Euler's criterion (‫)محكّ أويلر للرواسب التربيعية‬: 197, 268, 430,
+Euler's criterion (‫)محكّ أويلر للرواسب التربيعية‬: 208, 285, 460,
 
-Mersenne number (‫)عدد ميرسين‬: 345, 352, 359
+Mersenne number (‫)عدد ميرسين‬: 368, 375, 382
 
-468, 469, 478, 486, 506, 509, 544
+498, 499, 508, 516, 536, 539, 582
 
-modulus (‫)المقياس‬: 79, 163, 215, 235, 236, 260, 269,
+modulus (‫)المقياس‬: 84, 174, 226, 246, 247, 277, 286,
 
-Euler's function ϕ (φ ‫)دالة أويلر‬: 375, 432, 541, 548
+Euler's function ϕ (φ ‫)دالة أويلر‬: 398, 462, 579, 588
 
-284, 296, 366, 382, 413, 461, 497, 513, 537, 544,
-545, 548, 567
-589
+301, 313, 389, 405, 436, 491, 527, 551, 575, 582,
+583, 588, 607
+629
 
 Q
 
-multiple (‫)مضاعف‬: 26, 38, 58, 71, 87, 91, 126, 142,
-162, 172, 189, 197, 209, 217, 236, 283, 297, 357,
+multiple (‫)مضاعف‬: 31, 43, 63, 76, 92, 96, 131, 147,
+173, 183, 200, 208, 220, 228, 247, 300, 314, 380,
 
-quadratic congruence (‫)تطابق تربيعي‬: 431, 467
+quadratic congruence (‫)تطابق تربيعي‬: 461, 497
 
-371, 374, 381, 400, 406, 416, 432, 452, 512, 514,
+394, 397, 404, 423, 429, 439, 462, 482, 550, 552,
 
-quadratic non-residue (‫)غير راسب تربيعي‬: 460, 476, 479
+quadratic non-residue (‫)غير راسب تربيعي‬: 490, 506, 509
 
-518, 530, 534, 548, 554, 556, 560, 564, 566, 574,
+556, 568, 572, 588, 594, 596, 600, 604, 606, 614,
 
-quadratic residue (‫)راسب تربيعي‬: 112, 197, 452, 460,
+quadratic residue (‫)راسب تربيعي‬: 117, 208, 482, 490,
 
-576, 579, 580
+616, 619, 620
 
-475, 479, 497, 509, 514, 528, 543, 549, 554, 555,
+505, 509, 527, 539, 552, 566, 581, 589, 594, 595,
 
-multiplicative function (‫)دالة ضربية‬: 236, 323, 340, 342,
+multiplicative function (‫)دالة ضربية‬: 247, 340, 357, 359,
 
-561, 565, 567, 572, 576, 579, 580
+601, 605, 607, 612, 616, 619, 620
 
-347, 354, 358, 381, 424, 496, 513, 514, 516, 519,
-527, 530, 540, 541, 549, 552, 556, 560, 564, 566,
+370, 377, 381, 404, 447, 526, 551, 552, 554, 557,
+565, 568, 578, 579, 589, 592, 596, 600, 604, 606,
 
-quotient (‫)خارج القسمة‬: 37, 52, 258
+quotient (‫)خارج القسمة‬: 42, 57, 275
 
-573, 576, 579, 580
+613, 616, 619, 620
 
 R
 
 N
 
-reduced residue system (‫)نظام بواقي مختزل‬: 161, 259, 379,
+reduced residue system (‫)نظام بواقي مختزل‬: 172, 276, 402,
 
-nested exponents (towers) (‫)الأسس المتداخلة‬: 347, 381,
+nested exponents (towers) (‫)الأسس المتداخلة‬: 370, 404,
 
-405, 542
-relatively prime (coprime) (‫)أوليان فيما بينهما‬: 49, 62, 76,
+428, 580
+relatively prime (coprime) (‫)أوليان فيما بينهما‬: 54, 67, 81,
 
-405, 412, 530
+428, 435, 568
 
-79, 110, 128, 215, 235, 236, 261, 271, 283, 305,
+84, 115, 133, 226, 246, 247, 278, 288, 300, 322,
 
 number-of-divisors function d(n) (d(n) ‫)دالة عدد القواسم‬:
-316, 535
+333, 573
 
-324, 359, 367, 374, 381, 391, 398, 405, 414, 434,
+341, 382, 390, 397, 404, 414, 421, 428, 437, 464,
 
 O
 
-545, 547, 549, 552, 557, 559, 564, 567, 572, 576,
+583, 587, 589, 592, 597, 599, 604, 607, 612, 616,
 
-443, 512, 515, 522, 526, 534, 537, 540, 541, 543,
+473, 550, 553, 560, 564, 572, 575, 578, 579, 581,
 
-order of a modulo m (‫)رتبة العدد‬: 103, 258, 348, 398,
+order of a modulo m (‫)رتبة العدد‬: 108, 275, 371, 421,
 
-581
+621
 
-415, 426, 432, 445, 506, 508, 512, 519
+438, 449, 462, 475, 536, 538, 550, 557
 
-remainder (‫)باقي القسمة‬: 23, 26, 36, 48, 59, 81, 90, 110,
+remainder (‫)باقي القسمة‬: 28, 31, 41, 53, 64, 86, 95, 115,
 
 P
 
-252, 257, 259, 269, 283, 292, 302, 340, 342, 347,
+263, 274, 276, 286, 300, 309, 319, 357, 359, 370,
 
-118, 151, 161, 170, 177, 188, 197, 208, 217, 236,
+123, 156, 172, 181, 188, 199, 208, 219, 228, 247,
 
-parity (even and odd) (‫)الزوجية والفردية‬: 188, 562
+parity (even and odd) (‫)الزوجية والفردية‬: 199, 602
 
-366, 383, 400, 405, 413, 426, 434, 460, 486, 513,
+389, 406, 423, 428, 436, 449, 464, 490, 516, 551,
 
-perfect number (‫)عدد تام‬: 46, 89, 124, 186, 258, 313,
+perfect number (‫)عدد تام‬: 51, 94, 129, 197, 275, 330,
 
-517, 518, 523, 527, 533, 536, 538, 542, 544, 545,
+555, 556, 561, 565, 571, 574, 576, 580, 582, 583,
 
-323, 330, 347, 349, 358, 366, 424, 425, 514, 518,
+340, 347, 370, 372, 381, 389, 447, 448, 552, 556,
 
-548, 554, 555, 560, 564, 567, 572, 575, 579, 580
+588, 594, 595, 600, 604, 607, 612, 615, 619, 620
 
-541, 544, 545, 548, 551, 569, 577, 580
+579, 582, 583, 588, 591, 609, 617, 620
 
-residue lemma (‫)تمهيدية البواقي‬: 258, 260, 538
+residue lemma (‫)تمهيدية البواقي‬: 275, 277, 576
 
-perfect square (‫)مربع كامل‬: 24, 41, 78, 112, 152, 155,
+perfect square (‫)مربع كامل‬: 29, 46, 83, 117, 157, 160,
 
 S
 
-201, 241, 321, 331, 469, 531, 533, 540, 577
+212, 252, 338, 348, 499, 569, 571, 578, 617
 
 sum-of-divisors function σ(n) (σ(n) ‫)دالة مجموع القواسم‬:
 
-prime factorization (‫)التحليل القانوني إلى عوامل أولية‬: 106
+prime factorization (‫)التحليل القانوني إلى عوامل أولية‬: 111
 
-313, 350
+330, 373
 
-prime number (‫)عدد أولي‬: 90, 284, 326, 353, 534
-primitive root (‫)جذر أولي‬: 46, 160, 267, 292, 348, 374,
+prime number (‫)عدد أولي‬: 95, 301, 343, 376, 572
+primitive root (‫)جذر أولي‬: 51, 171, 284, 309, 371, 397,
 
 U
 
-403, 428, 432, 442, 451, 468, 506, 508, 515, 518,
+426, 458, 462, 472, 481, 498, 536, 538, 553, 556,
 
-unique factorization (‫)التحليل الوحيد‬: 24, 100, 110, 113,
+unique factorization (‫)التحليل الوحيد‬: 29, 105, 115, 118,
 
-520, 522, 528, 543, 544, 548, 551, 555, 559, 563,
+558, 560, 566, 581, 582, 588, 591, 595, 599, 603,
 
-258, 313, 561
+275, 330, 601
 
-566, 569, 572, 575, 577, 580, 582
-primitive-root test (‫)اختبار الجذر الأولي‬: 431, 451, 452, 515,
+606, 609, 612, 615, 617, 620, 622
+primitive-root test (‫)اختبار الجذر الأولي‬: 461, 481, 482, 553,
 
 W
 
-518, 529, 548, 553, 561, 565, 573, 578, 582
+556, 567, 588, 593, 601, 605, 613, 618, 622
 
-well-ordering principle (‫)مبدأ الترتيب الحسن‬: 36, 63, 532
+well-ordering principle (‫)مبدأ الترتيب الحسن‬: 41, 68, 570
 
-proof by cases (‫)البرهان بالحالات‬: 36, 175, 198, 532, 537
+proof by cases (‫)البرهان بالحالات‬: 41, 186, 209, 570, 575
 
-Wilson's theorem (‫)مبرهنة ويلسون‬: 24, 292, 539, 547,
+Wilson's theorem (‫)مبرهنة ويلسون‬: 29, 309, 577, 587,
 
-proof by contradiction (‫)البرهان بالتناقض‬: 63, 91, 169,
+proof by contradiction (‫)البرهان بالتناقض‬: 68, 96, 180,
 
-549, 552, 569, 578
+589, 592, 609, 618
 
-247, 294, 327, 351, 392, 407, 434, 453, 462, 488,
-515, 520, 529, 530, 576
+258, 311, 344, 374, 415, 430, 464, 483, 492, 518,
+553, 558, 567, 568, 616
 
-590
+630
 
 
 Title and copyright  -> page 1
 Preface  -> page 3
 How to Use This Book and Contents  -> page 4
-Part One: The Five Units  -> page 20
-  Unit 1: The Integers  -> page 21
-    Lesson 1: Integers and Divisibility  -> page 25
-    Lesson 2: The Well-Ordering Principle and the Division Algorithm  -> page 36
-    Lesson 3: The Greatest Common Divisor and the Euclidean Algorithm (gcd)  -> page 48
-    Lesson 4: Writing gcd as a Linear Combination ax + by, and Its Consequences  -> page 58
-    Lesson 5: The Least Common Multiple (lcm) and More Facts about gcd  -> page 71
-    Lesson 6: Relatively Prime Numbers  -> page 79
-    Lesson 7: Prime and Composite Numbers  -> page 89
-    Lesson 8: The Fundamental Theorem of Arithmetic (Unique Factorization)  -> page 101
-    Lesson 9: Perfect Squares and Factoring Tricks  -> page 112
-    Lesson 10: Linear Diophantine Equations in Two Variables ax + by = c  -> page 126
-    Lesson 11: The gcd of More than Two Numbers, and Equations in More than Two Variables  -> page 141
-    Unit 1 Test  -> page 154
-  Unit 2: Congruences  -> page 157
-    Lesson 1: The Definition of Congruence, and Remainders  -> page 160
-    Lesson 2: Properties of Congruence (Lemma 2.1)  -> page 170
-    Lesson 3: Remainders of Large Powers  -> page 177
-    Lesson 4: Proving Divisibility for Every n  -> page 188
-    Lesson 5: Proof by Cases Using Congruences  -> page 197
-    Lesson 6: Divisibility by 9  -> page 208
-    Lesson 7: Cancellation (Division) in Congruences, and Congruence Modulo an lcm  -> page 215
-    Lesson 8: Linear Congruences ax ≡ b (mod m)  -> page 223
-    Lesson 9: The Chinese Remainder Theorem  -> page 235
-    Unit 2 Test  -> page 252
-  Unit 3: Fermat, Wilson and Divisor Functions  -> page 255
-    Lesson 1: The Residue Lemma (Lemma 3.1) and \gcd(p,(p − 1)!)  -> page 259
-    Lesson 2: Fermat's Little Theorem and Computing Remainders  -> page 268
-    Lesson 3: Proofs Using Fermat  -> page 283
-    Lesson 4: The Equation x² ≡ 1 (mod p), the Set U(p), and Wilson's Theorem  -> page 292
-    Lesson 5: Applications of Wilson's Theorem  -> page 301
-    Lesson 6: The Divisor Functions d(n) and σ(n)  -> page 313
-    Lesson 7: Multiplicative Functions  -> page 323
-    Lesson 8: Problems on d(n) and σ(n) (Finding n, Primes, Squares, the Product of the Divisors)  -> page 330
-    Unit 3 Test  -> page 342
-  Unit 4: Perfect Numbers and Euler's Function  -> page 345
-    Lesson 1: Perfect Numbers  -> page 349
-    Lesson 2: Euclid's Theorem and Mersenne Numbers (2ᵏ − 1)  -> page 358
-    Lesson 3: The Form of Every Even Perfect Number, and Why It Ends in 6 or 8  -> page 366
-    Lesson 4: Euler's Function φ(n): the Definition and φ(pⁿ)  -> page 374
-    Lesson 5: φ Is Multiplicative, the General Formula, and Σφ(d) = n  -> page 381
-    Lesson 6: More Properties of φ  -> page 390
-    Lesson 7: Groups, Lagrange's Theorem and Euler's Theorem (the First Proof)  -> page 398
-    Lesson 8: The Reduced Residue System and Euler's Theorem (the Second Proof)  -> page 405
-    Lesson 9: Applications of Euler's Theorem  -> page 412
-    Unit 4 Test  -> page 425
-  Unit 5: Primitive Roots and Quadratic Residues  -> page 428
-    Lesson 1: The Order of a Number ordₘ(a)  -> page 432
-    Lesson 2: Primitive Roots  -> page 441
-    Lesson 3: The Primitive-Root Test  -> page 451
-    Lesson 4: Quadratic Congruences Ax² + Bx + C ≡ 0 (mod p)  -> page 459
-    Lesson 5: Euler's Criterion for Quadratic Residues  -> page 468
-    Lesson 6: The Legendre Symbol and Its Properties  -> page 478
-    Lesson 7: (−1|p) and (2|p)  -> page 486
-    Lesson 8: The Law of Quadratic Reciprocity  -> page 493
-    Unit 5 Test  -> page 508
-Part Two: Review  -> page 511
-  Final Review Summary  -> page 512
-    1. Systems of Congruences (CRT)  -> page 512
-    2. The Legendre Symbol for a Large Prime  -> page 513
-    3. Perfect Numbers  -> page 514
-    4. Primitive Roots  -> page 515
-    5. Products Using Wilson  -> page 515
-    6. The Function φ  -> page 516
-    7. Nested Exponents (Euler)  -> page 517
-    8. d(n) = k and Facts about σ and d  -> page 517
-    9. Bonus: Short Proofs from Unit 1  -> page 518
-    A List of Proofs to Memorize (in Order of Importance)  -> page 518
-  Key Proofs  -> page 519
-    1. Euclid: Even Perfect Numbers  -> page 519
-    2. An Even Perfect Number Ends in 6 or 8  -> page 519
-    3. The Primitive-Root Test  -> page 520
-    4. Wilson Squares  -> page 520
-    5. The Half-Factorial when p ≡ 3 (mod 4)  -> page 521
-    6. The Value of φ(2n)  -> page 521
-    7. When Is n = 2φ(n)?  -> page 521
-    8. 12 Has No Primitive Root  -> page 522
-    9. 2ᵏ − 1 Prime Implies k Prime  -> page 522
-    10. Wilson  -> page 523
-    11. Fermat  -> page 523
-    12. The Order Divides Every Exponent That Gives 1  -> page 523
-    13. Perfect Numbers and the Sum of Reciprocals  -> page 524
-    14. n⁴ + 4 Is Composite  -> page 524
-    15. The Product of Four Consecutive Numbers Plus 1  -> page 524
-    16. A Linear Combination Equal to 1  -> page 525
-  Answer Templates  -> page 526
-    1. CRT: a System of Congruences with Coefficients  -> page 526
-    2. The Legendre Symbol for a Large Prime  -> page 527
-    3. Wilson: Products  -> page 528
-    4. Primitive Roots  -> page 528
-    5. Perfect Numbers  -> page 529
-    6. The Function φ  -> page 530
-    7. Nested Exponents (Euler)  -> page 530
-    8. Bonus: Unit 1 Proofs  -> page 531
-  Formula Sheet  -> page 532
-    Unit 1 · Divisibility, gcd and Primes  -> page 532
-    Unit 2 · Congruences and CRT  -> page 536
-    Unit 3 · Fermat, Wilson, d(n) and σ(n)  -> page 538
-    Unit 4 · Perfect Numbers, φ and Euler's Theorem  -> page 541
-    Unit 5 · Order, Primitive Roots and the Legendre Symbol  -> page 542
-    Which Theorem Do I Use?  -> page 544
-    Common Mistakes to Avoid  -> page 545
-Part Three: Exams  -> page 546
-  Solved Sample Final Exams  -> page 547
-    Sample Final Exam A  -> page 548
-    Sample Final Exam B  -> page 551
-    Sample Final Exam C  -> page 555
-    Sample Final Exam D  -> page 558
-  Practice Exams  -> page 563
-    Practice Exam 1  -> page 563
-    Practice Exam 2  -> page 566
-    Practice Exam 3  -> page 569
-    Practice Exam 4  -> page 572
-    Practice Exam 5  -> page 575
-    Practice Exam 6  -> page 577
-    Practice Exam 7  -> page 580
-    Practice Exam 8  -> page 582
-Glossary (Arabic–English)  -> page 586
-References  -> page 588
-Index  -> page 589
+Part One: The Five Units  -> page 21
+  Visual Guide: Overview  -> page 22
+    Contents and key to the diagrams  -> page 22
+    The book at a glance  -> page 23
+    The big map: how the ideas connect across the units  -> page 24
+    How to study with the book  -> page 25
+  Unit 1: The Integers  -> page 26
+    Lesson 1: Integers and Divisibility  -> page 30
+    Lesson 2: The Well-Ordering Principle and the Division Algorithm  -> page 41
+    Lesson 3: The Greatest Common Divisor and the Euclidean Algorithm (gcd)  -> page 53
+    Lesson 4: Writing gcd as a Linear Combination ax + by, and Its Consequences  -> page 63
+    Lesson 5: The Least Common Multiple (lcm) and More Facts about gcd  -> page 76
+    Lesson 6: Relatively Prime Numbers  -> page 84
+    Lesson 7: Prime and Composite Numbers  -> page 94
+    Lesson 8: The Fundamental Theorem of Arithmetic (Unique Factorization)  -> page 106
+    Lesson 9: Perfect Squares and Factoring Tricks  -> page 117
+    Lesson 10: Linear Diophantine Equations in Two Variables ax + by = c  -> page 131
+    Lesson 11: The gcd of More than Two Numbers, and Equations in More than Two Variables  -> page 146
+    Unit 1 Test  -> page 159
+  Visual Guide: Unit 1 · The Integers  -> page 162
+    Mind map of Unit 1  -> page 162
+    Concept map: from division to unique factorization  -> page 163
+    Euclid's algorithm with squares  -> page 164
+    The sieve of Eratosthenes up to 100  -> page 165
+    gcd and lcm from prime factorization  -> page 166
+    Solutions of a Diophantine equation on the plane  -> page 167
+  Unit 2: Congruences  -> page 168
+    Lesson 1: The Definition of Congruence, and Remainders  -> page 171
+    Lesson 2: Properties of Congruence (Lemma 2.1)  -> page 181
+    Lesson 3: Remainders of Large Powers  -> page 188
+    Lesson 4: Proving Divisibility for Every n  -> page 199
+    Lesson 5: Proof by Cases Using Congruences  -> page 208
+    Lesson 6: Divisibility by 9  -> page 219
+    Lesson 7: Cancellation (Division) in Congruences, and Congruence Modulo an lcm  -> page 226
+    Lesson 8: Linear Congruences ax ≡ b (mod m)  -> page 234
+    Lesson 9: The Chinese Remainder Theorem  -> page 246
+    Unit 2 Test  -> page 263
+  Visual Guide: Unit 2 · Congruences  -> page 266
+    Mind map of Unit 2  -> page 266
+    Concept map: arithmetic modulo m  -> page 267
+    Congruence is a clock: numbers wrap around the modulus  -> page 268
+    Powers go round in cycles  -> page 269
+    Why the Chinese Remainder Theorem works  -> page 270
+    Solving a linear congruence step by step  -> page 271
+  Unit 3: Fermat, Wilson and Divisor Functions  -> page 272
+    Lesson 1: The Residue Lemma (Lemma 3.1) and \gcd(p,(p − 1)!)  -> page 276
+    Lesson 2: Fermat's Little Theorem and Computing Remainders  -> page 285
+    Lesson 3: Proofs Using Fermat  -> page 300
+    Lesson 4: The Equation x² ≡ 1 (mod p), the Set U(p), and Wilson's Theorem  -> page 309
+    Lesson 5: Applications of Wilson's Theorem  -> page 318
+    Lesson 6: The Divisor Functions d(n) and σ(n)  -> page 330
+    Lesson 7: Multiplicative Functions  -> page 340
+    Lesson 8: Problems on d(n) and σ(n) (Finding n, Primes, Squares, the Product of the Divisors)  -> page 347
+    Unit 3 Test  -> page 359
+  Visual Guide: Unit 3 · Fermat, Wilson and Divisor Functions  -> page 362
+    Mind map of Unit 3  -> page 362
+    Concept map: Fermat, Wilson and divisors  -> page 363
+    Powers modulo 7: Fermat at a glance  -> page 364
+    Wilson's theorem: each number with its inverse  -> page 365
+    The divisors of 72 in a grid  -> page 366
+    The number of divisors d(n) for 1 to 40  -> page 367
+  Unit 4: Perfect Numbers and Euler's Function  -> page 368
+    Lesson 1: Perfect Numbers  -> page 372
+    Lesson 2: Euclid's Theorem and Mersenne Numbers (2ᵏ − 1)  -> page 381
+    Lesson 3: The Form of Every Even Perfect Number, and Why It Ends in 6 or 8  -> page 389
+    Lesson 4: Euler's Function φ(n): the Definition and φ(pⁿ)  -> page 397
+    Lesson 5: φ Is Multiplicative, the General Formula, and Σφ(d) = n  -> page 404
+    Lesson 6: More Properties of φ  -> page 413
+    Lesson 7: Groups, Lagrange's Theorem and Euler's Theorem (the First Proof)  -> page 421
+    Lesson 8: The Reduced Residue System and Euler's Theorem (the Second Proof)  -> page 428
+    Lesson 9: Applications of Euler's Theorem  -> page 435
+    Unit 4 Test  -> page 448
+  Visual Guide: Unit 4 · Perfect Numbers and Euler's Function  -> page 451
+    Mind map of Unit 4  -> page 451
+    Concept map: perfect numbers and Euler's function  -> page 452
+    Perfect, abundant or deficient? 1 to 60  -> page 453
+    From Mersenne numbers to perfect numbers  -> page 454
+    The values of φ(n) for 1 to 100  -> page 455
+    Why the sum of φ(d) over the divisors of n is n  -> page 456
+    Nested exponents: the last two digits  -> page 457
+  Unit 5: Primitive Roots and Quadratic Residues  -> page 458
+    Lesson 1: The Order of a Number ordₘ(a)  -> page 462
+    Lesson 2: Primitive Roots  -> page 471
+    Lesson 3: The Primitive-Root Test  -> page 481
+    Lesson 4: Quadratic Congruences Ax² + Bx + C ≡ 0 (mod p)  -> page 489
+    Lesson 5: Euler's Criterion for Quadratic Residues  -> page 498
+    Lesson 6: The Legendre Symbol and Its Properties  -> page 508
+    Lesson 7: (−1|p) and (2|p)  -> page 516
+    Lesson 8: The Law of Quadratic Reciprocity  -> page 523
+    Unit 5 Test  -> page 538
+  Visual Guide: Unit 5 · Primitive Roots and Quadratic Residues  -> page 541
+    Mind map of Unit 5  -> page 541
+    Concept map: primitive roots and quadratic residues  -> page 542
+    Powers modulo 11: orders and primitive roots  -> page 543
+    A primitive root visits every remainder  -> page 544
+    Quadratic residues modulo 13  -> page 545
+    (−1|p) and (2|p) depend only on p mod 8  -> page 546
+    Quadratic reciprocity in a table  -> page 547
+    Computing a Legendre symbol step by step  -> page 548
+Part Two: Review  -> page 549
+  Final Review Summary  -> page 550
+    1. Systems of Congruences (CRT)  -> page 550
+    2. The Legendre Symbol for a Large Prime  -> page 551
+    3. Perfect Numbers  -> page 552
+    4. Primitive Roots  -> page 553
+    5. Products Using Wilson  -> page 553
+    6. The Function φ  -> page 554
+    7. Nested Exponents (Euler)  -> page 555
+    8. d(n) = k and Facts about σ and d  -> page 555
+    9. Bonus: Short Proofs from Unit 1  -> page 556
+    A List of Proofs to Memorize (in Order of Importance)  -> page 556
+  Key Proofs  -> page 557
+    1. Euclid: Even Perfect Numbers  -> page 557
+    2. An Even Perfect Number Ends in 6 or 8  -> page 557
+    3. The Primitive-Root Test  -> page 558
+    4. Wilson Squares  -> page 558
+    5. The Half-Factorial when p ≡ 3 (mod 4)  -> page 559
+    6. The Value of φ(2n)  -> page 559
+    7. When Is n = 2φ(n)?  -> page 559
+    8. 12 Has No Primitive Root  -> page 560
+    9. 2ᵏ − 1 Prime Implies k Prime  -> page 560
+    10. Wilson  -> page 561
+    11. Fermat  -> page 561
+    12. The Order Divides Every Exponent That Gives 1  -> page 561
+    13. Perfect Numbers and the Sum of Reciprocals  -> page 562
+    14. n⁴ + 4 Is Composite  -> page 562
+    15. The Product of Four Consecutive Numbers Plus 1  -> page 562
+    16. A Linear Combination Equal to 1  -> page 563
+  Answer Templates  -> page 564
+    1. CRT: a System of Congruences with Coefficients  -> page 564
+    2. The Legendre Symbol for a Large Prime  -> page 565
+    3. Wilson: Products  -> page 566
+    4. Primitive Roots  -> page 566
+    5. Perfect Numbers  -> page 567
+    6. The Function φ  -> page 568
+    7. Nested Exponents (Euler)  -> page 568
+    8. Bonus: Unit 1 Proofs  -> page 569
+  Formula Sheet  -> page 570
+    Unit 1 · Divisibility, gcd and Primes  -> page 570
+    Unit 2 · Congruences and CRT  -> page 574
+    Unit 3 · Fermat, Wilson, d(n) and σ(n)  -> page 576
+    Unit 4 · Perfect Numbers, φ and Euler's Theorem  -> page 579
+    Unit 5 · Order, Primitive Roots and the Legendre Symbol  -> page 580
+    Which Theorem Do I Use?  -> page 582
+    Common Mistakes to Avoid  -> page 583
+  Visual Guide: Review and exams  -> page 584
+    Which tool for which question?  -> page 584
+    Exam map: where does each type appear?  -> page 585
+Part Three: Exams  -> page 586
+  Solved Sample Final Exams  -> page 587
+    Sample Final Exam A  -> page 588
+    Sample Final Exam B  -> page 591
+    Sample Final Exam C  -> page 595
+    Sample Final Exam D  -> page 598
+  Practice Exams  -> page 603
+    Practice Exam 1  -> page 603
+    Practice Exam 2  -> page 606
+    Practice Exam 3  -> page 609
+    Practice Exam 4  -> page 612
+    Practice Exam 5  -> page 615
+    Practice Exam 6  -> page 617
+    Practice Exam 7  -> page 620
+    Practice Exam 8  -> page 622
+Glossary (Arabic–English)  -> page 626
+References  -> page 628
+Index  -> page 629

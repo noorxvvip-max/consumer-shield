@@ -61,11 +61,12 @@ def fix_text_layer(src, dst):
     for obj in pdf.objects:
         if isinstance(obj, pikepdf.Dictionary) and obj.get('/Type') == '/Font' and '/ToUnicode' in obj:
             tu = obj.ToUnicode
-            if tu.objgen in done: continue
+            if tu.objgen in done or tu.get('/NTFixed'): continue  # a map repaired in an earlier pass (the visual guide's plates)
             done.add(tu.objgen)
             cm = tu.read_bytes().decode('latin1')
             cm2 = _fix_cmap(cm)
             if cm2 != cm: tu.write(cm2.encode('latin1'))
+            tu['/NTFixed'] = True
     pdf.save(dst, compress_streams=True, object_stream_mode=pikepdf.ObjectStreamMode.generate)
 
 
